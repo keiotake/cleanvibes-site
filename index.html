@@ -52,7 +52,7 @@ document.addEventListener('click', function(event){
 <script src="js/lenis.min.js" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@600;700;800&family=Noto+Sans+JP:wght@500;700;900&family=Shippori+Mincho+B1:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
    Clean Vibes 公式サイト
@@ -66,7 +66,7 @@ document.addEventListener('click', function(event){
   --warn-bg:#FFF6E5; --warn-ink:#7A4300;
   --wrap:1180px;
   --font:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
-  --display:"Dela Gothic One","Noto Sans JP",sans-serif;
+  --display:"Shippori Mincho B1","Yu Mincho","Hiragino Mincho ProN",serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
@@ -525,6 +525,117 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 .tool-photos figcaption{padding:8px 2px 0;font-size:14.5px;font-weight:700;color:#fff}
 @media (max-width:700px){.tool-photos{grid-template-columns:1fr 1fr}.tool-photos figure:last-child{display:none}}
 .tool-group .buy{display:inline-block;margin-top:6px;font-size:14px;font-weight:900}
+
+/* ===== 2026年12月：明朝の見出し・英字ラベル・斜めの帯で、すっきり上品に ===== */
+:root{--ink:#2B364C;--en:"Montserrat",sans-serif;--teal:#00A39F;--teal-lt:#82CCC9;--mist:#E3F2F1;--slate:#55628A;--blue:#1E5BB8;--deep:#1E2636;--yellow:#F2C230;
+  --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .17 0 0 0 0 .21 0 0 0 0 .3 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body{letter-spacing:.07em;line-height:2}
+.hero,.soft,.news{background-color:#F4F5F2;background-image:var(--noise)}
+/* 見出し：英字の大見出し＋明朝の日本語 */
+.en{display:block;font-family:var(--en);font-weight:700;font-size:clamp(34px,5vw,66px);line-height:1.05;letter-spacing:.05em;color:var(--navy);white-space:nowrap}
+.section h2,.news h2,.projects h2{display:flex;align-items:center;gap:14px;margin-top:14px;font-family:var(--display);font-weight:700;font-size:clamp(16px,1.5vw,20px);line-height:1.6;letter-spacing:.2em;color:var(--navy)}
+.section h2::before,.news h2::before,.projects h2::before{content:"";flex:none;width:34px;height:2px;background:var(--teal)}
+.band-blue .en,.voices .en{color:#fff}
+.band-blue h2::before,.voices h2::before{background:var(--teal-lt)}
+.sec-lead{margin-top:24px;font-family:var(--display);font-weight:600;font-size:clamp(18px,1.8vw,23px);line-height:1.9;letter-spacing:.1em;color:var(--navy)}
+.sub-h{font-weight:700!important;letter-spacing:.12em}
+.sub-h::after{width:40px;height:2px;margin-top:14px;background:var(--teal)}
+@media (max-width:600px){.en{font-size:clamp(30px,9vw,40px)}}
+/* ボタン：丸みのある形と矢印 */
+.btn{position:relative;min-height:60px;padding:12px 68px 12px 34px;border:0!important;border-radius:999px;box-shadow:none!important;font-weight:700;letter-spacing:.14em;transition:filter .2s}
+.btn::before{content:"";position:absolute;right:9px;top:50%;width:42px;height:42px;margin-top:-21px;border-radius:50%;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 5l7 7-7 7' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .25s}
+.btn:hover{transform:none!important;filter:brightness(1.05)}
+.btn:hover::before{transform:translateX(4px)}
+.btn-primary{background:var(--yellow);color:var(--navy)}
+.btn-outline,.btn-outline:hover{background:var(--slate);color:#fff}
+.btn-outline::before{background-color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 5l7 7-7 7' fill='none' stroke='%230B2E63' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.btn.ext::after{content:none}
+/* ヘッダー */
+.site-header{border-bottom:0;box-shadow:0 1px 0 rgba(11,46,99,.1)}
+.brand{font-family:var(--en);font-weight:800;letter-spacing:.03em}
+.site-nav a{color:var(--navy);letter-spacing:.12em}
+.site-nav a:hover{color:var(--navy);text-decoration-thickness:2px;text-decoration-color:var(--teal)}
+.site-nav a.nav-cta{border:0;border-radius:999px;padding:9px 24px;background:var(--yellow);font-weight:700}
+@media (max-width:1180px){.js .site-nav a{font-family:var(--display);font-weight:700}.js .site-nav::after{font-weight:700}}
+/* トップ */
+.hero{position:relative}
+.hero::before{content:"";position:absolute;top:0;right:0;bottom:0;width:44%;background:var(--mist);clip-path:polygon(30% 0,100% 0,100% 100%,0 100%)}
+.hero::after{content:"";position:absolute;right:0;bottom:0;width:34%;height:12px;background:var(--blue);clip-path:polygon(4% 0,100% 0,100% 100%,0 100%)}
+.hero-grid{position:relative;z-index:1;grid-template-rows:1fr auto auto auto auto auto 1fr;grid-template-areas:". photo" "script photo" "label photo" "h1 photo" "lead photo" "btns photo" ". photo"}
+.hero-script{grid-area:script;justify-self:start;font-family:"Dancing Script",cursive;font-weight:600;font-size:clamp(28px,2.8vw,40px);line-height:1;letter-spacing:0;color:var(--teal);transform:rotate(-6deg);transform-origin:left bottom;margin-bottom:12px}
+.hero-label{justify-self:start;background:var(--navy);color:#fff;font-size:13px;font-weight:700;letter-spacing:.14em;padding:5px 14px;line-height:1.6}
+.hero h1{margin-top:22px;font-family:var(--display);font-weight:800;font-size:clamp(34px,4.4vw,68px);line-height:1.5;letter-spacing:.08em}
+.hero h1 .mark{background:linear-gradient(transparent 80%,rgba(0,163,159,.32) 80%);padding:0}
+.hero .lead{margin-top:18px;font-family:var(--display);font-weight:600;font-size:clamp(17px,1.4vw,20px);letter-spacing:.12em;color:var(--navy)}
+.hero .btn-row{margin-top:32px}
+.hero-photo{box-shadow:none;isolation:isolate}
+.hero-photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--teal);z-index:-1}
+.js .hero-photo.rv-img{overflow:visible}
+.js .hero-photo.rv-img img{transform:none}
+@media (max-width:900px){
+  .hero::before{width:70%;bottom:auto;height:220px;clip-path:polygon(40% 0,100% 0,100% 100%)}
+  .hero::after{display:none}
+  .hero-grid{grid-template-rows:none;grid-template-areas:"script" "label" "h1" "photo" "lead" "btns"}
+  .hero h1{margin-top:16px;font-size:clamp(32px,9.6vw,56px)}
+  .hero-photo::before{display:none}
+  .hero-photo::after{content:"";position:absolute;left:0;bottom:-10px;width:64%;height:10px;background:var(--blue);clip-path:polygon(0 0,100% 0,96% 100%,0 100%)}
+  .hero .lead{margin-top:28px}
+}
+/* 数字の帯 */
+.facts li{border-left:2px solid var(--teal-lt)}
+.facts .big{font-family:var(--en);font-weight:700;color:#fff;letter-spacing:.02em}
+.facts .big small{color:var(--teal-lt);font-family:var(--display);font-weight:700}
+/* いま取り組んでいるプロジェクト */
+.projects{background:var(--mist)}
+.pj-head{display:block}
+.pj-note{margin-top:8px;color:var(--teal-text);letter-spacing:.1em}
+.pj-list{border-top:2px solid var(--navy)}
+.pj-list li{border-right-color:rgba(11,46,99,.18)}
+.pj-no{font-family:var(--en);font-weight:700;color:var(--teal-text)}
+.pj-list h3{font-family:var(--display);font-weight:700;letter-spacing:.08em}
+.pj-tag{background:var(--slate);letter-spacing:.1em;font-weight:700}
+@media (max-width:900px){.pj-list li,.pj-list li:first-child,.pj-list li:last-child{border-bottom-color:rgba(11,46,99,.18)}}
+/* 最近の活動 */
+.news-list li:first-child{border-top-width:1px}
+.news-list time{font-family:var(--en);font-weight:600;color:var(--teal-text);letter-spacing:.06em}
+.news-list .ig{border:1px solid var(--slate);color:var(--slate);font-weight:700}
+.news-list a:hover .t{text-decoration-color:var(--teal);text-decoration-thickness:2px}
+/* 言葉が入れ替わる帯 */
+.rl{font-family:var(--display);font-weight:800;letter-spacing:.06em}
+.rl-box{background:var(--teal-text);color:#fff}
+/* わたしたちの言葉（濃い帯・斜め） */
+.voices{background-color:var(--deep);background-image:var(--noise);color:#fff;clip-path:polygon(0 0,100% 4vw,100% 100%,0 calc(100% - 4vw));padding:calc(110px + 4vw) 0}
+.voices h2{color:#fff}
+.quote{border-top:1px solid rgba(255,255,255,.25)}
+.quote p{font-family:var(--display);font-weight:700;color:#fff;letter-spacing:.08em}
+.quote.big p{font-weight:800}
+.quote cite{color:var(--teal-lt);letter-spacing:.1em}
+/* カード・小見出し */
+.card{border-top-width:2px}
+.acts h3,.steps5 h3{font-weight:700!important;letter-spacing:.1em}
+.badge{background:var(--yellow)}
+/* 防草の方法 */
+.steps5 .num{font-family:var(--en);font-weight:700;color:var(--teal-lt)}
+.step-photos figcaption b{color:var(--teal-lt)}
+.no-herb{background:transparent;color:#fff;border:1px solid var(--teal-lt);font-family:var(--display);font-weight:700;letter-spacing:.2em}
+.effect2 .card{border-top:3px solid var(--teal)}
+.caution{border-left-color:var(--teal-lt)}
+/* 参加方法 */
+.step-n{font-family:var(--en);font-weight:700;color:var(--teal-text);letter-spacing:.12em}
+.photo-band figcaption{font-weight:700;letter-spacing:.1em}
+/* 実績・支援 */
+.media-list li::before{background:var(--teal);border:0}
+.timeline li::before{background:#fff;border:2px solid var(--teal);border-radius:50%}
+.sponsors{border-left-color:var(--teal)}
+/* フッター・開幕 */
+.footer-word{font-weight:800;color:#fff;letter-spacing:.12em}
+.js.op .opening p{font-family:var(--display);font-weight:800;letter-spacing:.2em}
+.tool-group li.fav,.effect2 .card.hl{background:var(--mist)}
+.fav-tag{font-weight:700;letter-spacing:.08em}
+.welcome{font-family:var(--display);font-weight:700;letter-spacing:.08em}
+.rl{letter-spacing:.03em}
+.cursor span{font-family:var(--en);font-weight:700}
+@media (max-width:380px){.hero-label{font-size:12px;letter-spacing:.06em}}
 </style>
 </head>
 <body>
@@ -556,10 +667,11 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 <!-- トップ -->
 <section class="hero" id="top">
   <div class="hero-grid">
+    <p class="hero-script" aria-hidden="true">Clean Vibes</p>
     <p class="hero-label">静岡県伊東市の美化・防草ボランティア</p>
     <h1><span class="line"><span>綺麗なまちを、</span></span><span class="line"><span><span class="mark">後世へ。</span></span></span></h1>
     <figure class="hero-photo"><img src="img/p/hero-omuro.jpg" alt="大室山を背に、反射ベストを着て並んだ参加者の集合写真" width="1600" height="1205" fetchpriority="high" decoding="async"><figcaption>大室山のふもとで</figcaption></figure>
-    <p class="lead">Clean Vibes（クリーンバイブス）は、伊東市で、市民の手でまちの美化と雑草対策に取り組んでいます。</p>
+    <p class="lead">市民の手で、伊東のまちを美しく。</p>
     <div class="btn-row"><a class="btn btn-primary" href="#join">活動に参加する</a><a class="btn btn-outline" href="#about">Clean Vibesとは</a></div>
   </div>
 </section>
@@ -567,9 +679,9 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 <!-- 数字の帯 -->
 <section class="facts-band" aria-label="Clean Vibesの概要">
   <ul class="wrap facts">
-    <li><span class="big">2022<small>年4月</small></span><span class="lbl">伊東のオレンジビーチで活動開始</span></li>
+    <li><span class="big">2022<small>年4月</small></span><span class="lbl">オレンジビーチで活動開始</span></li>
     <li><span class="big"><span class="count" data-to="500">500</span><small>回以上</small></span><span class="lbl">累計活動回数（年間100回以上のペースで活動）</span></li>
-    <li><span class="big">6:30<small>から</small></span><span class="lbl">主に土日祝の朝に活動</span></li>
+    <li><span class="big">6:30<small>から</small></span><span class="lbl">主に土日祝の朝</span></li>
   </ul>
 </section>
 
@@ -580,13 +692,14 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 <section class="projects" id="projects" aria-labelledby="projects-title">
   <div class="wrap">
     <div class="pj-head">
+      <span class="en" aria-hidden="true">PROJECTS</span>
       <h2 id="projects-title">いま取り組んでいるプロジェクト</h2>
       <p class="pj-note">2026年12月時点</p>
     </div>
     <ol class="pj-list">
       <li><span class="pj-no">01</span><h3>さくらの里〜大室山リフト乗り場の歩道</h3><span class="pj-tag">美化・防草</span></li>
-      <li><span class="pj-no">02</span><h3>大池小学校の通学路</h3><span class="pj-tag">美化・防草</span><a class="pj-link ext" href="https://www.instagram.com/reel/DfLaSGzSzUo/" target="_blank" rel="noopener">活動の様子（Instagram）</a></li>
-      <li><span class="pj-no">03</span><h3>丸亀製麺前の県道〜八代田トンネル</h3><span class="pj-tag">美化・防草</span><a class="pj-link ext" href="https://www.instagram.com/reel/DfQoZEFyYdz/" target="_blank" rel="noopener">活動の様子（Instagram）</a></li>
+      <li><span class="pj-no">02</span><h3>大池小学校の通学路</h3><span class="pj-tag">美化・防草</span><a class="pj-link ext" href="https://www.instagram.com/reel/DfLaSGzSzUo/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><span class="pj-no">03</span><h3>丸亀製麺前の県道〜八代田トンネル</h3><span class="pj-tag">美化・防草</span><a class="pj-link ext" href="https://www.instagram.com/reel/DfQoZEFyYdz/" target="_blank" rel="noopener">Instagram</a></li>
     </ol>
   </div>
 </section>
@@ -595,16 +708,16 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 <section class="news" aria-labelledby="news-title">
   <div class="wrap news-grid">
     <div>
+      <span class="en" aria-hidden="true">NEWS</span>
       <h2 id="news-title">最近の活動</h2>
-      <p class="news-note">活動の様子は、Instagramでお知らせしています。</p>
       <a class="news-more ext" href="https://www.instagram.com/clean_vibes_ito/" target="_blank" rel="noopener">Instagramを見る</a>
     </div>
     <ul class="news-list">
-      <li><a href="https://www.instagram.com/reel/DfQoZEFyYdz/" target="_blank" rel="noopener"><time datetime="2026-11-03">2026.11.03</time><span class="t">丸亀製麺の周辺で、早朝から防草作業を行いました。</span><span class="ig">Instagram</span></a></li>
-      <li><a href="https://www.instagram.com/reel/DfLaSGzSzUo/" target="_blank" rel="noopener"><time datetime="2026-11-01">2026.11.01</time><span class="t">大池小学校の通学路で、用水路の清掃や苔落としを行いました。</span><span class="ig">Instagram</span></a></li>
-      <li><a href="https://www.instagram.com/reel/DfJagb7yRzX/" target="_blank" rel="noopener"><time datetime="2026-10-31">2026.10.31</time><span class="t">大池小学校の通学路で、フェンスの掃除と除草を行いました。</span><span class="ig">Instagram</span></a></li>
-      <li><a href="https://www.instagram.com/reel/DenexpCSY0L/" target="_blank" rel="noopener"><time datetime="2026-10-18">2026.10.18</time><span class="t">大池小学校の通学路で、木の伐採・枝払いと歩道の除草を行いました。</span><span class="ig">Instagram</span></a></li>
-      <li><a href="https://www.instagram.com/reel/DeD80ppyIUw/" target="_blank" rel="noopener"><time datetime="2026-10-04">2026.10.04</time><span class="t">市内の県道で、防草施工を行いました。</span><span class="ig">Instagram</span></a></li>
+      <li><a href="https://www.instagram.com/reel/DfQoZEFyYdz/" target="_blank" rel="noopener"><time datetime="2026-11-03">2026.11.03</time><span class="t">丸亀製麺周辺の防草作業</span><span class="ig">Instagram</span></a></li>
+      <li><a href="https://www.instagram.com/reel/DfLaSGzSzUo/" target="_blank" rel="noopener"><time datetime="2026-11-01">2026.11.01</time><span class="t">大池小学校の通学路　用水路の清掃・苔落とし</span><span class="ig">Instagram</span></a></li>
+      <li><a href="https://www.instagram.com/reel/DfJagb7yRzX/" target="_blank" rel="noopener"><time datetime="2026-10-31">2026.10.31</time><span class="t">大池小学校の通学路　フェンスの掃除・除草</span><span class="ig">Instagram</span></a></li>
+      <li><a href="https://www.instagram.com/reel/DenexpCSY0L/" target="_blank" rel="noopener"><time datetime="2026-10-18">2026.10.18</time><span class="t">大池小学校の通学路　伐採・枝払い・歩道の除草</span><span class="ig">Instagram</span></a></li>
+      <li><a href="https://www.instagram.com/reel/DeD80ppyIUw/" target="_blank" rel="noopener"><time datetime="2026-10-04">2026.10.04</time><span class="t">市内の県道で防草施工</span><span class="ig">Instagram</span></a></li>
     </ul>
   </div>
 </section>
@@ -614,13 +727,13 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
   <div class="wrap about-grid">
     <div>
       <div class="sec-head">
+        <span class="en" aria-hidden="true">ABOUT</span>
         <h2>Clean Vibesとは</h2>
       </div>
       <div class="prose">
-        <p>2022年4月、伊東のオレンジビーチで活動を始めました。</p>
-        <p>道路や歩道、通学路、公園の駐車場など、毎日の暮らしで使う場所を、自分たちの手できれいにしています。土日祝の早朝に集まり、草を取り、側溝を掃除し、消えかけた白線を引き直してきました。</p>
-        <p>地域のみんなで草刈りや奉仕作業をする習慣は、高齢化や働き方の変化で、少しずつ減ってきています。そこで私たちは、草を刈り続けるのではなく、草が生えにくい状態をつくり、手入れが少なくてもきれいなまちが続く仕組みにしたいと考えています。</p>
-        <p>目指しているのは、自分たちのまちを自分たちで大切にすることが、伊東の文化として根づくことです。2030年までにこのやり方を届けきり、団体としての役目を終えると決めています。</p>
+        <p>2022年4月、伊東のオレンジビーチから。土日祝の早朝に集まり、道路や通学路の草を取り、側溝を掃除し、白線を引き直しています。</p>
+        <p>草を刈り続けるのではなく、草が生えにくい状態をつくる。手入れが少なくても、きれいが続くまちへ。</p>
+        <p>目指すのは、自分たちのまちを自分たちで大切にすることが、伊東の文化になること。2030年までにこのやり方を届けきり、解散することを目標にしています。</p>
       </div>
     </div>
     <div class="about-photos">
@@ -633,7 +746,7 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 <!-- 言葉が入れ替わる帯 -->
 <section class="roulette" aria-label="Clean Vibesの活動">
   <div class="wrap">
-    <p class="rl"><span class="vh">歩道、通学路、側溝、駐車場、公園、そしてまちを、自分たちの手で。</span><span aria-hidden="true"><span class="rl-box"><span class="rl-word">まち</span></span>を、<br class="rl-br">自分たちの手で。</span></p>
+    <p class="rl"><span class="vh">歩道、通学路、側溝、駐車場、公園、そしてまちを、自分たちの手で。</span><span aria-hidden="true"><span class="rl-box"><span class="rl-word">まち</span></span>を、<br class="rl-br"><span class="nw">自分たちの手で。</span></span></p>
   </div>
 </section>
 
@@ -641,15 +754,15 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 <section class="section voices" id="voices">
   <div class="wrap">
     <div class="sec-head">
+      <span class="en" aria-hidden="true">VOICES</span>
       <h2>わたしたちの言葉</h2>
-      <p class="sec-lead">新聞の取材やInstagramで、代表とメンバーが話したことを、そのまま載せています。</p>
     </div>
     <div class="quote-grid">
-      <blockquote class="quote big"><p>子どもたちの道は、大人が守る。</p><cite>Clean Vibes の Instagram より（2026年10月17日）</cite></blockquote>
-      <blockquote class="quote"><p>活動のゴールは街をきれいにして、後世に残していくこと。地味な作業ではあるが、積み重ねていきたい</p><cite>代表 大竹（伊豆新聞「国道135号美化へ協働」より）</cite></blockquote>
-      <blockquote class="quote"><p>市民が誇りに思える、観光客にもきれいに思えるまちにしたい</p><cite>代表 大竹（伊豆新聞「なぎさ公園きれいに」より）</cite></blockquote>
-      <blockquote class="quote"><p>姉妹都市の助けに少しでもなることができ、うれしく思う。互いの町を知り、助け合う姉妹都市であり続けたい</p><cite>諏訪市での活動に参加したメンバー（伊豆新聞「諏訪で外来植物除去」より）</cite></blockquote>
-      <blockquote class="quote"><p>草を刈るのではなく、草が生えにくくなるように手を入れる作業です。</p><cite>Clean Vibes の Instagram より（2026年11月3日）</cite></blockquote>
+      <blockquote class="quote big"><p>子どもたちの道は、大人が守る。</p><cite>Instagram（2026.10.17）</cite></blockquote>
+      <blockquote class="quote"><p>活動のゴールは街をきれいにして、後世に残していくこと。地味な作業ではあるが、積み重ねていきたい</p><cite>代表 大竹／伊豆新聞「国道135号美化へ協働」</cite></blockquote>
+      <blockquote class="quote"><p>市民が誇りに思える、観光客にもきれいに思えるまちにしたい</p><cite>代表 大竹／伊豆新聞「なぎさ公園きれいに」</cite></blockquote>
+      <blockquote class="quote"><p>姉妹都市の助けに少しでもなることができ、うれしく思う。互いの町を知り、助け合う姉妹都市であり続けたい</p><cite>メンバー／伊豆新聞「諏訪で外来植物除去」</cite></blockquote>
+      <blockquote class="quote"><p>草を刈るのではなく、草が生えにくくなるように手を入れる作業です。</p><cite>Instagram（2026.11.03）</cite></blockquote>
     </div>
   </div>
 </section>
@@ -658,27 +771,27 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 <section class="section" id="activities">
   <div class="wrap">
     <div class="sec-head">
+      <span class="en" aria-hidden="true">ACTIVITIES</span>
       <h2>活動内容</h2>
-      <p class="sec-lead">草は取っても、しばらくするとまた生えてきます。そこで私たちは、草を取る「除草」だけでなく、雑草が生えにくい状態をつくる「防草」まで行っています。</p>
+      <p class="sec-lead">取って終わりにしない。草が生えにくい状態をつくる「防草」まで。</p>
     </div>
     <div class="acts grid-3">
-      <div class="card"><img src="img/p/card-joints.jpg" alt="反射ベストを着て、道路沿いの目地で防草の作業をする参加者" width="602" height="800" loading="lazy" decoding="async"><div class="in"><h3>除草・防草</h3><p>草を根から取り除き、目地や隙間を水で固まる砂で埋めて、雑草が生えにくい状態にします。</p></div></div>
-      <div class="card"><img src="img/p/card-ladder.jpg" alt="はしごを使って、道路脇の斜面の木を切る参加者" width="600" height="800" loading="lazy" decoding="async"><div class="in"><h3>通学路の整備</h3><p>大池小学校の通学路で、木の伐採や枝払い、除草、フェンスの水拭き、側溝や用水路の清掃を続けています。必要な許可を取り、民有地では地主さんの了承を得て作業しています。</p></div></div>
-      <div class="card"><img src="img/p/card-lines-work.jpg" alt="早朝のなぎさ公園の駐車場で、白線を引き直す参加者" width="800" height="788" loading="lazy" decoding="async"><div class="in"><h3>白線の引き直し</h3><p>消えかけた駐車場の白線を引き直しました。なぎさ公園の駐車場では103台分の駐車枠と矢印を、一碧湖の駐車場では市の観光課と協力して40台余りを引き直しました。</p></div></div>
+      <div class="card"><img src="img/p/card-joints.jpg" alt="反射ベストを着て、道路沿いの目地で防草の作業をする参加者" width="602" height="800" loading="lazy" decoding="async"><div class="in"><h3>除草・防草</h3><p>根から取り、目地を水で固まる砂で埋めます。</p></div></div>
+      <div class="card"><img src="img/p/card-ladder.jpg" alt="はしごを使って、道路脇の斜面の木を切る参加者" width="600" height="800" loading="lazy" decoding="async"><div class="in"><h3>通学路の整備</h3><p>大池小学校の通学路で、伐採・枝払い・除草、フェンスの水拭き、側溝や用水路の清掃。許可と地主さんの了承を得て作業しています。</p></div></div>
+      <div class="card"><img src="img/p/card-lines-work.jpg" alt="早朝のなぎさ公園の駐車場で、白線を引き直す参加者" width="800" height="788" loading="lazy" decoding="async"><div class="in"><h3>白線の引き直し</h3><p>なぎさ公園駐車場で103台分と矢印、一碧湖駐車場で40台余り（市観光課と協力）。</p></div></div>
     </div>
 
     <h3 class="sub-h">そのほかの活動</h3>
-    <p class="swipe-hint">横にスワイプすると、ほかの写真も見られます。</p>
     <div class="gallery">
-      <figure><img src="img/p/g-ogi-paint.jpg" alt="荻区で、歩道の柵を塗装する参加者" width="600" height="800" loading="lazy" decoding="async"><figcaption><b>歩道の柵の塗装</b>荻区の約100mの歩道で、古い塗装とさびを落とし、柵を塗り直しました。塗装業の方々にもご協力いただきました。</figcaption></figure>
-      <figure><img src="img/p/g-sign.jpg" alt="汚れた案内標識（左）と、汚れを落とした後の案内標識（右）" width="800" height="800" loading="lazy" decoding="async"><figcaption><b>案内標識の汚れ落とし</b>左が作業の前、右が作業の後です。</figcaption></figure>
-      <figure><img src="img/p/g-oike.jpg" alt="大池小学校の体育館へ続く階段" width="602" height="800" loading="lazy" decoding="async"><figcaption><b>小学校の清掃</b>大池小学校で、階段などの清掃を行いました。</figcaption></figure>
-      <figure><img src="img/p/g-gutter.jpg" alt="側溝のふたを外し、中にたまった泥をかき出す参加者" width="600" height="800" loading="lazy" decoding="async"><figcaption><b>側溝の清掃</b>中伊豆入口からカインズまでの区間で、側溝の泥をかき出しました。</figcaption></figure>
-      <figure><img src="img/p/g-kirigamine.jpg" alt="霧ヶ峰高原の草原で、十数人の参加者が並んで撮った集合写真" width="1000" height="750" loading="lazy" decoding="async"><figcaption><b>姉妹都市・諏訪市での外来植物の除去</b>伊東市の姉妹都市、長野県諏訪市の霧ヶ峰高原で、外来植物オオハンゴンソウの除去に取り組みました（2026年7月）。</figcaption></figure>
-      <figure><img src="img/p/g-event.jpg" alt="Clean Vibesのベストを着て、たらいに乗って川を進む参加者" width="600" height="800" loading="lazy" decoding="async"><figcaption><b>たらい乗り競争への参加</b>伊東市の伝統行事「たらい乗り競争」に、みんなで参加しました。</figcaption></figure>
-      <figure><img src="img/p/g-dinner.jpg" alt="テーブルを囲んで、笑顔で手を振る参加者たち" width="1000" height="750" loading="lazy" decoding="async"><figcaption><b>仲間との交流</b>活動のあとには、みんなで食卓を囲んで交流することもあります。</figcaption></figure>
+      <figure><img src="img/p/g-ogi-paint.jpg" alt="荻区で、歩道の柵を塗装する参加者" width="600" height="800" loading="lazy" decoding="async"><figcaption><b>歩道の柵の塗装</b>荻区の歩道 約100m。塗装業の方々にご協力いただきました。</figcaption></figure>
+      <figure><img src="img/p/g-sign.jpg" alt="汚れた案内標識（左）と、汚れを落とした後の案内標識（右）" width="800" height="800" loading="lazy" decoding="async"><figcaption><b>案内標識の汚れ落とし</b></figcaption></figure>
+      <figure><img src="img/p/g-oike.jpg" alt="大池小学校の体育館へ続く階段" width="602" height="800" loading="lazy" decoding="async"><figcaption><b>小学校の清掃</b>大池小学校</figcaption></figure>
+      <figure><img src="img/p/g-gutter.jpg" alt="側溝のふたを外し、中にたまった泥をかき出す参加者" width="600" height="800" loading="lazy" decoding="async"><figcaption><b>側溝の清掃</b>中伊豆入口〜カインズ</figcaption></figure>
+      <figure><img src="img/p/g-kirigamine.jpg" alt="霧ヶ峰高原の草原で、十数人の参加者が並んで撮った集合写真" width="1000" height="750" loading="lazy" decoding="async"><figcaption><b>姉妹都市・諏訪市での外来植物の除去</b>霧ヶ峰高原でオオハンゴンソウを除去（2026年7月）</figcaption></figure>
+      <figure><img src="img/p/g-event.jpg" alt="Clean Vibesのベストを着て、たらいに乗って川を進む参加者" width="600" height="800" loading="lazy" decoding="async"><figcaption><b>たらい乗り競争</b>伊東市の伝統行事に参加</figcaption></figure>
+      <figure><img src="img/p/g-dinner.jpg" alt="テーブルを囲んで、笑顔で手を振る参加者たち" width="1000" height="750" loading="lazy" decoding="async"><figcaption><b>仲間との交流</b></figcaption></figure>
     </div>
-    <p class="acts-note">地域の高校生や子どもたちと一緒に清掃することもあります。伊豆伊東高校の前では、高校の野球部・バスケットボール部や学童野球の子どもたちなど、約70人で側溝の泥や古い植木を取り除きました。</p>
+    <p class="acts-note">伊豆伊東高校の前では、野球部・バスケットボール部、学童野球の子どもたちと約70人で、側溝の泥や古い植木を取り除きました。</p>
   </div>
 </section>
 
@@ -686,10 +799,9 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 <section class="section soft" id="before-after">
   <div class="wrap">
     <div class="sec-head">
+      <span class="en" aria-hidden="true">BEFORE / AFTER</span>
       <h2>作業の前と後</h2>
-      <p class="sec-lead">どの写真も、左が作業の前、右が作業の後です。</p>
     </div>
-    <p class="swipe-hint">横にスワイプすると、ほかの写真も見られます。</p>
     <ul class="ba-grid">
       <li><figure><img src="img/p/ba-ditch.jpg" alt="大池小学校の通学路の用水路。草に覆われた状態（左）と、草を取り除いた後（右）" width="900" height="900" loading="lazy" decoding="async"><figcaption>大池小学校の通学路の用水路の美化</figcaption></figure></li>
       <li><figure><img src="img/p/ba-edge.jpg" alt="草が伸びた路肩と側溝（左）と、草を取って清掃した後（右）" width="900" height="900" loading="lazy" decoding="async"><figcaption>路肩・側溝の美化と清掃</figcaption></figure></li>
@@ -705,22 +817,23 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 <section class="section band-blue" id="method">
   <div class="wrap">
     <div class="sec-head">
+      <span class="en" aria-hidden="true">METHOD</span>
       <h2>防草の方法</h2>
-      <p class="sec-lead">私たちが作業するのは、子どもやペットも行き交う道や公園です。雨が降れば、水は側溝から海へと流れていきます。そのため、除草剤は使いません。5つの工程で、雑草が生えにくい状態をつくります。</p>
+      <p class="sec-lead">子どもやペットが行き交う道。雨水は側溝から海へ。だから除草剤は使わず、5つの工程で仕上げます。</p>
     </div>
     <ol class="steps5">
-      <li><span class="num" aria-hidden="true">01</span><h3>ほじる</h3><p>雑草や根、たまった土を、道具で取り除きます。防草では、この下地づくりがとても大切だと考えています。</p></li>
-      <li><span class="num" aria-hidden="true">02</span><h3>掃く</h3><p>細かな土やごみを、ほうきでできるだけ取り除きます。土そのものをしっかり取りたい場所では、ブロワーではなく、コシの強いほうきを使います。</p></li>
-      <li><span class="num" aria-hidden="true">03</span><h3>焼く</h3><p>表面に残った雑草の根や種を、ガスバーナーの熱で処理します。火を使うため、経験者が担当し、消火の準備をしてから行います。</p></li>
-      <li><span class="num" aria-hidden="true">04</span><h3>埋める</h3><p>目地や隙間を、水で固まる砂や土で埋めます。場所に合わせて、市販の資材と、行政から支給していただいた資材を使い分けています。</p></li>
-      <li><span class="num" aria-hidden="true">05</span><h3>まく</h3><p>最後に水をまいて、埋めた材料を固めます。あわせてアルカリ性の水もまき、雑草が生えにくくなるか経過を確かめています。</p><span class="badge">検証中</span></li>
+      <li><span class="num" aria-hidden="true">01</span><h3>ほじる</h3><p>雑草と根、たまった土を取り除く。防草の要になる下地づくり。</p></li>
+      <li><span class="num" aria-hidden="true">02</span><h3>掃く</h3><p>細かな土まで、コシの強いほうきで掃き出す。</p></li>
+      <li><span class="num" aria-hidden="true">03</span><h3>焼く</h3><p>残った根や種を、ガスバーナーの熱で処理。経験者が担当し、消火の準備をして行います。</p></li>
+      <li><span class="num" aria-hidden="true">04</span><h3>埋める</h3><p>目地や隙間を、水で固まる砂や土で埋める。市販品と行政支給の資材を使い分けます。</p></li>
+      <li><span class="num" aria-hidden="true">05</span><h3>まく</h3><p>水をまいて固める。アルカリ性の水の効果も確かめています。</p><span class="badge">検証中</span></li>
     </ol>
     <div class="step-photos">
-      <figure><img src="img/p/step-hojiru.jpg" alt="道路の縁の目地から、道具で根や土をかき出す参加者" width="527" height="700" loading="lazy" decoding="async"><figcaption><b>ほじる</b>目地にたまった土や根をかき出します。</figcaption></figure>
-      <figure><img src="img/p/step-haku.jpg" alt="ほうきとちりとりを置いて、歩道の縁で作業する参加者" width="525" height="700" loading="lazy" decoding="async"><figcaption><b>掃く</b>ほうきとちりとりで、細かな土まで集めます。</figcaption></figure>
-      <figure><img src="img/p/step-umeru.jpg" alt="道路の縁の目地の横に置いた、砂の入った容器" width="527" height="700" loading="lazy" decoding="async"><figcaption><b>埋める</b>目地に詰める資材を用意します。</figcaption></figure>
+      <figure><img src="img/p/step-hojiru.jpg" alt="道路の縁の目地から、道具で根や土をかき出す参加者" width="527" height="700" loading="lazy" decoding="async"><figcaption><b>ほじる</b></figcaption></figure>
+      <figure><img src="img/p/step-haku.jpg" alt="ほうきとちりとりを置いて、歩道の縁で作業する参加者" width="525" height="700" loading="lazy" decoding="async"><figcaption><b>掃く</b></figcaption></figure>
+      <figure><img src="img/p/step-umeru.jpg" alt="道路の縁の目地の横に置いた、砂の入った容器" width="527" height="700" loading="lazy" decoding="async"><figcaption><b>埋める</b></figcaption></figure>
     </div>
-    <p class="no-herb">どの工程でも、除草剤は使いません。</p>
+    <p class="no-herb">除草剤不使用</p>
 
     <h3 class="sub-h">使っている道具</h3>
     <div class="tool-photos">
@@ -734,20 +847,20 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
         <ul>
           <li class="fav"><span class="fav-tag">いちばんの相棒</span><b>草取り一番</b><small>清水製作所 モンブラン</small><span>太い根も細かい根も絡め取り、狭い隙間までしっかりほじれます。この道具なしに、Clean Vibesの「ほじる」はありえません。</span><a class="buy ext" href="https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%B3%E3%83%96%E3%83%A9%E3%83%B3%20%E8%8D%89%E5%8F%96%E3%82%8A%E4%B8%80%E7%95%AA" target="_blank" rel="noopener">Amazonで見る</a></li>
           <li><b>根こそぎ草抜き</b><small>千吉 SGJ-10</small><span>細かい根を取ります。</span><a class="buy ext" href="https://www.amazon.co.jp/dp/B003VUWO0K" target="_blank" rel="noopener">Amazonで見る</a></li>
-          <li><b>パワーグリップ付草取り</b><small>千吉 SGT-16PW</small><span>頑固な根を、力を入れてほじるときに使います。</span><a class="buy ext" href="https://www.amazon.co.jp/dp/B079YNXRB3" target="_blank" rel="noopener">Amazonで見る</a></li>
+          <li><b>パワーグリップ付草取り</b><small>千吉 SGT-16PW</small><span>頑固な根に。</span><a class="buy ext" href="https://www.amazon.co.jp/dp/B079YNXRB3" target="_blank" rel="noopener">Amazonで見る</a></li>
         </ul>
       </div>
       <div class="tool-group">
         <p class="tool-step">②掃く</p>
         <ul>
-          <li class="fav"><span class="fav-tag">仕上がりの決め手</span><b>外苑ほうき</b><small>アズマ工業 名匠168</small><span>活動を始めた頃から使い続けているほうきです。コシが強く、溝の奥の砂や土までしっかりかき出せます。</span><a class="buy ext" href="https://www.amazon.co.jp/dp/B004D2I0M6" target="_blank" rel="noopener">Amazonで見る</a></li>
-          <li><b>手箕（てみ）</b><small>千吉 ECOテミ 小</small><span>集めた砂や草をすくいます。土のう袋やガラ袋に入れやすい大きさです。</span><a class="buy ext" href="https://www.amazon.co.jp/s?k=%E5%8D%83%E5%90%89%20ECO%E3%83%86%E3%83%9F%20%E5%B0%8F" target="_blank" rel="noopener">Amazonで見る</a></li>
+          <li class="fav"><span class="fav-tag">仕上がりの決め手</span><b>外苑ほうき</b><small>アズマ工業 名匠168</small><span>活動を始めた頃から使い続けている一本。溝の奥の砂までかき出せます。</span><a class="buy ext" href="https://www.amazon.co.jp/dp/B004D2I0M6" target="_blank" rel="noopener">Amazonで見る</a></li>
+          <li><b>手箕（てみ）</b><small>千吉 ECOテミ 小</small><span>土のう袋に入れやすい大きさ。</span><a class="buy ext" href="https://www.amazon.co.jp/s?k=%E5%8D%83%E5%90%89%20ECO%E3%83%86%E3%83%9F%20%E5%B0%8F" target="_blank" rel="noopener">Amazonで見る</a></li>
         </ul>
       </div>
       <div class="tool-group">
         <p class="tool-step">③焼く</p>
         <ul>
-          <li><b>ガスバーナー</b><span>ガスは、地元企業の株式会社マルヰエナジー様からご提供いただいています。</span></li>
+          <li><b>ガスバーナー</b><span>ガスは株式会社マルヰエナジー様にご提供いただいています。</span></li>
         </ul>
       </div>
       <div class="tool-group">
@@ -761,18 +874,18 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
       <div class="tool-group">
         <p class="tool-step">⑤まく</p>
         <ul>
-          <li><b>セスキ炭酸ソーダ</b><small>ニチガ</small><span>水に溶かして、アルカリ性の水をつくります（効果を検証中）。</span><a class="buy ext" href="https://www.amazon.co.jp/s?k=%E3%83%8B%E3%83%81%E3%82%AC%20%E3%82%BB%E3%82%B9%E3%82%AD%E7%82%AD%E9%85%B8%E3%82%BD%E3%83%BC%E3%83%80" target="_blank" rel="noopener">Amazonで見る</a></li>
+          <li><b>セスキ炭酸ソーダ</b><small>ニチガ</small><span>アルカリ性の水に（効果を検証中）。</span><a class="buy ext" href="https://www.amazon.co.jp/s?k=%E3%83%8B%E3%83%81%E3%82%AC%20%E3%82%BB%E3%82%B9%E3%82%AD%E7%82%AD%E9%85%B8%E3%82%BD%E3%83%BC%E3%83%80" target="_blank" rel="noopener">Amazonで見る</a></li>
         </ul>
       </div>
     </div>
 
     <h3 class="sub-h">防草の成果と新しい試み</h3>
     <div class="effect2 grid-2">
-      <div class="card hl"><span class="chip">これまでの成果</span><h4>オレンジビーチの歩道で、雑草を防げています</h4><p>防草の施工は、オレンジビーチの約800mの歩道から始まりました。カインズの「雑草ストッパー」（水で固まる砂）で施工し、全体のおよそ8〜9割で雑草を防げています。完璧ではないので、何度でも手入れに通います。</p></div>
-      <div class="card"><span class="chip">新しい試み</span><h4>モルタルを使った防草<span class="badge">検証中</span></h4><p>2026年11月から、モルタルを使った防草の実証実験を始めました。効果はこれから確かめます。</p></div>
+      <div class="card hl"><span class="chip">これまでの成果</span><h4>オレンジビーチの歩道 約800m</h4><p>雑草ストッパーで施工し、およそ8〜9割で雑草を防げています。完璧ではないので、手入れに通い続けます。</p></div>
+      <div class="card"><span class="chip">新しい試み</span><h4>モルタルを使った防草<span class="badge">検証中</span></h4><p>2026年11月から実証実験中。</p></div>
     </div>
 
-    <p class="caution">この方法をほかの場所で行うときは、必ず管理者の許可を得てください。火を使う工程は、経験のある人が担当してください。</p>
+    <p class="caution">ほかの場所で行うときは、管理者の許可を。火を使う工程は経験者が担当してください。</p>
 
     <details class="refs">
       <summary>参考にしている研究</summary>
@@ -781,7 +894,7 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
         <li>火を当てたときの効き方は、草の種類や育ち具合で大きく変わる（Ascard、1995年、<a href="https://doi.org/10.1111/j.1365-3180.1995.tb01636.x" target="_blank" rel="noopener">Weed Research 35巻</a>）</li>
         <li>舗装された場所では、いくつかの方法の組み合わせや、雑草が生えにくい舗装が有効（Rask &amp; Kristoffersen、2007年、<a href="https://doi.org/10.1111/j.1365-3180.2007.00579.x" target="_blank" rel="noopener">Weed Research 47巻</a>）</li>
       </ul>
-      <p class="refs-note">※研究で分かっている一般的な知見です。私たちの方法の効果を示すものではありません。</p>
+      <p class="refs-note">※一般的な知見で、私たちの方法の効果を示すものではありません。</p>
     </details>
   </div>
 </section>
@@ -791,13 +904,14 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
   <div class="wrap">
     <figure class="photo-band"><img src="img/p/hero-kids.jpg" alt="子どもたちが書いた「CLEAN VIBES! ありがとう」の横断幕を手に、活動後に集まった参加者" width="1600" height="1200" loading="lazy" decoding="async"><figcaption>土日祝の朝、一緒にまちへ。</figcaption></figure>
     <div class="sec-head">
+      <span class="en" aria-hidden="true">JOIN</span>
       <h2>参加方法</h2>
-      <p class="welcome">伊東市内で、主に土日祝の<span class="nw">朝6:30から</span><span class="nw">7:30ごろまで</span>活動しています。<br>初めての方、親子、観光で来られた方も歓迎します。</p>
+      <p class="welcome">主に土日祝の<span class="nw">朝6:30〜7:30ごろ</span>、伊東市内で。<br>初めての方、親子、観光の方も歓迎です。</p>
     </div>
     <ol class="join-steps">
-      <li><span class="step-n">STEP 1</span><h3>活動カレンダーを見る</h3><p>日程と場所は毎回変わり、Instagramの「活動カレンダー」でお知らせしています。天気で変更することもあるので、参加の前にご確認ください。</p><a class="btn btn-outline" href="https://www.instagram.com/clean_vibes_ito/" target="_blank" rel="noopener">活動カレンダーを見る</a></li>
-      <li><span class="step-n">STEP 2</span><h3>InstagramのDMで申し込む</h3><p>「参加希望日・お名前・人数」を、InstagramのDMでお送りください。</p><a class="btn btn-primary" href="https://ig.me/m/clean_vibes_ito" target="_blank" rel="noopener">DMで申し込む</a></li>
-      <li><span class="step-n">STEP 3</span><h3>当日、軍手を持って参加する</h3><p>持ち物は軍手だけで大丈夫です。道具はある程度こちらで用意します。</p></li>
+      <li><span class="step-n">STEP 1</span><h3>活動カレンダーを見る</h3><p>日程と場所は毎回変わります。天気で変更することも。</p><a class="btn btn-outline" href="https://www.instagram.com/clean_vibes_ito/" target="_blank" rel="noopener">活動カレンダーを見る</a></li>
+      <li><span class="step-n">STEP 2</span><h3>InstagramのDMで申し込む</h3><p>参加希望日・お名前・人数を送ってください。</p><a class="btn btn-primary" href="https://ig.me/m/clean_vibes_ito" target="_blank" rel="noopener">DMで申し込む</a></li>
+      <li><span class="step-n">STEP 3</span><h3>当日、軍手を持って参加する</h3><p>持ち物は軍手だけ。道具は、ある程度こちらで用意します。</p></li>
     </ol>
     <div class="join-photos">
       <img src="img/p/group-rain.jpg" alt="雨の日に、車の前で撮った参加者の集合写真" width="1100" height="825" loading="lazy" decoding="async">
@@ -810,32 +924,33 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 <section class="section" id="record">
   <div class="wrap">
     <div class="sec-head">
+      <span class="en" aria-hidden="true">RECORD</span>
       <h2>実績</h2>
     </div>
     <div class="proof grid-2">
       <div class="card">
         <span class="chip">表彰・感謝状</span>
         <h3>静岡県道路利用者会議 会長表彰</h3>
-        <p>令和7年度の道路愛護優良団体表彰で、公共施設の清掃活動について感謝状をいただきました（2025年9月11日）。</p>
+        <p>令和7年度 道路愛護優良団体表彰（2025年9月11日）</p>
         <div class="award2">
           <img src="img/sm/award-best-action.jpg" alt="関東商工会議所連合会からの表彰状" width="236" height="176" loading="lazy" decoding="async">
-          <div><h3>関東商工会議所連合会 会長表彰（ベスト・アクション）</h3><p>なぎさ公園駐車場の白線の引き直しや除草など、まちづくりへの貢献を評価していただきました（2025年）。</p></div>
+          <div><h3>関東商工会議所連合会 会長表彰（ベスト・アクション）</h3><p>なぎさ公園駐車場の白線引き直し・除草など（2025年）</p></div>
         </div>
         <div class="award2 tall">
           <img src="img/p/award-oike.jpg" alt="伊東市立大池小学校と同校PTAからの感謝状" width="284" height="420" loading="lazy" decoding="async">
-          <div><h3>伊東市立大池小学校・同PTA 感謝状</h3><p>小学校での清掃ボランティアについて、校長先生とPTA会長から感謝状をいただきました（2025年11月17日）。</p></div>
+          <div><h3>伊東市立大池小学校・同PTA 感謝状</h3><p>小学校での清掃ボランティアに対して（2025年11月17日）</p></div>
         </div>
       </div>
       <div class="card">
         <span class="chip">行政との協働</span>
         <h3>しずおかアダプトロード・プログラム</h3>
-        <p>伊東市、静岡県熱海土木事務所と同意書を取り交わし、国道135号の湯川交差点〜なぎさ公園の約1kmで、清掃や除草を行っています。</p>
+        <p>伊東市・静岡県熱海土木事務所と同意書を締結。国道135号 湯川交差点〜なぎさ公園の約1kmを担当しています。</p>
         <p class="note"><a class="ext" href="https://www.pref.shizuoka.jp/machizukuri/doro/doroiji/1040923/1029261.html" target="_blank" rel="noopener">制度について（静岡県）</a></p>
       </div>
       <div class="card">
         <span class="chip">助成</span>
         <h3>セブン-イレブン記念財団「環境市民活動助成」</h3>
-        <p>2025年度の環境市民活動助成をいただきました。</p>
+        <p>2025年度</p>
         <p class="note"><a class="ext" href="https://www.7midori.org/" target="_blank" rel="noopener">セブン-イレブン記念財団について</a></p>
       </div>
       <div class="card">
@@ -884,15 +999,14 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
   <div class="wrap support-grid">
     <div>
       <div class="sec-head">
+        <span class="en" aria-hidden="true">SUPPORT</span>
         <h2>活動を支援する</h2>
       </div>
       <div class="prose">
-        <p>活動には、道具や資材が欠かせません。いただいたご支援は、その購入に大切に使います。企業・団体の皆さまからの協賛も歓迎しています。</p>
-        <p>Amazonの「ほしい物リスト」からも、ご支援いただけます。</p>
-        <p>これまでに物品や資材でご支援くださった皆さま、本当にありがとうございます。</p>
+        <p>ご支援は、道具や資材の購入に使います。企業・団体の協賛も歓迎しています。</p>
       </div>
       <div class="sponsors">
-        <p class="sponsors-title">活動を支えてくださる伊東市内の企業</p>
+        <p class="sponsors-title">応援企業</p>
         <ul>
           <li><a class="ext" href="https://www.maruta-izu.com/" target="_blank" rel="noopener">MARUTA株式会社 様</a><small>活動資材のご提供</small></li>
           <li><a class="ext" href="https://arcre.jp/" target="_blank" rel="noopener">株式会社アクリ 様</a><small>活動資材のご提供</small></li>
@@ -913,6 +1027,7 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 <section class="section" id="profile">
   <div class="wrap">
     <div class="sec-head">
+      <span class="en" aria-hidden="true">PROFILE</span>
       <h2>団体概要</h2>
     </div>
     <div class="profile">
@@ -921,8 +1036,8 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
         <dt>テーマ</dt><dd>綺麗なまちを後世へ</dd>
         <dt>活動開始</dt><dd>2022年4月（伊東のオレンジビーチから）</dd>
         <dt>拠点</dt><dd>静岡県伊東市</dd>
-        <dt>活動日時・場所</dt><dd>主に土日祝の朝6:30〜7:30ごろ、伊東市内の各所（日程・場所は毎回変わります。Instagramの「活動カレンダー」でお知らせしています）</dd>
-        <dt>活動回数</dt><dd>累計500回以上（2026年10月時点）。年間100回以上のペースで活動しています。</dd>
+        <dt>活動日時・場所</dt><dd>主に土日祝の朝6:30〜7:30ごろ／伊東市内各所（Instagramの活動カレンダーでお知らせ）</dd>
+        <dt>活動回数</dt><dd>累計500回以上（2026年10月時点）、年間100回以上のペース</dd>
         <dt>表彰・感謝状</dt><dd>静岡県道路利用者会議 会長表彰（2025年9月）<br>関東商工会議所連合会 会長表彰（ベスト・アクション、2025年）<br>伊東市立大池小学校・同PTA 感謝状（2025年11月）</dd>
         <dt>助成</dt><dd>セブン-イレブン記念財団 2025年度「環境市民活動助成」</dd>
         <dt>行政との協働</dt><dd>しずおかアダプトロード・プログラム（国道135号 湯川交差点〜なぎさ公園の約1km）</dd>
@@ -936,12 +1051,13 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
 <section class="section soft" id="contact">
   <div class="wrap">
     <div class="sec-head">
+      <span class="en" aria-hidden="true">CONTACT</span>
       <h2>お問い合わせ</h2>
-      <p class="sec-lead">活動へのご参加、自分のまちで始めたい方のご相談、支援・協賛、取材などのお問い合わせは、次のどちらかでご連絡ください。</p>
+      <p class="sec-lead">参加・ご相談・協賛・取材など、お気軽にどうぞ。</p>
     </div>
     <div class="contact-ways grid-2">
-      <div class="card"><h3>InstagramのDM</h3><p>活動への参加の申し込みも、こちらで受け付けています。</p><a class="btn btn-primary" href="https://ig.me/m/clean_vibes_ito" target="_blank" rel="noopener">InstagramのDMを送る</a></div>
-      <div class="card"><h3>メール</h3><p>代表の大竹に、直接メールでご連絡いただけます。</p><p class="mail"><a href="mailto:ka@oh-life.co.jp">ka@oh-life.co.jp</a></p></div>
+      <div class="card"><h3>InstagramのDM</h3><p>参加の申し込みもこちらから。</p><a class="btn btn-primary" href="https://ig.me/m/clean_vibes_ito" target="_blank" rel="noopener">InstagramのDMを送る</a></div>
+      <div class="card"><h3>メール</h3><p>代表 大竹に直接届きます。</p><p class="mail"><a href="mailto:ka@oh-life.co.jp">ka@oh-life.co.jp</a></p></div>
     </div>
   </div>
 </section>
@@ -972,10 +1088,10 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
   <div class="wrap footer-bottom">
     <details>
       <summary>アクセス解析について</summary>
-      <p>このサイトでは、内容の改善のためにGoogleアナリティクスを使い、Cookieを通じて閲覧状況やSNSへのリンクのクリック数を集計しています。集計結果は公開しません。氏名やメールアドレスを、計測データとして送ることはありません。広告向けの機能は無効にしています。</p>
+      <p>Googleアナリティクス（Cookie）で、閲覧状況とSNSへのリンクのクリック数を集計しています。氏名やメールアドレスは送らず、広告向けの機能は無効にしています。</p>
       <p><a class="ext" href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleによるデータの利用</a> ／ <a class="ext" href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener">計測を止める方法（ブラウザ拡張）</a></p>
     </details>
-    <p class="copyright">最終更新：2026年11月　© 2022 Clean Vibes</p>
+    <p class="copyright">最終更新：2026年12月　© 2022 Clean Vibes</p>
   </div>
 </footer>
 
@@ -1110,7 +1226,7 @@ h1,h2,h3,.welcome,.quote p{word-break:auto-phrase}
   if (document.readyState === 'complete') startLenis(); else window.addEventListener('load', startLenis);
 
   /* 見出しを1文字ずつに分ける（英単語はまとめる） */
-  document.querySelectorAll('.section h2, .news h2').forEach(function(h){
+  document.querySelectorAll('.section h2, .news h2, .en').forEach(function(h){
     if (h.children.length) return;
     var text = h.textContent; h.setAttribute('aria-label', text);
     var parts = text.match(/[A-Za-z0-9]+|\s+|./g) || [], i = 0, out = '';
