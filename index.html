@@ -557,29 +557,28 @@ body{letter-spacing:.07em;line-height:2}
 .site-nav a:hover{color:var(--navy);text-decoration-thickness:2px;text-decoration-color:var(--teal)}
 .site-nav a.nav-cta{border:0;border-radius:999px;padding:9px 24px;background:var(--yellow);font-weight:700}
 @media (max-width:1180px){.js .site-nav a{font-family:var(--display);font-weight:700}.js .site-nav::after{font-weight:700}}
-/* トップ */
-.hero{position:relative}
-.hero::before{content:"";position:absolute;top:0;right:0;bottom:0;width:44%;background:var(--mist);clip-path:polygon(30% 0,100% 0,100% 100%,0 100%)}
-.hero::after{content:"";position:absolute;right:0;bottom:0;width:34%;height:12px;background:var(--blue);clip-path:polygon(4% 0,100% 0,100% 100%,0 100%)}
-.hero-grid{position:relative;z-index:1;grid-template-rows:1fr auto auto auto auto auto 1fr;grid-template-areas:". photo" "script photo" "label photo" "h1 photo" "lead photo" "btns photo" ". photo"}
-.hero-script{grid-area:script;justify-self:start;font-family:"Dancing Script",cursive;font-weight:600;font-size:clamp(28px,2.8vw,40px);line-height:1;letter-spacing:0;color:var(--teal);transform:rotate(-6deg);transform-origin:left bottom;margin-bottom:12px}
-.hero-label{justify-self:start;background:var(--navy);color:#fff;font-size:13px;font-weight:700;letter-spacing:.14em;padding:5px 14px;line-height:1.6}
-.hero h1{margin-top:22px;font-family:var(--display);font-weight:800;font-size:clamp(34px,4.4vw,68px);line-height:1.5;letter-spacing:.08em}
-.hero h1 .mark{background:linear-gradient(transparent 80%,rgba(0,163,159,.32) 80%);padding:0}
-.hero .lead{margin-top:18px;font-family:var(--display);font-weight:600;font-size:clamp(17px,1.4vw,20px);letter-spacing:.12em;color:var(--navy)}
-.hero .btn-row{margin-top:32px}
-.hero-photo{box-shadow:none;isolation:isolate}
-.hero-photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--teal);z-index:-1}
-.js .hero-photo.rv-img{overflow:visible}
-.js .hero-photo.rv-img img{transform:none}
+/* トップ：写真を大きく、文字は山の部分に（人には重ねない） */
+.hero{position:relative;background:var(--deep);overflow:hidden}
+.hero::before,.hero::after{content:none}
+.hero-photo{position:relative;margin:0;box-shadow:none}
+.hero-photo img{display:block;width:100%;height:auto}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(165deg,rgba(12,24,46,.66) 0%,rgba(12,24,46,.34) 30%,rgba(12,24,46,0) 50%);pointer-events:none}
+.hero-photo figcaption{z-index:1;right:20px;bottom:20px;background:rgba(255,255,255,.92);font-size:12.5px;letter-spacing:.1em}
+.hero-copy{position:absolute;z-index:2;left:6vw;top:clamp(36px,6.4vw,120px);color:#fff}
+.hero-label{display:flex;align-items:center;gap:14px;color:#fff;font-size:13px;font-weight:700;letter-spacing:.26em;line-height:1.6}
+.hero-label::before{content:"";flex:none;width:44px;height:1px;background:rgba(255,255,255,.85)}
+.hero h1{margin-top:22px;color:#fff;font-family:var(--display);font-weight:800;font-size:clamp(40px,5.2vw,88px);line-height:1.45;letter-spacing:.12em;text-shadow:0 2px 30px rgba(0,0,0,.28)}
+.hero .lead{margin-top:20px;color:#fff;font-family:var(--display);font-weight:600;font-size:clamp(16px,1.3vw,20px);letter-spacing:.2em;text-shadow:0 1px 14px rgba(0,0,0,.35)}
 @media (max-width:900px){
-  .hero::before{width:70%;bottom:auto;height:220px;clip-path:polygon(40% 0,100% 0,100% 100%)}
-  .hero::after{display:none}
-  .hero-grid{grid-template-rows:none;grid-template-areas:"script" "label" "h1" "photo" "lead" "btns"}
-  .hero h1{margin-top:16px;font-size:clamp(32px,9.6vw,56px)}
-  .hero-photo::before{display:none}
-  .hero-photo::after{content:"";position:absolute;left:0;bottom:-10px;width:64%;height:10px;background:var(--blue);clip-path:polygon(0 0,100% 0,96% 100%,0 100%)}
-  .hero .lead{margin-top:28px}
+  .hero{display:flex;flex-direction:column;background-color:var(--deep);background-image:var(--noise)}
+  .hero-copy{order:-1;position:relative;left:auto;top:auto;padding:36px 20px 32px}
+  .hero-label{font-size:12px;letter-spacing:.16em;gap:10px}
+  .hero-label::before{width:28px}
+  .hero h1{margin-top:14px;font-size:clamp(32px,9.4vw,52px);letter-spacing:.1em}
+  .hero .lead{margin-top:14px;font-size:15px;letter-spacing:.14em}
+  .hero-photo{margin:0;width:100%}
+  .hero-photo::after{content:none}
+  .hero-photo figcaption{right:10px;bottom:10px;font-size:11.5px}
 }
 /* 数字の帯 */
 .facts li{border-left:2px solid var(--teal-lt)}
@@ -666,13 +665,11 @@ body{letter-spacing:.07em;line-height:2}
 
 <!-- トップ -->
 <section class="hero" id="top">
-  <div class="hero-grid">
-    <p class="hero-script" aria-hidden="true">Clean Vibes</p>
+  <figure class="hero-photo"><img src="img/p/hero-omuro.jpg" alt="大室山を背に、反射ベストを着て並んだ参加者の集合写真" width="1600" height="1205" fetchpriority="high" decoding="async"><figcaption>大室山のふもとで</figcaption></figure>
+  <div class="hero-copy">
     <p class="hero-label">静岡県伊東市の美化・防草ボランティア</p>
-    <h1><span class="line"><span>綺麗なまちを、</span></span><span class="line"><span><span class="mark">後世へ。</span></span></span></h1>
-    <figure class="hero-photo"><img src="img/p/hero-omuro.jpg" alt="大室山を背に、反射ベストを着て並んだ参加者の集合写真" width="1600" height="1205" fetchpriority="high" decoding="async"><figcaption>大室山のふもとで</figcaption></figure>
+    <h1><span class="line"><span>綺麗なまちを、</span></span><span class="line"><span>後世へ。</span></span></h1>
     <p class="lead">市民の手で、伊東のまちを美しく。</p>
-    <div class="btn-row"><a class="btn btn-primary" href="#join">活動に参加する</a><a class="btn btn-outline" href="#about">Clean Vibesとは</a></div>
   </div>
 </section>
 
@@ -1131,7 +1128,7 @@ body{letter-spacing:.07em;line-height:2}
 
   /* スマホ下部の固定ボタン：トップのボタンが画面から外れたら表示する */
   var bar = document.querySelector('.mobile-bar');
-  var heroBtns = document.querySelector('.hero .btn-row');
+  var heroBtns = document.querySelector('.hero');
   if (bar && heroBtns && 'IntersectionObserver' in window) {
     new IntersectionObserver(function(entries){
       var e = entries[0];
