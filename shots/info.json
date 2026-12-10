@@ -1,0 +1,918 @@
+{
+ "pc": {
+  "title": "社会福祉法人 上天草市社会福祉協議会〈公式〉",
+  "H": 8584,
+  "body": {
+   "tag": "BODY",
+   "cls": "",
+   "text": "お知らせ\n社協について\n行事予定\n広報誌\nよくあるご質問\n対象から探す\n目的から探す\nお問い合わせ\n龍ヶ岳町\n松島町\n大矢野町\n姫戸町\n龍ヶ岳町\nInforma",
+   "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+   "size": "16px",
+   "weight": "400",
+   "color": "rgb(51, 51, 51)",
+   "ls": "0.64px",
+   "lh": "28.8px"
+  },
+  "h1": [
+   {
+    "tag": "H1",
+    "cls": "",
+    "text": "",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "16px",
+    "weight": "700",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "28.8px"
+   }
+  ],
+  "h2": [
+   {
+    "tag": "H2",
+    "cls": "",
+    "text": "Information",
+    "font": "Puritan, sans-serif",
+    "size": "22px",
+    "weight": "700",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "30.8px"
+   },
+   {
+    "tag": "H2",
+    "cls": "",
+    "text": "どんなことをお探しですか？\n目的から探す",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "36px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "2.88px",
+    "lh": "57.6px"
+   },
+   {
+    "tag": "H2",
+    "cls": "",
+    "text": "あなたに合う事業を見つけましょう！\n対象から探す",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "36px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "2.88px",
+    "lh": "57.6px"
+   },
+   {
+    "tag": "H2",
+    "cls": "",
+    "text": "News\nお知らせ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "60px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "4.8px",
+    "lh": "60px"
+   }
+  ],
+  "h3": [
+   {
+    "tag": "H3",
+    "cls": "",
+    "text": "地域の方へ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "36px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "2.88px",
+    "lh": "50.4px"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "text": "ボランティアご希望の方へ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "36px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "2.88px",
+    "lh": "50.4px"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "text": "ご高齢の方へ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "36px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "2.88px",
+    "lh": "50.4px"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "text": "障がいのある方へ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "36px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "2.88px",
+    "lh": "50.4px"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "text": "子育て中の方へ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "36px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "2.88px",
+    "lh": "50.4px"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "text": "生活支援ご希望の方へ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "36px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "2.88px",
+    "lh": "50.4px"
+   }
+  ],
+  "p": [
+   {
+    "tag": "P",
+    "cls": "method",
+    "text": "対象から探す",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "28.8px"
+   },
+   {
+    "tag": "P",
+    "cls": "method",
+    "text": "目的から探す",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "28.8px"
+   },
+   {
+    "tag": "P",
+    "cls": "",
+    "text": "11月分【参加者募集】令和8年熊本地震被災地支援 災害ボランティア送迎バスの運行について",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "16px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "28.8px"
+   },
+   {
+    "tag": "P",
+    "cls": "btn_detail",
+    "text": "詳しくみる",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "38.4px"
+   },
+   {
+    "tag": "P",
+    "cls": "photo",
+    "text": "",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "38.4px"
+   },
+   {
+    "tag": "P",
+    "cls": "photo",
+    "text": "",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "38.4px"
+   }
+  ],
+  "nav": [
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "16px",
+    "weight": "700",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "28.8px"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "お知らせ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "13px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "18.2px"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "社協について",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "13px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "18.2px"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "行事予定",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "13px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "18.2px"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "広報誌",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "13px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "18.2px"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "よくあるご質問",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "13px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.64px",
+    "lh": "18.2px"
+   }
+  ],
+  "blocks": [
+   {
+    "tag": "DIV",
+    "id": "splash_logo",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 0,
+    "text": ""
+   },
+   {
+    "tag": "HEADER",
+    "id": "gHeader",
+    "cls": "upMove",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 150,
+    "text": "お知らせ 社協について 行事予定 広報誌 よくあるご質問 対象から探す 目的から探す お問い合わせ"
+   },
+   {
+    "tag": "DIV",
+    "id": "mainVisual",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 688,
+    "text": "龍ヶ岳町 松島町 大矢野町 姫戸町 龍ヶ岳町"
+   },
+   {
+    "tag": "DIV",
+    "id": "newsPickup",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 101,
+    "text": "Information 11月分【参加者募集】令和8年熊本地震被災地支援 災害ボランティア送迎バスの運行について"
+   },
+   {
+    "tag": "DIV",
+    "id": "contents",
+    "cls": "toppage",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 6272,
+    "text": "どんなことをお探しですか？ 目的から探す 詳しくみる 相談したい 知りたい 参加したい 利用したい 貢献したい あなたに合う事業を見つけましょう！ 対象から探す 詳しくみる # 01 Local Resident 地域の方へ 主に上天草市にお住まいのみなさん・勤務されている 方々"
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 660,
+    "text": "# 01 Local Resident 地域の方へ 主に上天草市にお住まいのみなさん・勤務されている 方々を対象にした事業を行なっています。"
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 660,
+    "text": "# 02 Volunteer ボランティアご希望の方へ 災害発生時のボランティア活動や、子ども向けの ボランティア活動・体験学習を行なっています。"
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 660,
+    "text": "# 03 Elderly people ご高齢の方へ ご高齢の方向けの日常生活サポートをはじめ、 イベント・レクリエーション活動などを行なっています。"
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 660,
+    "text": "# 04 People with disabilities 障がいのある方へ 障がいのある子どもたちの一時預かりや送迎、 視覚障がい者の方向けの事業を行なっています。"
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 660,
+    "text": "# 05 Child-rearing generations 子育て中の方へ 子どもの一時預かりやイベント開催・体験活動など、 地域の中で子どもを育む活動を行なっています。"
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 660,
+    "text": "# 06 Life support service 生活支援ご希望の方へ 認知症の方や生活でお困りの方向けに、 最適な支援方法を提案・サポートしています。"
+   },
+   {
+    "tag": "FOOTER",
+    "id": "gFooter",
+    "cls": "toppage",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 1423,
+    "text": "Contact ご相談&お問い合わせ 本所（松島町支所） 松島 大矢野町支所 大矢野 姫戸町支所 姫戸 龍ヶ岳町支所 龍ヶ岳 〒861-6102 熊本県上天草市松島町合津3433-52（本所） tel. 0969-56-2455 fax. 0969-56-2613 トップ お知ら"
+   }
+  ],
+  "fonts": [
+   "Noto Sans JP 400",
+   "Noto Sans JP 500",
+   "Noto Sans JP 600",
+   "Noto Sans JP 700",
+   "Puritan 700",
+   "Ramaraja 400"
+  ]
+ },
+ "pc_reqs": [
+  "stylesheet https://fonts.googleapis.com/earlyaccess/notosansjp.css",
+  "stylesheet https://fonts.googleapis.com/css2?family=Puritan:wght@700&family=Ramaraja&display=swap",
+  "stylesheet https://kamiamakusasi-syakyo.jp/css/swiper.min.css",
+  "stylesheet https://kamiamakusasi-syakyo.jp/css/base.css",
+  "stylesheet https://kamiamakusasi-syakyo.jp/css/base_animation.css",
+  "stylesheet https://kamiamakusasi-syakyo.jp/css/common.css",
+  "stylesheet https://kamiamakusasi-syakyo.jp/css/wp.css",
+  "stylesheet https://kamiamakusasi-syakyo.jp/wordpress/wp-content/themes/kamiamakusa/style.css",
+  "script https://kamiamakusasi-syakyo.jp/js/head.js",
+  "script https://www.googletagmanager.com/gtag/js?id=G-KYMMBCWWV8",
+  "script https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+  "script https://kamiamakusasi-syakyo.jp/js/jquery.animation.js",
+  "script https://kamiamakusasi-syakyo.jp/js/common.js",
+  "script https://kamiamakusasi-syakyo.jp/js/swiper-bundle.min.js",
+  "stylesheet https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;700&display=swap",
+  "script https://www.googletagmanager.com/gtm.js?id=GTM-P3BVKC2T",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.119.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.107.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.117.woff2",
+  "font https://fonts.gstatic.com/s/puritan/v25/845dNMgkAJ2VTtIozCbfUdmp-g.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFYwQgP.woff2",
+  "font https://fonts.gstatic.com/s/ramaraja/v17/SlGTmQearpYAYG1CACIjoHE.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.112.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.110.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.114.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.96.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.95.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.92.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.106.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.81.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.118.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.116.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.115.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.111.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.108.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.101.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.100.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.93.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.113.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.86.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.99.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.109.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.98.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.105.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.103.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.102.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.89.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.63.woff2"
+ ],
+ "sp": {
+  "title": "社会福祉法人 上天草市社会福祉協議会〈公式〉",
+  "H": 8927,
+  "body": {
+   "tag": "BODY",
+   "cls": "",
+   "text": "龍ヶ岳町\n松島町\n大矢野町\n姫戸町\n龍ヶ岳町\nInformation\n\n11月分【参加者募集】令和8年熊本地震被災地支援 災害ボランティア送迎バスの運行について",
+   "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+   "size": "14px",
+   "weight": "400",
+   "color": "rgb(51, 51, 51)",
+   "ls": "0.56px",
+   "lh": "28px"
+  },
+  "h1": [
+   {
+    "tag": "H1",
+    "cls": "",
+    "text": "",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "14px",
+    "weight": "700",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "28px"
+   }
+  ],
+  "h2": [
+   {
+    "tag": "H2",
+    "cls": "",
+    "text": "Information",
+    "font": "Puritan, sans-serif",
+    "size": "16px",
+    "weight": "700",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "22.4px"
+   },
+   {
+    "tag": "H2",
+    "cls": "",
+    "text": "どんなことをお探しですか？\n目的から探す",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "1.44px",
+    "lh": "28.8px"
+   },
+   {
+    "tag": "H2",
+    "cls": "",
+    "text": "あなたに合う事業を見つけましょう！\n対象から探す",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "1.44px",
+    "lh": "28.8px"
+   },
+   {
+    "tag": "H2",
+    "cls": "",
+    "text": "News\nお知らせ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "26px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "2.08px",
+    "lh": "26px"
+   }
+  ],
+  "h3": [
+   {
+    "tag": "H3",
+    "cls": "",
+    "text": "地域の方へ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "1.44px",
+    "lh": "25.2px"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "text": "ボランティアご希望の方へ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "1.44px",
+    "lh": "25.2px"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "text": "ご高齢の方へ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "1.44px",
+    "lh": "25.2px"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "text": "障がいのある方へ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "1.44px",
+    "lh": "25.2px"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "text": "子育て中の方へ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "1.44px",
+    "lh": "25.2px"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "text": "生活支援ご希望の方へ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "18px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "1.44px",
+    "lh": "25.2px"
+   }
+  ],
+  "p": [
+   {
+    "tag": "P",
+    "cls": "method",
+    "text": "対象から探す",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "28px"
+   },
+   {
+    "tag": "P",
+    "cls": "method",
+    "text": "目的から探す",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "28px"
+   },
+   {
+    "tag": "P",
+    "cls": "",
+    "text": "11月分【参加者募集】令和8年熊本地震被災地支援 災害ボランティア送迎バスの運行について",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "14px",
+    "weight": "500",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "28px"
+   },
+   {
+    "tag": "P",
+    "cls": "btn_detail",
+    "text": "詳しくみる",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "28px"
+   },
+   {
+    "tag": "P",
+    "cls": "photo",
+    "text": "",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "28px"
+   },
+   {
+    "tag": "P",
+    "cls": "photo",
+    "text": "",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "28px"
+   }
+  ],
+  "nav": [
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "14px",
+    "weight": "700",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "28px"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "お知らせ",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "13px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "18.2px"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "社協について",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "13px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "18.2px"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "行事予定",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "13px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "18.2px"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "広報誌",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "13px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "18.2px"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "よくあるご質問",
+    "font": "\"Noto Sans JP\", YuGothic, sans-serif",
+    "size": "13px",
+    "weight": "600",
+    "color": "rgb(51, 51, 51)",
+    "ls": "0.56px",
+    "lh": "18.2px"
+   }
+  ],
+  "blocks": [
+   {
+    "tag": "DIV",
+    "id": "splash_logo",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 0,
+    "text": ""
+   },
+   {
+    "tag": "HEADER",
+    "id": "gHeader",
+    "cls": "upMove",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 80,
+    "text": ""
+   },
+   {
+    "tag": "DIV",
+    "id": "mainVisual",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 438,
+    "text": "龍ヶ岳町 松島町 大矢野町 姫戸町 龍ヶ岳町"
+   },
+   {
+    "tag": "DIV",
+    "id": "newsPickup",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 248,
+    "text": "Information 11月分【参加者募集】令和8年熊本地震被災地支援 災害ボランティア送迎バスの運行について"
+   },
+   {
+    "tag": "DIV",
+    "id": "contents",
+    "cls": "toppage",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 6220,
+    "text": "どんなことをお探しですか？ 目的から探す 詳しくみる 相談したい 知りたい 参加したい 利用したい 貢献したい あなたに合う事業を見つけましょう！ 対象から探す 詳しくみる # 01 Local Resident 地域の方へ 主に上天草市にお住まいのみなさん・勤務されている方々を"
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 422,
+    "text": "# 01 Local Resident 地域の方へ 主に上天草市にお住まいのみなさん・勤務されている方々を対象にした事業を行なっています。"
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 422,
+    "text": "# 02 Volunteer ボランティアご希望の方へ 災害発生時のボランティア活動や、子ども向けのボランティア活動・体験学習を行なっています。"
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 422,
+    "text": "# 03 Elderly people ご高齢の方へ ご高齢の方向けの日常生活サポートをはじめ、イベント・レクリエーション活動などを行なっています。"
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 422,
+    "text": "# 04 People with disabilities 障がいのある方へ 障がいのある子どもたちの一時預かりや送迎、視覚障がい者の方向けの事業を行なっています。"
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 422,
+    "text": "# 05 Child-rearing generations 子育て中の方へ 子どもの一時預かりやイベント開催・体験活動など、地域の中で子どもを育む活動を行なっています。"
+   },
+   {
+    "tag": "SECTION",
+    "id": "",
+    "cls": "",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 397,
+    "text": "# 06 Life support service 生活支援ご希望の方へ 認知症の方や生活でお困りの方向けに、最適な支援方法を提案・サポートしています。"
+   },
+   {
+    "tag": "FOOTER",
+    "id": "gFooter",
+    "cls": "toppage",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(51, 51, 51)",
+    "h": 1929,
+    "text": "Contact ご相談&お問い合わせ 本所（松島町支所） 松島 大矢野町支所 大矢野 姫戸町支所 姫戸 龍ヶ岳町支所 龍ヶ岳 〒861-6102 熊本県上天草市松島町合津3433-52（本所） tel. 0969-56-2455 fax. 0969-56-2613 トップ お知ら"
+   }
+  ],
+  "fonts": [
+   "Noto Sans JP 400",
+   "Noto Sans JP 500",
+   "Noto Sans JP 600",
+   "Noto Sans JP 700",
+   "Puritan 700",
+   "Ramaraja 400"
+  ]
+ },
+ "sp_reqs": [
+  "stylesheet https://fonts.googleapis.com/earlyaccess/notosansjp.css",
+  "stylesheet https://fonts.googleapis.com/css2?family=Puritan:wght@700&family=Ramaraja&display=swap",
+  "stylesheet https://kamiamakusasi-syakyo.jp/css/swiper.min.css",
+  "stylesheet https://kamiamakusasi-syakyo.jp/css/base.css",
+  "stylesheet https://kamiamakusasi-syakyo.jp/css/base_animation.css",
+  "stylesheet https://kamiamakusasi-syakyo.jp/css/common.css",
+  "stylesheet https://kamiamakusasi-syakyo.jp/css/wp.css",
+  "stylesheet https://kamiamakusasi-syakyo.jp/wordpress/wp-content/themes/kamiamakusa/style.css",
+  "script https://kamiamakusasi-syakyo.jp/js/head.js",
+  "script https://www.googletagmanager.com/gtag/js?id=G-KYMMBCWWV8",
+  "script https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js",
+  "script https://kamiamakusasi-syakyo.jp/js/jquery.animation.js",
+  "script https://kamiamakusasi-syakyo.jp/js/common.js",
+  "script https://kamiamakusasi-syakyo.jp/js/swiper-bundle.min.js",
+  "stylesheet https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;700&display=swap",
+  "script https://www.googletagmanager.com/gtm.js?id=GTM-P3BVKC2T",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.107.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.117.woff2",
+  "font https://fonts.gstatic.com/s/puritan/v25/845dNMgkAJ2VTtIozCbfUdmp-mjFVeo.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFYwQgP-FVthw.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.119.woff2",
+  "font https://fonts.gstatic.com/s/ramaraja/v17/SlGTmQearpYAYG1CACIjoHFYajQV.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.112.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.110.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.114.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.96.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.95.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.92.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.106.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.81.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.118.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.116.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.115.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.111.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.108.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.101.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.100.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.93.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.113.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.86.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.99.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.109.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.98.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.105.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.103.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.102.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.89.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.63.woff2"
+ ]
+}
