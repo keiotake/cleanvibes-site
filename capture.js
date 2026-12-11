@@ -1,6 +1,6 @@
 const { chromium, devices } = require('playwright');
 const fs = require('fs');
-const url = 'https://kamiamakusasi-syakyo.jp/';
+const url = 'https://www.sanwa-packing.co.jp/';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 (async () => {
   const b = await chromium.launch();
