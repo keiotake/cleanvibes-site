@@ -1,0 +1,822 @@
+{
+ "pc": {
+  "title": "三和パッキング工業株式会社｜大阪・自動車部品メーカー（ガスケット・ヒートインシュレータ等のシーリングを開発・製造）",
+  "H": 6188,
+  "body": {
+   "tag": "BODY",
+   "cls": "",
+   "text": "私たちについて\n\n製品情報\n\n品質と機能性の追求\nお知らせ\n採用情報\nお問い合わせ\nJP\nEN\nすべては明日の最先端のために\nすべては明日の最先端のために\nすべ",
+   "font": "\"Noto Sans JP\", sans-serif",
+   "size": "7.5px",
+   "weight": "400",
+   "color": "rgb(0, 0, 0)",
+   "ls": "normal",
+   "lh": "normal"
+  },
+  "h1": [
+   {
+    "tag": "H1",
+    "cls": "txt04",
+    "text": "すべては明日の最先端のために",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "35.28px",
+    "weight": "900",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "45.864px"
+   }
+  ],
+  "h2": [
+   {
+    "tag": "H2",
+    "cls": "c-ttl01__main",
+    "text": "私たちについて",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "41.25px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "H2",
+    "cls": "c-ttl01__main",
+    "text": "製品情報",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "41.25px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "H2",
+    "cls": "main__rtl",
+    "text": "品質と\n機能性の追求",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "45px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "45px"
+   },
+   {
+    "tag": "H2",
+    "cls": "c-ttl01__main",
+    "text": "お知らせ",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "41.25px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "H2",
+    "cls": "c-ttl01__main",
+    "text": "採用情報",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "41.25px",
+    "weight": "700",
+    "color": "rgb(255, 255, 255)",
+    "ls": "normal",
+    "lh": "normal"
+   }
+  ],
+  "h3": [
+   {
+    "tag": "H3",
+    "cls": "txt__ttl",
+    "text": "01　ガスケット",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "16.5px",
+    "weight": "700",
+    "color": "rgb(0, 0, 0)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "H3",
+    "cls": "txt__ttl",
+    "text": "02　 ヒートインシュレータ",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "16.5px",
+    "weight": "700",
+    "color": "rgb(0, 0, 0)",
+    "ls": "normal",
+    "lh": "normal"
+   }
+  ],
+  "p": [
+   {
+    "tag": "P",
+    "cls": "parent",
+    "text": "製品情報",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "13.5px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "P",
+    "cls": "wrap__ttl",
+    "text": "すべては明日の最先端のために",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "35.28px",
+    "weight": "900",
+    "color": "rgb(255, 255, 255)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "P",
+    "cls": "txt01 fs60",
+    "text": "世界12拠点展開",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "45.072px",
+    "weight": "900",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "P",
+    "cls": "txt02 op fs45",
+    "text": "1945年創業",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "33.696px",
+    "weight": "900",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "P",
+    "cls": "txt03 fs77",
+    "text": "独自の特許取得\nモーメントバスター",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "57.744px",
+    "weight": "900",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "P",
+    "cls": "txt04 fs77",
+    "text": "設立70年を超える歴史",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "57.744px",
+    "weight": "900",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   }
+  ],
+  "nav": [
+   {
+    "tag": "A",
+    "cls": "logo fig",
+    "text": "",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "13.5px",
+    "weight": "400",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "私たちについて",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "13.5px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "ガスケット",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "12px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "ヒートインシュレータ",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "12px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "品質と機能性の追求",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "13.5px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "お知らせ",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "13.5px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   }
+  ],
+  "blocks": [
+   {
+    "tag": "HEADER",
+    "id": "i-header",
+    "cls": "l-header",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 59,
+    "text": "私たちについて 製品情報 品質と機能性の追求 お知らせ 採用情報 お問い合わせ JP EN"
+   },
+   {
+    "tag": "DIV",
+    "id": "first-panel",
+    "cls": "panel",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 0,
+    "text": "すべては明日の最先端のために"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-mv",
+    "cls": "s-mv",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 805,
+    "text": "すべては明日の最先端のために すべては明日の最先端のために すべては明日の最先端のために"
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "pin-spacer",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 1697,
+    "text": "世界12拠点展開 1945年創業 独自の特許取得 モーメントバスター 設立70年を超える歴史 高い品質と技術力 世界のクルマに使われる技術 圧倒的シェア率 大手自動車メーカー Tier1"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-lead",
+    "cls": "s-lead",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 841,
+    "text": "世界12拠点展開 1945年創業 独自の特許取得 モーメントバスター 設立70年を超える歴史 高い品質と技術力 世界のクルマに使われる技術 圧倒的シェア率 大手自動車メーカー Tier1"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-about",
+    "cls": "s-about",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 711,
+    "text": "ABOUT US ABOUT US ABOUT US ABOUT US ABOUT US ABOUT US 私たちについて シーリングに係わるさまざまな要請に確かな答えを用意すること、それは私たちの信念であり、誇りです。 READ MORE"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-product",
+    "cls": "s-product bg-r",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 783,
+    "text": "PRODUCTS PRODUCTS PRODUCTS PRODUCTS PRODUCTS PRODUCTS 製品情報 三和パッキング工業は、自動車用のガスケット、 ヒートインシュレータを製造・販売している会社です。 01 ガスケット 02 ヒートインシュレータ 01 ガスケット "
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-quality",
+    "cls": "s-quality",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 720,
+    "text": "QUALITY QUALITY QUALITY QUALITY QUALITY FUNCTIONALITY FUNCTIONALITY FUNCTIONALITY FUNCTIONALITY FUNCTIONALITY 品質と 機能性の追求 QUALITY & FUNCTIONA"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-news",
+    "cls": "s-news",
+    "bg": "rgb(255, 255, 255)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 541,
+    "text": "information お知らせ READ MORE 2026.09.16 豊中市社会福祉協議会様へ「レトルトカレー」の寄付をさせていただきました。 2026.08.26 部門長・海外拠点責任者合同会議を行いました。 2026.08.07 夏季休業のお知らせ 2026.07.25"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-recruit",
+    "cls": "s-recruit",
+    "bg": "rgb(252, 56, 68)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 489,
+    "text": "RECRUIT 採用情報 ENTRY"
+   },
+   {
+    "tag": "FOOTER",
+    "id": "i-footer",
+    "cls": "l-footer",
+    "bg": "rgb(237, 240, 240)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 357,
+    "text": "〒561-0845 大阪府豊中市利倉2丁目18番5号 TEL 06-6863-0761 / FAX 06-6863-0769 お問い合わせ 私たちについて お知らせ 採用情報 製品情報 ガスケット ヒートインシュレータ 品質と機能性の追求 プライバシーポリシー Copyright"
+   }
+  ],
+  "fonts": [
+   "Noto Sans JP 400",
+   "Noto Sans JP 500",
+   "Noto Sans JP 700"
+  ]
+ },
+ "pc_reqs": [
+  "stylesheet https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&Noto+Sans:wght@400;500;700&display=swap",
+  "stylesheet https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/css/swiper-bundle.css?1684142545907",
+  "stylesheet https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/css/simplebar.css",
+  "stylesheet https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/css/style.css?ver=1706492669",
+  "stylesheet https://www.sanwa-packing.co.jp/wordpress/wp-includes/css/classic-themes.min.css?ver=6.2.16",
+  "stylesheet https://www.sanwa-packing.co.jp/wordpress/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=5.8.5",
+  "stylesheet https://www.sanwa-packing.co.jp/wordpress/wp-content/plugins/contact-form-7-multi-step-module/resources/cf7msm.css?ver=4.3.1",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-includes/js/jquery/jquery.min.js?ver=3.6.4",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.0",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/jquery-3.4.1.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/gsap.min.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/ScrollTrigger.min.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/simplebar.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/swiper.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/inview.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/base.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/custom.js?1689125735512",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=5.8.5",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/plugins/contact-form-7/includes/js/index.js?ver=5.8.5",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/plugins/contact-form-7-multi-step-module/resources/cf7msm.min.js?ver=4.3.1",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFYwQgP.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.119.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.118.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.115.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.117.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.103.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.116.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.112.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.111.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.105.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.92.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.100.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.107.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.113.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.114.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.108.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.110.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.109.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.101.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.104.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.87.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.106.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.89.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.91.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.86.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFow2oe2EcP5pp0erwTqsSWs9Jezazjcb4.102.woff2"
+ ],
+ "sp": {
+  "title": "三和パッキング工業株式会社｜大阪・自動車部品メーカー（ガスケット・ヒートインシュレータ等のシーリングを開発・製造）",
+  "H": 5811,
+  "body": {
+   "tag": "BODY",
+   "cls": "",
+   "text": "MENU\nMENU\n私たちについて\n\n製品情報\n\n品質と機能性の追求\nお知らせ\n採用情報\nお問い合わせ\nJP\nEN\nすべては明日の最先端のために\n\n世界12拠点",
+   "font": "\"Noto Sans JP\", sans-serif",
+   "size": "10.4px",
+   "weight": "400",
+   "color": "rgb(0, 0, 0)",
+   "ls": "normal",
+   "lh": "normal"
+  },
+  "h1": [
+   {
+    "tag": "H1",
+    "cls": "txt04",
+    "text": "すべては明日の最先端のために",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "22.88px",
+    "weight": "900",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "29.744px"
+   }
+  ],
+  "h2": [
+   {
+    "tag": "H2",
+    "cls": "c-ttl01__main",
+    "text": "私たちについて",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "22.88px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "H2",
+    "cls": "c-ttl01__main",
+    "text": "製品情報",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "22.88px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "H2",
+    "cls": "main__rtl",
+    "text": "品質と機能性の追求",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "22.88px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "22.88px"
+   },
+   {
+    "tag": "H2",
+    "cls": "c-ttl01__main",
+    "text": "お知らせ",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "22.88px",
+    "weight": "700",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "H2",
+    "cls": "c-ttl01__main",
+    "text": "採用情報",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "22.88px",
+    "weight": "700",
+    "color": "rgb(255, 255, 255)",
+    "ls": "normal",
+    "lh": "normal"
+   }
+  ],
+  "h3": [
+   {
+    "tag": "H3",
+    "cls": "txt__ttl",
+    "text": "01　ガスケット",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "22.88px",
+    "weight": "700",
+    "color": "rgb(0, 0, 0)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "H3",
+    "cls": "txt__ttl",
+    "text": "02　 ヒートインシュレータ",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "22.88px",
+    "weight": "700",
+    "color": "rgb(0, 0, 0)",
+    "ls": "normal",
+    "lh": "normal"
+   }
+  ],
+  "p": [
+   {
+    "tag": "P",
+    "cls": "parent",
+    "text": "製品情報",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "14.56px",
+    "weight": "700",
+    "color": "rgb(255, 255, 255)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "P",
+    "cls": "wrap__ttl",
+    "text": "すべては明日の最先端のために",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "15.6px",
+    "weight": "900",
+    "color": "rgb(255, 255, 255)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "P",
+    "cls": "txt01 fs60",
+    "text": "世界12拠点展開",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "16.653px",
+    "weight": "900",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "P",
+    "cls": "txt02 op fs45",
+    "text": "1945年創業",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "14.547px",
+    "weight": "900",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "P",
+    "cls": "txt03 fs77",
+    "text": "独自の特許取得\nモーメントバスター",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "20.787px",
+    "weight": "900",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "P",
+    "cls": "txt04 fs77",
+    "text": "設立70年を超える歴史",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "20.787px",
+    "weight": "900",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   }
+  ],
+  "nav": [
+   {
+    "tag": "A",
+    "cls": "logo fig",
+    "text": "",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "18.72px",
+    "weight": "400",
+    "color": "rgb(252, 56, 68)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "私たちについて",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "14.56px",
+    "weight": "700",
+    "color": "rgb(255, 255, 255)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "ガスケット",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "12.48px",
+    "weight": "700",
+    "color": "rgb(255, 255, 255)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "ヒートインシュレータ",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "12.48px",
+    "weight": "700",
+    "color": "rgb(255, 255, 255)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "品質と機能性の追求",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "14.56px",
+    "weight": "700",
+    "color": "rgb(255, 255, 255)",
+    "ls": "normal",
+    "lh": "normal"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "text": "お知らせ",
+    "font": "\"Noto Sans JP\", sans-serif",
+    "size": "14.56px",
+    "weight": "700",
+    "color": "rgb(255, 255, 255)",
+    "ls": "normal",
+    "lh": "normal"
+   }
+  ],
+  "blocks": [
+   {
+    "tag": "HEADER",
+    "id": "i-header",
+    "cls": "l-header",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 62,
+    "text": "MENU MENU 私たちについて 製品情報 品質と機能性の追求 お知らせ 採用情報 お問い合わせ JP EN"
+   },
+   {
+    "tag": "DIV",
+    "id": "first-panel",
+    "cls": "panel",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 0,
+    "text": "すべては明日の最先端のために"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-mv",
+    "cls": "s-mv",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 665,
+    "text": "すべては明日の最先端のために"
+   },
+   {
+    "tag": "DIV",
+    "id": "",
+    "cls": "pin-spacer",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 1395,
+    "text": "世界12拠点展開 1945年創業 独自の特許取得 モーメントバスター 設立70年を超える歴史 高い品質と技術力 世界のクルマに使われる技術 圧倒的シェア率 大手自動車メーカー Tier1"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-lead",
+    "cls": "s-lead",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 598,
+    "text": "世界12拠点展開 1945年創業 独自の特許取得 モーメントバスター 設立70年を超える歴史 高い品質と技術力 世界のクルマに使われる技術 圧倒的シェア率 大手自動車メーカー Tier1"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-about",
+    "cls": "s-about",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 611,
+    "text": "ABOUT US ABOUT US ABOUT US ABOUT US ABOUT US ABOUT US 私たちについて シーリングに係わるさまざまな要請に確かな答えを用意すること、それは私たちの信念であり、誇りです。 READ MORE"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-product",
+    "cls": "s-product bg-r",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 611,
+    "text": "PRODUCTS PRODUCTS PRODUCTS PRODUCTS PRODUCTS PRODUCTS 製品情報 三和パッキング工業は、自動車用のガスケット、 ヒートインシュレータを製造・販売している会社です。 01 ガスケット 02 ヒート インシュレータ 金属部品の間に挿"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-quality",
+    "cls": "s-quality",
+    "bg": "rgba(0, 0, 0, 0)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 676,
+    "text": "QUALITY QUALITY QUALITY QUALITY QUALITY FUNCTIONALITY FUNCTIONALITY FUNCTIONALITY FUNCTIONALITY FUNCTIONALITY 品質と機能性の追求 QUALITY & FUNCTIONAL"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-news",
+    "cls": "s-news",
+    "bg": "rgb(255, 255, 255)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 706,
+    "text": "information お知らせ READ MORE 2026.09.16 豊中市社会福祉協議会様へ「レトルトカレー」の寄付をさせていただきました。 2026.08.26 部門長・海外拠点責任者合同会議を行いました。 2026.08.07 夏季休業のお知らせ 2026.07.25"
+   },
+   {
+    "tag": "SECTION",
+    "id": "i-recruit",
+    "cls": "s-recruit",
+    "bg": "rgb(252, 56, 68)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 439,
+    "text": "RECRUIT 採用情報 ENTRY"
+   },
+   {
+    "tag": "FOOTER",
+    "id": "i-footer",
+    "cls": "l-footer",
+    "bg": "rgb(237, 240, 240)",
+    "bgimg": "none",
+    "color": "rgb(0, 0, 0)",
+    "h": 609,
+    "text": "〒561-0845 大阪府豊中市利倉2丁目18番5号 TEL 06-6863-0761 / FAX 06-6863-0769 お問い合わせ 私たちについて お知らせ 採用情報 製品情報 ガスケット ヒートインシュレータ 品質と機能性の追求 プライバシーポリシー Copyright"
+   }
+  ],
+  "fonts": [
+   "Noto Sans JP 400",
+   "Noto Sans JP 500",
+   "Noto Sans JP 700"
+  ]
+ },
+ "sp_reqs": [
+  "stylesheet https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&Noto+Sans:wght@400;500;700&display=swap",
+  "stylesheet https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/css/swiper-bundle.css?1684142545907",
+  "stylesheet https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/css/simplebar.css",
+  "stylesheet https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/css/style.css?ver=1706492669",
+  "stylesheet https://www.sanwa-packing.co.jp/wordpress/wp-includes/css/classic-themes.min.css?ver=6.2.16",
+  "stylesheet https://www.sanwa-packing.co.jp/wordpress/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=5.8.5",
+  "stylesheet https://www.sanwa-packing.co.jp/wordpress/wp-content/plugins/contact-form-7-multi-step-module/resources/cf7msm.css?ver=4.3.1",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-includes/js/jquery/jquery.min.js?ver=3.6.4",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.0",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/jquery-3.4.1.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/gsap.min.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/ScrollTrigger.min.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/simplebar.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/swiper.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/inview.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/base.js",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/themes/sanwa_original/js/custom.js?1689125735512",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=5.8.5",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/plugins/contact-form-7/includes/js/index.js?ver=5.8.5",
+  "script https://www.sanwa-packing.co.jp/wordpress/wp-content/plugins/contact-form-7-multi-step-module/resources/cf7msm.min.js?ver=4.3.1",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFYwQgP-FVthw.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.119.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.118.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.115.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.117.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.103.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.116.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.112.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.111.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.105.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.92.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.100.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.107.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.113.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.114.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.108.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.110.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.109.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.101.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.104.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.87.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.106.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.89.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.91.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.86.woff2",
+  "font https://fonts.gstatic.com/s/notosansjp/v57/-F62fjtqLzI2JPCgQBnw7HFowwII2lcnk-AFfrgQrvWXpdFg3KXxAMsKMbdN.102.woff2"
+ ]
+}
