@@ -80,7 +80,7 @@ b,strong{font-weight:700}
 .wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
 .skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:300}
 .skip:focus{left:12px;top:12px}
-h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-feature-settings:"palt"}
+h1,h2,h3,h4,.sec-lead,.welcome,.vbig p,.lead-facts li{word-break:auto-phrase;font-feature-settings:"palt"}
 .nw{white-space:nowrap}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ext::after{content:"↗";font-size:.85em;margin-left:3px}
@@ -117,7 +117,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 .brand{position:relative;z-index:102;display:flex;align-items:center;gap:10px;color:var(--navy);text-decoration:none;line-height:1;white-space:nowrap}
 .brand img{width:36px;height:36px}
 .brand-name{display:block;font-weight:700;font-size:21px;letter-spacing:.02em}
-.brand-sub{display:block;margin-top:5px;font-size:9.5px;font-weight:500;letter-spacing:.34em;color:var(--muted)}
+.brand-sub{display:block;margin-top:6px;font-size:11px;font-weight:500;letter-spacing:.06em;color:var(--muted)}
 .site-nav{display:flex;align-items:center;gap:30px}
 .nav-list{display:flex;gap:28px}
 .nav-list a{position:relative;display:block;padding:6px 0;color:var(--navy);font-size:13.5px;font-weight:700;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
@@ -147,7 +147,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
   .nav-open .brand,.nav-open .menu-btn{color:#fff}
   .nav-open .brand-sub{color:rgba(255,255,255,.8)}
 }
-@media (max-width:380px){.brand-name{font-size:18px}.brand-sub{letter-spacing:.2em}.brand img{width:32px;height:32px}}
+@media (max-width:380px){.brand-name{font-size:18px}.brand-sub{font-size:10px;letter-spacing:.02em}.brand img{width:32px;height:32px}}
 
 /* ===== トップ：巨大な英字と、縦長の写真3枚 ===== */
 .hero{position:relative;background:var(--pale);overflow:hidden;height:clamp(520px,50vw,calc(100svh - var(--hd) - 37px))}
@@ -155,7 +155,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 .hero-en{display:flex;flex-direction:column;color:var(--blue);font-family:var(--cond);font-weight:700;font-size:min(9.6vw,165px);line-height:.92;letter-spacing:.005em}
 .hero-en span{display:block}
 .hero h1{margin-top:.5vw;color:var(--navy);font-weight:900;font-size:clamp(20px,2.45vw,42px);line-height:1.5;letter-spacing:.04em}
-.hero-sub{margin-top:6px;color:var(--muted);font-weight:700;font-size:clamp(11px,.95vw,14px);letter-spacing:.12em}
+.hero-sub{margin-top:6px;color:var(--navy);font-weight:500;font-size:clamp(13px,1.2vw,18px);letter-spacing:.1em}
 .hero-strips{position:absolute;left:43vw;top:3.2vw;display:flex;gap:2.9vw;height:calc(100% - 6.4vw)}
 .hero-strips figure{width:17.5vw;height:100%;margin:0;overflow:hidden;background:#C9D9D2}
 .hero-strips img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
@@ -168,45 +168,28 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
   .hero-copy{position:static;transform:none;padding:22px 20px 0}
   .hero-en{font-size:min(24vw,140px);line-height:.9}
   .hero h1{margin-top:10px;font-size:clamp(21px,6.4vw,34px)}
-  .hero-sub{font-size:12px}
+  .hero-sub{font-size:14px}
 }
 
 /* ===== 事実が散らばる帯（青） ===== */
 .lead{position:relative;background:var(--blue);color:#fff;padding:100px 0;overflow:hidden}
 .lead-pin{position:relative}
-.lead-big{display:none}
 .lead-facts{display:flex;flex-wrap:wrap;justify-content:center;gap:18px 34px;width:min(var(--wrap),100% - 40px);margin-inline:auto}
 .lead-facts li{font-weight:900;line-height:1.35;letter-spacing:.04em;text-align:center;white-space:nowrap}
 .lead-facts small{display:block;font-size:.5em;font-weight:700;letter-spacing:.08em}
 .f-s{font-size:clamp(15px,1.4vw,21px)}.f-m{font-size:clamp(20px,2.35vw,34px)}.f-l{font-size:clamp(26px,4vw,58px)}
-.lead.lead-on{padding:0;height:300vh;overflow:visible}
+.lead.lead-on{padding:0;height:220vh;overflow:visible}
 .lead-on .lead-pin{position:sticky;top:var(--hd);height:calc(100vh - var(--hd));height:calc(100svh - var(--hd));overflow:hidden}
 .lead-on .lead-facts{display:block;width:auto;margin:0}
 .lead-on .lead-facts li{position:absolute;left:50%;top:50%;opacity:0;will-change:transform,opacity}
-.lead-on .lead-big{display:block;position:absolute;left:0;white-space:nowrap;color:rgba(255,255,255,.1);font-weight:900;font-size:clamp(56px,8.4vw,128px);line-height:1;letter-spacing:.04em;will-change:transform}
-.lead-on .lb1{top:16%}.lead-on .lb2{top:62%}
-@media (max-width:900px){.lead.lead-on{height:240vh}.f-l{font-size:clamp(22px,6.6vw,34px)}.f-m{font-size:clamp(16px,4.6vw,24px)}.f-s{font-size:clamp(12px,3.4vw,16px)}}
+@media (max-width:900px){.lead.lead-on{height:200vh}.f-l{font-size:clamp(22px,6.6vw,34px)}.f-m{font-size:clamp(16px,4.6vw,24px)}.f-s{font-size:clamp(12px,3.4vw,16px)}}
 
-/* ===== 輪郭だけの巨大な英字（飾り） ===== */
-.ov-v,.ov-h{position:absolute;z-index:0;pointer-events:none;overflow:hidden;color:transparent;font-weight:700;line-height:1;letter-spacing:.02em;white-space:nowrap;-webkit-text-stroke:1px rgba(255,255,255,.85)}
-.ov-v{top:0;bottom:0;writing-mode:vertical-rl;font-size:clamp(120px,15vw,230px)}
-.ov-v span,.ov-h span{display:inline-block}
-.ov-h{left:0;right:0;font-size:clamp(90px,13vw,200px);-webkit-text-stroke-color:rgba(22,112,188,.3)}
-@media (prefers-reduced-motion:no-preference){
-  .ov-v span{animation:ov-v 40s linear infinite}
-  .ov-h span{animation:ov-h 50s linear infinite}
-  .ov-h.rev span{animation-direction:reverse}
-}
-@keyframes ov-v{to{transform:translateY(-50%)}}
-@media (max-width:900px){.ov-v{display:none}}
-@keyframes ov-h{to{transform:translateX(-50%)}}
 
 /* ===== Clean Vibesとは（青・写真と文字の左右割り） ===== */
 .about{position:relative;background:var(--blue);padding-top:128px;overflow:hidden}
 .about-in{display:grid;grid-template-columns:50% 50%;align-items:center}
 .about-photo{margin:0;position:relative;z-index:1}
 .about-photo img{width:100%}
-.about .ov-v{left:auto;right:0;font-size:clamp(96px,10vw,160px)}
 .about-body{position:relative;z-index:1;padding:48px 14vw 48px 4.6vw}
 .about-body .prose{margin-top:26px;font-size:15px;font-weight:500}
 .about-body .prose p+p{margin-top:1em}
@@ -219,7 +202,6 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 
 /* ===== いま取り組んでいるプロジェクト（青） ===== */
 .projects{position:relative;background:var(--blue);padding:120px 0 140px;overflow:hidden}
-.projects .ov-v{left:0;font-size:clamp(96px,10vw,160px)}
 .pj-in{position:relative;z-index:1;display:grid;grid-template-columns:50% 50%;align-items:start}
 .pj-left{padding:0 3vw 0 10.5vw}
 .pj-note{margin-top:14px;font-size:13px;font-weight:700;letter-spacing:.08em;color:#fff}
@@ -243,6 +225,9 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 .pj-detail .more.ext::after{margin-top:-38px}
 .pj-photo{margin:70px 0 0;background:var(--navy)}
 .pj-photo img{width:100%}
+.pj-photo img+img{display:none}
+.js .pj-photo img{display:block}
+.js .pj-photo img[hidden]{display:none}
 @media (max-width:900px){
   .projects{padding:84px 0 84px}
   .pj-in{grid-template-columns:1fr}
@@ -266,15 +251,10 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 
 /* ===== わたしたちの言葉（紺・斜めの大きな一言） ===== */
 .voices{position:relative;background:var(--navy);padding:120px 0 110px;overflow:hidden}
-.vbig{margin:70px 0 80px;text-align:center}
+.vbig{margin:70px 0 10px;text-align:center}
 .vbig p{display:inline-block;color:#fff;font-weight:900;font-size:clamp(32px,6vw,86px);line-height:1.25;letter-spacing:.02em;transform:rotate(-5deg) skewX(-7deg)}
 .vbig cite{display:block;margin-top:34px;color:var(--mint);font-style:normal;font-size:13.5px;font-weight:700;letter-spacing:.08em}
-.vlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
-.vq{padding:24px 0;border-top:1px solid rgba(255,255,255,.25)}
-.vq p{color:#fff;font-weight:700;font-size:clamp(16px,1.45vw,19px);line-height:1.85}
-.vq p::before{content:"「"}.vq p::after{content:"」"}
-.vq cite{display:block;margin-top:8px;color:var(--mint);font-style:normal;font-size:13px;font-weight:700}
-@media (max-width:800px){.voices{padding:84px 0}.vbig{margin:48px 0 56px}.vlist{grid-template-columns:1fr}}
+@media (max-width:800px){.voices{padding:84px 0}.vbig{margin:48px 0 0}}
 
 /* ===== 活動内容 ===== */
 .section{padding:120px 0}
@@ -306,9 +286,6 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 .m-intro{position:relative;background:var(--pale);overflow:hidden;display:grid;grid-template-columns:50% 50%;align-items:center;padding:24px 0}
 .m-photo{position:relative;z-index:1;margin:0}
 .m-photo img{width:100%}
-.m-ov{position:absolute;left:50%;right:0;top:0;bottom:0;z-index:0}
-.m-ov .ov-h{left:0;right:auto}
-.m-ov .r1{top:6%}.m-ov .r2{bottom:8%}
 .m-body{position:relative;z-index:1;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:end;padding:60px 6vw 60px 8.5vw;max-width:680px}
 .m-body .tate{grid-row:1;writing-mode:vertical-rl;color:var(--blue);font-weight:700;font-size:clamp(34px,3.2vw,46px);line-height:1.05;letter-spacing:.04em}
 .m-body .en{grid-row:1;color:var(--blue);font-weight:700;font-size:clamp(16px,1.4vw,20px);line-height:1.25;letter-spacing:.03em}
@@ -335,28 +312,12 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 .step-photos figcaption{padding-top:10px;color:var(--navy);font-weight:700;font-size:14.5px}
 .no-herb{display:inline-flex;align-items:center;gap:12px;margin-top:44px;padding:12px 30px;background:var(--navy);color:#fff;font-weight:700;font-size:clamp(16px,1.6vw,20px);letter-spacing:.14em}
 .no-herb::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--mint)}
-.tool-photos{display:grid;grid-template-columns:1.25fr 1.15fr .8fr;gap:16px;margin-bottom:32px;align-items:start}
-.tool-photos img{width:100%}
-.tool-photos figcaption{padding-top:8px;font-size:13.5px;color:var(--muted)}
-@media (max-width:700px){.tool-photos{grid-template-columns:1fr 1fr;gap:10px}.tool-photos figure:last-child{display:none}}
-.tools{columns:2;column-gap:48px}
-.tool-group{break-inside:avoid;margin-bottom:34px}
-.tool-step{display:flex;align-items:center;gap:10px;padding-bottom:8px;border-bottom:1px solid var(--navy);color:var(--navy);font-weight:700;font-size:16px}
-.tool-group li{padding:14px 0;border-bottom:1px solid var(--line)}
-.tool-group b{color:var(--navy);font-size:16.5px}
-.tool-group small{margin-left:8px;color:var(--muted);font-size:12.5px}
-.tool-group li>span:not(.fav-tag){display:block;font-size:14px;margin-top:2px}
-.tool-group li.fav{background:var(--pale);padding:16px 16px 14px;border-bottom:0;margin-top:10px}
-.fav-tag{display:inline-block;margin-right:8px;padding:0 10px;background:var(--blue);color:#fff;font-size:12px;font-weight:700;vertical-align:2px}
-.tool-group .buy{display:inline-block;margin-top:6px;font-size:13.5px;font-weight:700}
-@media (max-width:900px){.tools{columns:1}}
 .effect2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .effect2 .card{padding:28px 30px;border:1px solid var(--line)}
 .effect2 .card.hl{background:var(--pale);border-color:var(--pale)}
 .chip{display:block;margin-bottom:6px;color:var(--blue);font-size:13px;font-weight:700;letter-spacing:.06em}
 .effect2 h4{color:var(--navy);font-size:19px;font-weight:700;line-height:1.55;margin-bottom:8px}
 .effect2 p{font-size:14.5px}
-.caution{margin-top:28px;padding-left:16px;border-left:2px solid var(--blue);font-size:14.5px;font-weight:700}
 .refs{margin-top:28px;border-top:1px solid var(--line);padding-top:12px}
 .refs summary{cursor:pointer;font-weight:700;padding:6px 0;color:var(--navy)}
 .refs li{font-size:13.5px;margin-top:6px;padding-left:1em;text-indent:-1em}
@@ -364,8 +325,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 .refs-note{margin-top:10px;font-size:13px;color:var(--muted)}
 @media (max-width:900px){
   .m-intro{grid-template-columns:1fr;padding:0}
-  .m-ov{display:none}
-  .m-body{padding:48px 20px 56px}
+    .m-body{padding:48px 20px 56px}
   .m-detail{padding:72px 0 84px}
   .effect2{grid-template-columns:1fr}
 }
@@ -385,8 +345,10 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 .join-steps p{font-size:14.5px}
 .join-steps .btn{margin-top:auto;align-self:flex-start}
 .join-steps p+.btn{margin-top:22px}
-.join-photos{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:24px;margin-top:56px;align-items:end}
-.join-photos img{width:100%}
+.jbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.jbtns .btn{margin:0;padding:10px 28px}
+.join-steps .jmail{margin-top:12px;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.jmail a{color:inherit}
 .join-banner{background:var(--blue);padding:110px 20px 100px;text-align:center;overflow:hidden}
 .jb-txt{display:inline-flex;flex-direction:column;color:#fff;font-family:var(--cond);font-style:italic;font-weight:700;line-height:.95;transform:rotate(-6deg)}
 .jb-txt .s1{align-self:flex-start;font-size:clamp(22px,2.4vw,34px)}
@@ -399,8 +361,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
   .join-body{padding:72px 0 84px}
   .join-steps{grid-template-columns:1fr}
   .join-steps li,.join-steps li+li{padding:24px 0;border-left:0;border-bottom:1px solid var(--line)}
-  .join-photos{grid-template-columns:1fr;gap:14px}
-  .join-banner{padding:84px 20px 76px}
+    .join-banner{padding:84px 20px 76px}
 }
 
 /* ===== 実績 ===== */
@@ -424,6 +385,8 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 .timeline li::before{content:"";position:absolute;left:-37px;top:9px;width:13px;height:13px;border-radius:50%;background:#fff;border:1px solid var(--blue)}
 .timeline li.goal::before{background:var(--blue)}
 .timeline .when{color:var(--blue);font-weight:700}
+.timeline li.award::before{background:var(--navy);border-color:var(--navy)}
+.tl-badge{display:inline-block;margin-right:10px;padding:3px 11px;border-radius:999px;background:var(--navy);color:#fff;font-size:11.5px;font-weight:700;line-height:1.5;letter-spacing:.08em;vertical-align:1px}
 @media (max-width:900px){
   .proof{grid-template-columns:1fr;gap:44px}
   .award2{grid-template-columns:92px 1fr}.award2 img{width:92px}
@@ -540,13 +503,13 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 </style>
 </head>
 <body>
-<div class="opening" aria-hidden="true"><div class="op-in"><span class="op-logo"><img src="img/logo-mark-180.png" alt="" width="76" height="76"></span><p>綺麗なまちを、後世へ。</p></div></div>
+<div class="opening" aria-hidden="true"><div class="op-in"><span class="op-logo"><img src="img/logo-mark-180.png" alt="" width="76" height="76"></span><p>綺麗なまちを後世へ。</p></div></div>
 <a class="skip" href="#main">本文へ移動</a>
 <p class="site-notice" role="note">ただいま、ホームページの更新作業中です。</p>
 
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand" href="#top"><img src="img/logo-mark-96.png" alt="" width="36" height="36"><span><span class="brand-name">Clean Vibes</span><span class="brand-sub">clean-vibes-ito</span></span></a>
+    <a class="brand" href="#top"><img src="img/logo-mark-96.png" alt="" width="36" height="36"><span><span class="brand-name">Clean Vibes</span><span class="brand-sub">伊東市の美化ボランティア団体</span></span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニュー"><span class="bars" aria-hidden="true"></span><span aria-hidden="true">MENU</span></button>
     <nav class="site-nav" id="site-nav" aria-label="サイト内メニュー">
       <ul class="nav-list">
@@ -568,41 +531,38 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 <!-- トップ -->
 <section class="hero" id="top">
   <div class="hero-copy">
-    <p class="hero-en" aria-hidden="true"><span>CLEAN</span><span>VIBES</span><span>ITO</span></p>
-    <h1>綺麗なまちを、後世へ。</h1>
-    <p class="hero-sub">静岡県伊東市の美化・防草ボランティア</p>
+    <p class="hero-en" aria-hidden="true"><span>CLEAN</span><span>VIBES</span></p>
+    <h1>綺麗なまちを後世へ。</h1>
+    <p class="hero-sub">～後世へ託せるまちを～</p>
   </div>
   <div class="hero-strips">
-    <figure><img src="img/p/card-joints.jpg" alt="反射ベストを着て、道路沿いの目地で防草の作業をする参加者" width="602" height="800" fetchpriority="high" decoding="async"></figure>
-    <figure><img src="img/p/card-ladder.jpg" alt="はしごを使って、道路脇の斜面の木を切る参加者" width="600" height="800" decoding="async"></figure>
-    <figure><img src="img/p/about-branches.jpg" alt="反射ベストを着て、道路脇の木の枝を払う参加者" width="452" height="600" decoding="async"></figure>
+    <figure><img src="img/p/hero-wash.jpg" alt="雨具を着て、道路脇を高圧洗浄機で洗う参加者" width="700" height="1400" fetchpriority="high" decoding="async"></figure>
+    <figure><img src="img/p/hero-sweep.jpg" alt="ほうきで歩道脇を掃く参加者" width="700" height="1400" decoding="async"></figure>
+    <figure><img src="img/p/hero-rail.jpg" alt="バケツの水をかけながら、歩道の柵を洗う参加者" width="700" height="1400" decoding="async"></figure>
   </div>
 </section>
 
 <!-- 事実が散らばる帯 -->
 <section class="lead" id="lead" aria-label="Clean Vibesの概要">
   <div class="lead-pin">
-    <p class="lead-big lb1" aria-hidden="true">歩道を、通学路を、側溝を。</p>
-    <p class="lead-big lb2" aria-hidden="true">綺麗なまちを、後世へ。</p>
     <ul class="lead-facts">
-      <li class="f-m" style="--x:-.30;--y:-.34;--mx:-.15;--my:-.40">2022年4月 活動開始</li>
-      <li class="f-l" style="--x:-.10;--y:-.18;--mx:0;--my:-.21">累計活動回数500回以上</li>
-      <li class="f-s" style="--x:.30;--y:-.33;--mx:.12;--my:-.31">関東商工会議所連合会 会長表彰</li>
-      <li class="f-s" style="--x:.30;--y:-.08;--mx:-.15;--my:-.11">年間100回以上のペース</li>
-      <li class="f-l" style="--x:.08;--y:.06;--mx:0;--my:-.01">除草剤を使わない防草</li>
-      <li class="f-m" style="--x:-.30;--y:.20;--mx:.12;--my:.09">土日祝の朝6:30から</li>
-      <li class="f-s" style="--x:.28;--y:.22;--mx:-.06;--my:.19">しずおかアダプトロード・プログラム</li>
-      <li class="f-m" style="--x:-.02;--y:.34;--mx:0;--my:.29">静岡県道路利用者会議 会長表彰</li>
-      <li class="f-m" style="--x:.28;--y:.39;--mx:.1;--my:.39">2030年、解散が目標</li>
+      <li class="f-m" style="--x:-.3;--y:-.36;--mx:-.12;--my:-.33">2022年4月 活動開始</li>
+      <li class="f-l" style="--x:-.08;--y:-.2;--mx:0;--my:-.18">累計活動回数500回以上</li>
+      <li class="f-s" style="--x:.28;--y:-.34;--mx:.1;--my:-.26">綺麗なまちは市民で実現できる！</li>
+      <li class="f-s" style="--x:.3;--y:-.08;--mx:-.12;--my:-.11">年間100回以上のペース</li>
+      <li class="f-l" style="--x:.06;--y:.04;--mx:0;--my:-.03">除草剤を使わない防草</li>
+      <li class="f-m" style="--x:-.26;--y:.17;--mx:.06;--my:.04">ボランティアは先進的であれ</li>
+      <li class="f-s" style="--x:.27;--y:.19;--mx:0;--my:.11">作業はボランティア、仕上がりはプロ以上を目指す</li>
+      <li class="f-m" style="--x:-.12;--y:.3;--mx:0;--my:.18">美しいまちのポテンシャルは無限大</li>
+      <li class="f-m" style="--x:.28;--y:.33;--mx:0;--my:.27">持続することは目的ではない<br>解散することが目的</li>
     </ul>
   </div>
 </section>
 
 <!-- Clean Vibesとは -->
 <section class="about on-dark" id="about">
-  <p class="ov-v" aria-hidden="true"><span>ABOUT US ABOUT US ABOUT US ABOUT US ABOUT US ABOUT US ABOUT US ABOUT US</span></p>
   <div class="about-in">
-    <figure class="about-photo"><img src="img/p/hero-omuro.jpg" alt="大室山を背に、反射ベストを着て並んだ参加者の集合写真" width="1600" height="1205" loading="lazy" decoding="async"></figure>
+    <figure class="about-photo"><img src="img/p/hero-kids.jpg" alt="子どもたちが書いた「CLEAN VIBES! ありがとう」の横断幕を手に、活動後に集まった参加者" width="1600" height="1200" loading="lazy" decoding="async"></figure>
     <div class="about-body">
       <div class="ttl"><span class="en" aria-hidden="true">ABOUT US</span><h2>Clean Vibesとは</h2></div>
       <div class="prose">
@@ -617,7 +577,6 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 
 <!-- いま取り組んでいるプロジェクト -->
 <section class="projects on-dark" id="projects" aria-labelledby="projects-title">
-  <p class="ov-v" aria-hidden="true"><span>PROJECTS PROJECTS PROJECTS PROJECTS PROJECTS PROJECTS PROJECTS PROJECTS</span></p>
   <div class="pj-in">
     <div class="pj-left">
       <div class="ttl"><span class="en" aria-hidden="true">PROJECTS</span><h2 id="projects-title">いま取り組んでいるプロジェクト</h2></div>
@@ -633,7 +592,11 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
         <div class="pj-detail" id="pj-3"><h3><span class="num">03</span>丸亀製麺前の県道〜八代田トンネル</h3><span class="pj-tag">美化・防草</span><a class="more ext" href="https://www.instagram.com/reel/DfQoZEFyYdz/" target="_blank" rel="noopener">Instagram</a></div>
       </div>
     </div>
-    <figure class="pj-photo"><img src="img/p/hero-kids.jpg" alt="子どもたちが書いた「CLEAN VIBES! ありがとう」の横断幕を手に、活動後に集まった参加者" width="1600" height="1200" loading="lazy" decoding="async"></figure>
+    <figure class="pj-photo">
+      <img data-pj="pj-1" src="img/p/hero-omuro.jpg" alt="さくらの里で、大室山を背に並んだ参加者の集合写真" width="1600" height="1205" loading="lazy" decoding="async">
+      <img data-pj="pj-2" src="img/p/ba-walk.jpg" alt="大池小学校の通学路。草が生えた歩道（左）と、草を取った後の歩道（右）" width="900" height="900" loading="lazy" decoding="async">
+      <img data-pj="pj-3" src="img/p/pj-marugame.jpg" alt="丸亀製麺の看板が見える県道沿いの歩道で、ほうきで落ち葉を掃く参加者" width="1100" height="825" loading="lazy" decoding="async">
+    </figure>
   </div>
 </section>
 
@@ -659,12 +622,6 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
   <div class="wrap">
     <div class="ttl"><span class="en" aria-hidden="true">VOICES</span><h2>わたしたちの言葉</h2></div>
     <blockquote class="vbig"><p>子どもたちの道は、<br>大人が守る。</p><cite>Instagram（2026.10.17）</cite></blockquote>
-    <div class="vlist">
-      <blockquote class="vq"><p>活動のゴールは街をきれいにして、後世に残していくこと。地味な作業ではあるが、積み重ねていきたい</p><cite>代表 大竹／伊豆新聞「国道135号美化へ協働」</cite></blockquote>
-      <blockquote class="vq"><p>市民が誇りに思える、観光客にもきれいに思えるまちにしたい</p><cite>代表 大竹／伊豆新聞「なぎさ公園きれいに」</cite></blockquote>
-      <blockquote class="vq"><p>姉妹都市の助けに少しでもなることができ、うれしく思う。互いの町を知り、助け合う姉妹都市であり続けたい</p><cite>メンバー／伊豆新聞「諏訪で外来植物除去」</cite></blockquote>
-      <blockquote class="vq"><p>草を刈るのではなく、草が生えにくくなるように手を入れる作業です。</p><cite>Instagram（2026.11.03）</cite></blockquote>
-    </div>
   </div>
 </section>
 
@@ -713,11 +670,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 <!-- 防草の方法 -->
 <section class="method" id="method">
   <div class="m-intro">
-    <div class="m-ov" aria-hidden="true">
-      <p class="ov-h r1"><span>NO HERBICIDE NO HERBICIDE NO HERBICIDE NO HERBICIDE </span></p>
-      <p class="ov-h r2 rev"><span>METHOD METHOD METHOD METHOD METHOD METHOD METHOD METHOD </span></p>
-    </div>
-    <figure class="m-photo"><img src="img/p/tool-sand.jpg" alt="道路の縁の目地の横に置いた、砂とスコップの入った容器" width="800" height="683" loading="lazy" decoding="async"></figure>
+    <figure class="m-photo"><img src="img/p/tool-sweep.jpg" alt="歩道に置いたほうき、緑の手箕、ガスバーナーと、作業する参加者" width="800" height="623" loading="lazy" decoding="async"></figure>
     <div class="m-body">
       <h2 class="tate">防草の方法</h2>
       <span class="en" aria-hidden="true">METHOD</span>
@@ -730,65 +683,20 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
       <li><span class="num" aria-hidden="true">02</span><h3>掃く</h3><p>細かな土まで、コシの強いほうきで掃き出す。</p></li>
       <li><span class="num" aria-hidden="true">03</span><h3>焼く</h3><p>残った根や種を、ガスバーナーの熱で処理。経験者が担当し、消火の準備をして行います。</p></li>
       <li><span class="num" aria-hidden="true">04</span><h3>埋める</h3><p>目地や隙間を、水で固まる砂や土で埋める。市販品と行政支給の資材を使い分けます。</p></li>
-      <li><span class="num" aria-hidden="true">05</span><h3>まく</h3><p>水をまいて固める。アルカリ性の水の効果も確かめています。</p><span class="badge">検証中</span></li>
+      <li><span class="num" aria-hidden="true">05</span><h3>固める</h3><p>水をまいて固める。アルカリ性の水の効果も確かめています。</p><span class="badge">検証中</span></li>
     </ol>
     <div class="step-photos">
-      <figure><img src="img/p/step-hojiru.jpg" alt="道路の縁の目地から、道具で根や土をかき出す参加者" width="527" height="700" loading="lazy" decoding="async"><figcaption>ほじる</figcaption></figure>
-      <figure><img src="img/p/step-haku.jpg" alt="ほうきとちりとりを置いて、歩道の縁で作業する参加者" width="525" height="700" loading="lazy" decoding="async"><figcaption>掃く</figcaption></figure>
+      <figure><img src="img/p/step-hojiru.jpg" alt="歩道の目地にしゃがみ、目地の草と土を取り除く参加者" width="525" height="700" loading="lazy" decoding="async"><figcaption>ほじる</figcaption></figure>
+      <figure><img src="img/p/step-haku.jpg" alt="ほうきで掃いて、緑の手箕に集める参加者" width="525" height="700" loading="lazy" decoding="async"><figcaption>掃く</figcaption></figure>
       <figure><img src="img/p/step-umeru.jpg" alt="道路の縁の目地の横に置いた、砂の入った容器" width="527" height="700" loading="lazy" decoding="async"><figcaption>埋める</figcaption></figure>
     </div>
     <p class="no-herb">除草剤不使用</p>
-
-    <h3 class="sub-h">使っている道具</h3>
-    <div class="tool-photos">
-      <figure><img src="img/p/tool-sweep.jpg" alt="歩道に置いたほうき、緑の手箕、ガスバーナーと、作業する参加者" width="800" height="623" loading="lazy" decoding="async"><figcaption>ほうき、手箕（てみ）、ガスバーナー</figcaption></figure>
-      <figure><img src="img/p/tool-gutter.jpg" alt="ふたを外した排水ますと、かき出した泥が入った緑の手箕" width="562" height="800" loading="lazy" decoding="async"><figcaption>排水ますの泥をかき出す道具</figcaption></figure>
-    </div>
-    <div class="tools">
-      <div class="tool-group">
-        <p class="tool-step">①ほじる</p>
-        <ul>
-          <li class="fav"><span class="fav-tag">いちばんの相棒</span><b>草取り一番</b><small>清水製作所 モンブラン</small><span>太い根も細かい根も絡め取り、狭い隙間までしっかりほじれます。この道具なしに、Clean Vibesの「ほじる」はありえません。</span><a class="buy ext" href="https://www.amazon.co.jp/s?k=%E3%83%A2%E3%83%B3%E3%83%96%E3%83%A9%E3%83%B3%20%E8%8D%89%E5%8F%96%E3%82%8A%E4%B8%80%E7%95%AA" target="_blank" rel="noopener">Amazonで見る</a></li>
-          <li><b>根こそぎ草抜き</b><small>千吉 SGJ-10</small><span>細かい根を取ります。</span><a class="buy ext" href="https://www.amazon.co.jp/dp/B003VUWO0K" target="_blank" rel="noopener">Amazonで見る</a></li>
-          <li><b>パワーグリップ付草取り</b><small>千吉 SGT-16PW</small><span>頑固な根に。</span><a class="buy ext" href="https://www.amazon.co.jp/dp/B079YNXRB3" target="_blank" rel="noopener">Amazonで見る</a></li>
-        </ul>
-      </div>
-      <div class="tool-group">
-        <p class="tool-step">②掃く</p>
-        <ul>
-          <li class="fav"><span class="fav-tag">仕上がりの決め手</span><b>外苑ほうき</b><small>アズマ工業 名匠168</small><span>活動を始めた頃から使い続けている一本。溝の奥の砂までかき出せます。</span><a class="buy ext" href="https://www.amazon.co.jp/dp/B004D2I0M6" target="_blank" rel="noopener">Amazonで見る</a></li>
-          <li><b>手箕（てみ）</b><small>千吉 ECOテミ 小</small><span>土のう袋に入れやすい大きさ。</span><a class="buy ext" href="https://www.amazon.co.jp/s?k=%E5%8D%83%E5%90%89%20ECO%E3%83%86%E3%83%9F%20%E5%B0%8F" target="_blank" rel="noopener">Amazonで見る</a></li>
-        </ul>
-      </div>
-      <div class="tool-group">
-        <p class="tool-step">③焼く</p>
-        <ul>
-          <li><b>ガスバーナー</b><span>ガスは株式会社マルヰエナジー様にご提供いただいています。</span></li>
-        </ul>
-      </div>
-      <div class="tool-group">
-        <p class="tool-step">④埋める</p>
-        <ul>
-          <li class="fav"><span class="fav-tag">活動の原点</span><b>雑草ストッパー</b><small>カインズ ハード 速乾</small><span>オレンジビーチの約800mの歩道は、これで施工しました。</span><a class="buy ext" href="https://www.cainz.com/g/4549509783299.html" target="_blank" rel="noopener">カインズで見る</a></li>
-          <li><b>マサファルト</b><small>水で固まる自然土</small><span>大室山・さくらの里周辺で使っています。</span><a class="buy ext" href="https://www.amazon.co.jp/s?k=%E3%83%9E%E3%82%B5%E3%83%95%E3%82%A1%E3%83%AB%E3%83%88%20%E6%B0%B4%E3%81%A7%E5%9B%BA%E3%81%BE%E3%82%8B%E5%9C%9F" target="_blank" rel="noopener">Amazonで見る</a></li>
-          <li><b>散水パッチ</b><small>MATERAN</small><span>歩道やアスファルトで使っています。</span><a class="buy ext" href="https://www.amazon.co.jp/s?k=MATERAN%20%E6%95%A3%E6%B0%B4%E3%83%91%E3%83%83%E3%83%81" target="_blank" rel="noopener">Amazonで見る</a></li>
-        </ul>
-      </div>
-      <div class="tool-group">
-        <p class="tool-step">⑤まく</p>
-        <ul>
-          <li><b>セスキ炭酸ソーダ</b><small>ニチガ</small><span>アルカリ性の水に（効果を検証中）。</span><a class="buy ext" href="https://www.amazon.co.jp/s?k=%E3%83%8B%E3%83%81%E3%82%AC%20%E3%82%BB%E3%82%B9%E3%82%AD%E7%82%AD%E9%85%B8%E3%82%BD%E3%83%BC%E3%83%80" target="_blank" rel="noopener">Amazonで見る</a></li>
-        </ul>
-      </div>
-    </div>
 
     <h3 class="sub-h">防草の成果と新しい試み</h3>
     <div class="effect2">
       <div class="card hl"><span class="chip">これまでの成果</span><h4>オレンジビーチの歩道 約800m</h4><p>雑草ストッパーで施工し、およそ8〜9割で雑草を防げています。完璧ではないので、手入れに通い続けます。</p></div>
       <div class="card"><span class="chip">新しい試み</span><h4>モルタルを使った防草<span class="badge">検証中</span></h4><p>2026年11月から実証実験中。</p></div>
     </div>
-
-    <p class="caution">ほかの場所で行うときは、管理者の許可を。火を使う工程は経験者が担当してください。</p>
 
     <details class="refs">
       <summary>参考にしている研究</summary>
@@ -807,23 +715,19 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
   <div class="join-top on-dark">
     <div class="join-head">
       <div class="ttl"><span class="en" aria-hidden="true">JOIN</span><h2>参加方法</h2></div>
-      <p class="welcome">主に土日祝の<span class="nw">朝6:30〜7:30ごろ</span>、伊東市内で。<br>初めての方、親子、観光の方も歓迎です。</p>
+      <p class="welcome">主に土日祝の<span class="nw">朝6:30〜7:30ごろ</span>、伊東市内で。<br>初めての方、親子、観光の方も歓迎です。<br>すべての回に参加しなくてOK。無理せず、自分のペースでご参加いただけます。</p>
     </div>
     <figure class="join-photo"><img src="img/sm/group.jpg" alt="「仲間募集中」ののぼりの前で、こぶしを上げる参加者たち" width="900" height="690" loading="lazy" decoding="async"></figure>
   </div>
   <div class="wrap join-body">
     <ol class="join-steps">
       <li><span class="step-n">STEP 1</span><h3>活動カレンダーを見る</h3><p>日程と場所は毎回変わります。天気で変更することも。</p><a class="btn" href="https://www.instagram.com/clean_vibes_ito/" target="_blank" rel="noopener">活動カレンダーを見る</a></li>
-      <li><span class="step-n">STEP 2</span><h3>InstagramのDMで申し込む</h3><p>参加希望日・お名前・人数を送ってください。</p><a class="btn btn-primary" href="https://ig.me/m/clean_vibes_ito" target="_blank" rel="noopener">DMで申し込む</a></li>
-      <li><span class="step-n">STEP 3</span><h3>当日、軍手を持って参加する</h3><p>持ち物は軍手だけ。道具は、ある程度こちらで用意します。</p></li>
+      <li><span class="step-n">STEP 2</span><h3>DMかメールで申し込む</h3><p>参加希望日・お名前・人数を送ってください。</p><div class="jbtns"><a class="btn btn-primary" href="https://ig.me/m/clean_vibes_ito" target="_blank" rel="noopener">DMで申し込む</a><a class="btn" href="mailto:bmwrllsor.ko@gmail.com?subject=%E5%8F%82%E5%8A%A0%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF">メールで申し込む</a></div><p class="jmail">メール（代表 大竹）：<a href="mailto:bmwrllsor.ko@gmail.com">bmwrllsor.ko@gmail.com</a></p></li>
+      <li><span class="step-n">STEP 3</span><h3>当日、軍手を持って参加する</h3><p>持ち物は軍手だけ。軍手以外の道具は、すべてこちらで用意します。</p></li>
     </ol>
-    <div class="join-photos">
-      <img src="img/p/about-banner.jpg" alt="「仲間募集中」ののぼりを囲む、6人の参加者" width="450" height="600" loading="lazy" decoding="async">
-      <img src="img/p/group-rain.jpg" alt="雨の日に、車の前で撮った参加者の集合写真" width="1100" height="825" loading="lazy" decoding="async">
-    </div>
   </div>
   <div class="join-banner on-dark">
-    <p class="jb-txt" aria-hidden="true"><span class="s1">Join us</span><span class="s2">CLEAN VIBES</span><span class="s3">Team Clean Vibes Ito</span></p>
+    <p class="jb-txt" aria-hidden="true"><span class="s1">Join us</span><span class="s2">CLEAN VIBES</span><span class="s3">Team Clean Vibes</span></p>
     <div><a class="btn" href="https://ig.me/m/clean_vibes_ito" target="_blank" rel="noopener">DMで申し込む</a></div>
   </div>
 </section>
@@ -886,15 +790,15 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
         <li><span class="when">2022年4月</span><span>伊東のオレンジビーチで活動開始</span></li>
         <li><span class="when">2024年</span><span>しずおかアダプトロード・プログラムに参加</span></li>
         <li><span class="when">2024年12月</span><span>なぎさ公園の除草と駐車場の白線引き直し（103台分）</span></li>
-        <li><span class="when">2025年</span><span>関東商工会議所連合会 会長表彰（ベスト・アクション）</span></li>
+        <li class="award"><span class="when">2025年</span><span><span class="tl-badge">表彰</span>関東商工会議所連合会 会長表彰（ベスト・アクション）</span></li>
         <li><span class="when">2025年度</span><span>セブン-イレブン記念財団「環境市民活動助成」</span></li>
         <li><span class="when">2025年7月</span><span>一碧湖の駐車場の白線引き直し（40台余り）</span></li>
-        <li><span class="when">2025年9月</span><span>静岡県道路利用者会議 会長表彰</span></li>
-        <li><span class="when">2025年11月</span><span>伊東市立大池小学校・同PTAから感謝状</span></li>
+        <li class="award"><span class="when">2025年9月</span><span><span class="tl-badge">表彰</span>静岡県道路利用者会議 会長表彰</span></li>
+        <li class="award"><span class="when">2025年11月</span><span><span class="tl-badge">感謝状</span>伊東市立大池小学校・同PTAから感謝状</span></li>
         <li><span class="when">2026年7月</span><span>姉妹都市・諏訪市で外来植物の除去</span></li>
         <li><span class="when">2026年10月時点</span><span>累計活動回数500回以上</span></li>
         <li><span class="when">2026年11月</span><span>モルタルを使った防草の実証実験を開始</span></li>
-        <li class="goal"><span class="when">2030年（目標）</span><span>このやり方を届けきり、解散</span></li>
+        <li class="goal"><span class="when">2030年（目標）</span><span>このやり方を届けきり、解散（仲間がさらに必要）</span></li>
       </ol>
     </div>
   </div>
@@ -941,11 +845,9 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
         <dt>活動開始</dt><dd>2022年4月（伊東のオレンジビーチから）</dd>
         <dt>拠点</dt><dd>静岡県伊東市</dd>
         <dt>活動日時・場所</dt><dd>主に土日祝の朝6:30〜7:30ごろ／伊東市内各所（Instagramの活動カレンダーでお知らせ）</dd>
+        <dt>連携課</dt><dd>伊東市 観光課・環境課・建設課</dd>
         <dt>活動回数</dt><dd>累計500回以上（2026年10月時点）、年間100回以上のペース</dd>
-        <dt>表彰・感謝状</dt><dd>静岡県道路利用者会議 会長表彰（2025年9月）<br>関東商工会議所連合会 会長表彰（ベスト・アクション、2025年）<br>伊東市立大池小学校・同PTA 感謝状（2025年11月）</dd>
-        <dt>助成</dt><dd>セブン-イレブン記念財団 2025年度「環境市民活動助成」</dd>
-        <dt>行政との協働</dt><dd>しずおかアダプトロード・プログラム（国道135号 湯川交差点〜なぎさ公園の約1km）</dd>
-        <dt>連絡先</dt><dd>InstagramのDM：@clean_vibes_ito<br>メール（代表 大竹）：<a href="mailto:ka@oh-life.co.jp">ka@oh-life.co.jp</a></dd>
+        <dt>連絡先</dt><dd>InstagramのDM：@clean_vibes_ito<br>メール（代表 大竹）：<a href="mailto:bmwrllsor.ko@gmail.com">bmwrllsor.ko@gmail.com</a></dd>
       </dl>
     </div>
   </div>
@@ -960,7 +862,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
     </div>
     <div class="contact-ways">
       <div class="card"><h3>InstagramのDM</h3><p>参加の申し込みもこちらから。</p><a class="btn" href="https://ig.me/m/clean_vibes_ito" target="_blank" rel="noopener">InstagramのDMを送る</a></div>
-      <div class="card"><h3>メール</h3><p>代表 大竹に直接届きます。</p><p class="mail"><a href="mailto:ka@oh-life.co.jp">ka@oh-life.co.jp</a></p></div>
+      <div class="card"><h3>メール</h3><p>代表 大竹に直接届きます。参加の申し込みもできます。</p><p class="mail"><a href="mailto:bmwrllsor.ko@gmail.com">bmwrllsor.ko@gmail.com</a></p></div>
     </div>
   </div>
 </section>
@@ -970,7 +872,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
-      <a class="brand" href="#top"><img src="img/logo-mark-96.png" alt="" width="36" height="36" loading="lazy"><span><span class="brand-name">Clean Vibes</span><span class="brand-sub">clean-vibes-ito</span></span></a>
+      <a class="brand" href="#top"><img src="img/logo-mark-96.png" alt="" width="36" height="36" loading="lazy"><span><span class="brand-name">Clean Vibes</span><span class="brand-sub">伊東市の美化ボランティア団体</span></span></a>
       <p class="footer-tag">綺麗なまちを後世へ<br>静岡県伊東市の美化・防草ボランティア</p>
       <p class="footer-sns"><a class="ext" href="https://www.instagram.com/clean_vibes_ito/" target="_blank" rel="noopener">Instagram（@clean_vibes_ito）</a><a href="#contact">お問い合わせ</a></p>
     </div>
@@ -1057,12 +959,13 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
       var on = x === b; x.setAttribute('aria-pressed', String(on));
       var d = document.getElementById(x.getAttribute('aria-controls')); if (d) d.hidden = !on;
     });
+    document.querySelectorAll('.pj-photo img').forEach(function(im){ im.hidden = im.getAttribute('data-pj') !== b.getAttribute('aria-controls'); });
   }
   pjBtns.forEach(function(b){ b.addEventListener('click', function(){ pjShow(b); }); });
   if (pjBtns.length) pjShow(pjBtns[0]);
 
   /* 写真を大きく見る（クリック／Enterで開き、Escか「閉じる」で戻る） */
-  var lbImgs = document.querySelectorAll('.tool-photos img, .gallery img, .ba-grid img, .act img, .step-photos img, .join-photos img, .m-photo img');
+  var lbImgs = document.querySelectorAll('.gallery img, .ba-grid img, .act img, .step-photos img, .m-photo img');
   var lastFocus = null;
   function openLb(img){
     lastFocus = img;
@@ -1115,7 +1018,6 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
   if (lead) {
     lead.classList.add('lead-on');
     var facts = lead.querySelectorAll('.lead-facts li');
-    var lb1 = lead.querySelector('.lb1'), lb2 = lead.querySelector('.lb2');
     var pin = lead.querySelector('.lead-pin');
     var small = window.matchMedia('(max-width: 900px)');
     var ticking = false;
@@ -1140,8 +1042,6 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
         li.style.transform = 'translate(-50%,-50%) translate(' + tx.toFixed(1) + 'px,' + ty.toFixed(1) + 'px) scale(' + sc.toFixed(3) + ')';
         li.style.opacity = o.toFixed(3);
       });
-      if (lb1) lb1.style.transform = 'translateX(' + (8 - p * 60).toFixed(2) + '%)';
-      if (lb2) lb2.style.transform = 'translateX(' + (-40 + p * 50).toFixed(2) + '%)';
     }
     function req(){ if (!ticking) { ticking = true; requestAnimationFrame(upd); } }
     window.addEventListener('scroll', req, {passive:true});
@@ -1150,8 +1050,8 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vq p,.lead-facts li{word-break:auto-phrase;font-
   }
 
   /* スクロールで現れる */
-  var textSel = '.sec-lead, .news-list li, .prose p, .vq, .vbig, .act h3, .act p, .gallery figure, .ba-grid li, .steps5 li, .tool-group, .effect2 .card, .join-steps li, .proof .card, .timeline li, .profile dl, .contact-ways .card, .sponsors, .welcome, .no-herb, .sub-h, .pj-card, .pj-list li, .about-body .more, .news-head .more, .m-body .en, .join-banner .jb-txt';
-  var imgSel = '.tool-photos figure, .about-photo, .act .ph, .support-grid figure, .step-photos figure, .join-photos, .pj-photo, .m-photo, .join-photo';
+  var textSel = '.sec-lead, .news-list li, .prose p, .vbig, .act h3, .act p, .gallery figure, .ba-grid li, .steps5 li, .effect2 .card, .join-steps li, .proof .card, .timeline li, .profile dl, .contact-ways .card, .sponsors, .welcome, .no-herb, .sub-h, .pj-card, .pj-list li, .about-body .more, .news-head .more, .m-body .en, .join-banner .jb-txt';
+  var imgSel = '.about-photo, .act .ph, .support-grid figure, .step-photos figure, .pj-photo, .m-photo, .join-photo';
   var groups = new Map();
   document.querySelectorAll(textSel).forEach(function(el){
     el.classList.add('rv');
