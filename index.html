@@ -80,7 +80,7 @@ b,strong{font-weight:700}
 .wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
 .skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:300}
 .skip:focus{left:12px;top:12px}
-h1,h2,h3,h4,.sec-lead,.welcome,.vbig p,.lead-facts li{word-break:auto-phrase;font-feature-settings:"palt"}
+h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-settings:"palt"}
 .nw{white-space:nowrap}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ext::after{content:"↗";font-size:.85em;margin-left:3px}
@@ -171,18 +171,6 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p,.lead-facts li{word-break:auto-phrase;fon
   .hero-sub{font-size:14px}
 }
 
-/* ===== 事実が散らばる帯（青） ===== */
-.lead{position:relative;background:var(--blue);color:#fff;padding:100px 0;overflow:hidden}
-.lead-pin{position:relative}
-.lead-facts{display:flex;flex-wrap:wrap;justify-content:center;gap:18px 34px;width:min(var(--wrap),100% - 40px);margin-inline:auto}
-.lead-facts li{font-weight:900;line-height:1.35;letter-spacing:.04em;text-align:center;white-space:nowrap}
-.lead-facts small{display:block;font-size:.5em;font-weight:700;letter-spacing:.08em}
-.f-s{font-size:clamp(15px,1.4vw,21px)}.f-m{font-size:clamp(20px,2.35vw,34px)}.f-l{font-size:clamp(26px,4vw,58px)}
-.lead.lead-on{padding:0;height:220vh;overflow:visible}
-.lead-on .lead-pin{position:sticky;top:var(--hd);height:calc(100vh - var(--hd));height:calc(100svh - var(--hd));overflow:hidden}
-.lead-on .lead-facts{display:block;width:auto;margin:0}
-.lead-on .lead-facts li{position:absolute;left:50%;top:50%;opacity:0;will-change:transform,opacity}
-@media (max-width:900px){.lead.lead-on{height:200vh}.f-l{font-size:clamp(22px,6.6vw,34px)}.f-m{font-size:clamp(16px,4.6vw,24px)}.f-s{font-size:clamp(12px,3.4vw,16px)}}
 
 
 /* ===== Clean Vibesとは（青・写真と文字の左右割り） ===== */
@@ -273,7 +261,6 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p,.lead-facts li{word-break:auto-phrase;fon
 .gallery img{width:100%}
 .gallery figcaption{padding-top:10px;font-size:13.5px;line-height:1.7;color:var(--muted)}
 .gallery figcaption b{display:block;color:var(--navy);font-size:15px}
-.acts-note{margin-top:8px;font-size:14.5px}
 @media (max-width:900px){.section{padding:84px 0}.acts{grid-template-columns:1fr;gap:36px}.gallery{columns:2;column-gap:14px}.sub-h{margin-top:72px}}
 
 /* ===== 作業の前と後 ===== */
@@ -542,23 +529,6 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p,.lead-facts li{word-break:auto-phrase;fon
   </div>
 </section>
 
-<!-- 事実が散らばる帯 -->
-<section class="lead" id="lead" aria-label="Clean Vibesの概要">
-  <div class="lead-pin">
-    <ul class="lead-facts">
-      <li class="f-m" style="--x:-.3;--y:-.36;--mx:-.12;--my:-.33">2022年4月 活動開始</li>
-      <li class="f-l" style="--x:-.08;--y:-.2;--mx:0;--my:-.18">累計活動回数500回以上</li>
-      <li class="f-s" style="--x:.28;--y:-.34;--mx:.1;--my:-.26">綺麗なまちは市民で実現できる！</li>
-      <li class="f-s" style="--x:.3;--y:-.08;--mx:-.12;--my:-.11">年間100回以上のペース</li>
-      <li class="f-l" style="--x:.06;--y:.04;--mx:0;--my:-.03">除草剤を使わない防草</li>
-      <li class="f-m" style="--x:-.26;--y:.17;--mx:.06;--my:.04">ボランティアは先進的であれ</li>
-      <li class="f-s" style="--x:.27;--y:.19;--mx:0;--my:.11">作業はボランティア、仕上がりはプロ以上を目指す</li>
-      <li class="f-m" style="--x:-.12;--y:.3;--mx:0;--my:.18">美しいまちのポテンシャルは無限大</li>
-      <li class="f-m" style="--x:.28;--y:.33;--mx:0;--my:.27">持続することは目的ではない<br>解散することが目的</li>
-    </ul>
-  </div>
-</section>
-
 <!-- Clean Vibesとは -->
 <section class="about on-dark" id="about">
   <div class="about-in">
@@ -642,13 +612,12 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p,.lead-facts li{word-break:auto-phrase;fon
     <div class="gallery">
       <figure><img src="img/p/g-ogi-paint.jpg" alt="荻区で、歩道の柵を塗装する参加者" width="600" height="800" loading="lazy" decoding="async"><figcaption><b>歩道の柵の塗装</b>荻区の歩道 約100m。塗装業の方々にご協力いただきました。</figcaption></figure>
       <figure><img src="img/p/g-sign.jpg" alt="汚れた案内標識（左）と、汚れを落とした後の案内標識（右）" width="800" height="800" loading="lazy" decoding="async"><figcaption><b>案内標識の汚れ落とし</b></figcaption></figure>
-      <figure><img src="img/p/g-oike.jpg" alt="大池小学校の体育館へ続く階段" width="602" height="800" loading="lazy" decoding="async"><figcaption><b>小学校の清掃</b>大池小学校</figcaption></figure>
+      <figure><img src="img/p/g-oike.jpg" alt="高圧洗浄機で磨いた、大池小学校の体育館へ続く階段" width="602" height="800" loading="lazy" decoding="async"><figcaption><b>高圧洗浄機により、真っ黒だった階段を磨きました</b>大池小学校</figcaption></figure>
       <figure><img src="img/p/g-gutter.jpg" alt="側溝のふたを外し、中にたまった泥をかき出す参加者" width="600" height="800" loading="lazy" decoding="async"><figcaption><b>側溝の清掃</b>中伊豆入口〜カインズ</figcaption></figure>
       <figure><img src="img/p/g-kirigamine.jpg" alt="霧ヶ峰高原の草原で、十数人の参加者が並んで撮った集合写真" width="1000" height="750" loading="lazy" decoding="async"><figcaption><b>姉妹都市・諏訪市での外来植物の除去</b>霧ヶ峰高原でオオハンゴンソウを除去（2026年7月）</figcaption></figure>
       <figure><img src="img/p/g-event.jpg" alt="Clean Vibesのベストを着て、たらいに乗って川を進む参加者" width="600" height="800" loading="lazy" decoding="async"><figcaption><b>たらい乗り競争</b>伊東市の伝統行事に参加</figcaption></figure>
       <figure><img src="img/p/g-dinner.jpg" alt="テーブルを囲んで、笑顔で手を振る参加者たち" width="1000" height="750" loading="lazy" decoding="async"><figcaption><b>仲間との交流</b></figcaption></figure>
     </div>
-    <p class="acts-note">伊豆伊東高校の前では、野球部・バスケットボール部、学童野球の子どもたちと約70人で、側溝の泥や古い植木を取り除きました。</p>
   </div>
 </section>
 
@@ -1012,42 +981,6 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p,.lead-facts li{word-break:auto-phrase;fon
     setTimeout(function(){ op.classList.add('out'); ready(); }, 2300);
     setTimeout(function(){ op.remove(); root.classList.remove('op'); }, 3400);
   } else { if (op) op.remove(); requestAnimationFrame(ready); }
-
-  /* 事実が散らばる帯：スクロールに合わせて中央から広がり、外へ抜ける */
-  var lead = document.querySelector('.lead');
-  if (lead) {
-    lead.classList.add('lead-on');
-    var facts = lead.querySelectorAll('.lead-facts li');
-    var pin = lead.querySelector('.lead-pin');
-    var small = window.matchMedia('(max-width: 900px)');
-    var ticking = false;
-    function clamp(v){ return v < 0 ? 0 : v > 1 ? 1 : v; }
-    function ease(k){ return 1 - Math.pow(1 - k, 3); }
-    function upd(){
-      ticking = false;
-      var r = lead.getBoundingClientRect();
-      var lead0 = window.innerHeight * .4;
-      var span = lead.offsetHeight - pin.offsetHeight + lead0;
-      var p = span > 0 ? clamp((parseFloat(getComputedStyle(pin).top) - r.top + lead0) / span) : 0;
-      var W = pin.offsetWidth, H = pin.offsetHeight, sm = small.matches;
-      var kin = ease(clamp(p / .45)), kout = clamp((p - .62) / .38);
-      facts.forEach(function(li, i){
-        var cs = li.style;
-        var x = parseFloat(cs.getPropertyValue(sm ? '--mx' : '--x')) || 0;
-        var y = parseFloat(cs.getPropertyValue(sm ? '--my' : '--y')) || 0;
-        var spread = kin + kout * 0.9;
-        var tx = x * W * spread, ty = y * H * spread;
-        var sc = .5 + .5 * kin;
-        var o = clamp((kin - .2) / .45) * (1 - clamp((kout - .35) / .5));
-        li.style.transform = 'translate(-50%,-50%) translate(' + tx.toFixed(1) + 'px,' + ty.toFixed(1) + 'px) scale(' + sc.toFixed(3) + ')';
-        li.style.opacity = o.toFixed(3);
-      });
-    }
-    function req(){ if (!ticking) { ticking = true; requestAnimationFrame(upd); } }
-    window.addEventListener('scroll', req, {passive:true});
-    window.addEventListener('resize', req);
-    upd();
-  }
 
   /* スクロールで現れる */
   var textSel = '.sec-lead, .news-list li, .prose p, .vbig, .act h3, .act p, .gallery figure, .ba-grid li, .steps5 li, .effect2 .card, .join-steps li, .proof .card, .timeline li, .profile dl, .contact-ways .card, .sponsors, .welcome, .no-herb, .sub-h, .pj-card, .pj-list li, .about-body .more, .news-head .more, .m-body .en, .join-banner .jb-txt';
