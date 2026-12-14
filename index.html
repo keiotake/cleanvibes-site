@@ -332,6 +332,20 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .jbtns .btn{margin:0;padding:10px 28px}
 .join-steps .jmail{margin-top:12px;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
 .jmail a{color:inherit}
+.cal .sub-h{margin-top:88px}
+.cal-alert{display:inline-block;padding:12px 20px;background:var(--navy);color:#fff;font-size:14.5px;font-weight:700;line-height:1.7}
+.cal-months{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;margin-top:36px}
+.cal-m h4{display:flex;align-items:baseline;gap:14px;padding-bottom:12px;border-bottom:1px solid var(--navy);color:var(--navy);font-size:20px;font-weight:700}
+.cal-m h4 span{color:var(--blue);font-size:13px;font-weight:700}
+.cal-list li{display:grid;grid-template-columns:12.5em 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.7}
+.cal-d{color:var(--blue);font-weight:700}
+.cal-p{color:var(--navy);font-weight:700}
+.cal-p small{display:block;margin-top:2px;color:var(--muted);font-size:13px;font-weight:500}
+.cal-list li.off .cal-d,.cal-list li.off .cal-p{color:var(--muted);font-weight:500}
+.cal-notes{margin-top:28px;padding:20px 26px;background:var(--pale);font-size:14px;line-height:1.9}
+.cal-notes li{padding-left:1em;text-indent:-1em}
+.cal-notes li::before{content:"・"}
+@media (max-width:900px){.cal .sub-h{margin-top:64px}.cal-months{grid-template-columns:1fr;gap:36px}.cal-list li{grid-template-columns:1fr;gap:2px}.cal-notes{padding:18px 20px}}
 .join-banner{background:var(--blue);padding:110px 20px 100px;text-align:center;overflow:hidden}
 .jb-txt{display:inline-flex;flex-direction:column;color:#fff;font-family:var(--cond);font-style:italic;font-weight:700;line-height:.95;transform:rotate(-6deg)}
 .jb-txt .s1{align-self:flex-start;font-size:clamp(22px,2.4vw,34px)}
@@ -368,8 +382,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .timeline li::before{content:"";position:absolute;left:-37px;top:9px;width:13px;height:13px;border-radius:50%;background:#fff;border:1px solid var(--blue)}
 .timeline li.goal::before{background:var(--blue)}
 .timeline .when{color:var(--blue);font-weight:700}
-.timeline li.award::before{background:var(--navy);border-color:var(--navy)}
-.tl-badge{display:inline-block;margin-right:10px;padding:3px 11px;border-radius:999px;background:var(--navy);color:#fff;font-size:11.5px;font-weight:700;line-height:1.5;letter-spacing:.08em;vertical-align:1px}
+.timeline li.award::before{left:-42.5px;top:3.5px;width:26px;height:26px;border:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Ccircle cx='13' cy='13' r='13' fill='%230B2E63'/%3E%3Cpath d='M13 6.6L14.7 11.3L19.7 11.4L15.8 14.5L17.1 19.3L13 16.5L8.9 19.3L10.2 14.5L6.3 11.4L11.3 11.3Z' fill='%23fff'/%3E%3C/svg%3E") center/100% no-repeat}
 @media (max-width:900px){
   .proof{grid-template-columns:1fr;gap:44px}
   .award2{grid-template-columns:92px 1fr}.award2 img{width:92px}
@@ -417,9 +430,8 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .footer-nav a{color:var(--ink);font-weight:700;font-size:13.5px;text-decoration:none}
 .footer-nav a:hover{color:var(--blue)}
 .footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:48px;padding-top:18px;border-top:1px solid #C9D6D0}
-.site-footer summary{cursor:pointer;font-weight:700;font-size:13px}
-.site-footer details{max-width:640px}
-.site-footer details p{margin-top:6px;font-size:12.5px}
+.ga-note{font-size:11.5px;color:var(--muted)}
+.ga-note a{color:inherit}
 .copyright{font-size:11.5px;color:var(--muted)}
 @media (max-width:900px){.footer-grid{grid-template-columns:1fr;gap:32px}}
 
@@ -675,10 +687,41 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   </div>
   <div class="wrap join-body">
     <ol class="join-steps">
-      <li><span class="step-n">STEP 1</span><h3>活動カレンダーを見る</h3><p>日程と場所は毎回変わります。天気で変更することも。</p><a class="btn" href="https://www.instagram.com/clean_vibes_ito/" target="_blank" rel="noopener">活動カレンダーを見る</a></li>
+      <li><span class="step-n">STEP 1</span><h3>活動カレンダーを見る</h3><p>日程と場所は、下の活動カレンダーでお知らせします。</p><a class="btn" href="#calendar">活動カレンダーを見る</a></li>
       <li><span class="step-n">STEP 2</span><h3>DMかメールで申し込む</h3><p>参加希望日・お名前・人数を送ってください。</p><div class="jbtns"><a class="btn btn-primary" href="https://ig.me/m/clean_vibes_ito" target="_blank" rel="noopener">DMで申し込む</a><a class="btn" href="mailto:bmwrllsor.ko@gmail.com?subject=%E5%8F%82%E5%8A%A0%E7%94%B3%E3%81%97%E8%BE%BC%E3%81%BF">メールで申し込む</a></div><p class="jmail">メール（代表 大竹）：<a href="mailto:bmwrllsor.ko@gmail.com">bmwrllsor.ko@gmail.com</a></p></li>
       <li><span class="step-n">STEP 3</span><h3>当日、軍手を持って参加する</h3><p>持ち物は軍手だけ。軍手以外の道具は、すべてこちらで用意します。</p></li>
     </ol>
+
+    <div class="cal" id="calendar">
+      <h3 class="sub-h">活動カレンダー</h3>
+      <p class="cal-alert">場所や開催が急になくなることがあるため、事前に必ずご連絡ください。</p>
+      <div class="cal-months">
+        <section class="cal-m" aria-label="2026年12月の活動予定">
+          <h4>2026年12月</h4>
+          <ul class="cal-list">
+            <li><span class="cal-d">5日（土）・6日（日）</span><span class="cal-p">マルイエナジーさん前<small>防草施工</small></span></li>
+            <li><span class="cal-d">12日（土）・13日（日）<br>19日（土）・20日（日）</span><span class="cal-p">大池小学校の通学路<small>除草・美化</small></span></li>
+            <li><span class="cal-d">26日（土）・27日（日）</span><span class="cal-p">大室山〜さくらの里<small>防草施工</small></span></li>
+            <li><span class="cal-d">28日（月）〜30日（水）</span><span class="cal-p">年末の追い込み活動<small>場所と内容はメンバーと相談して決めます（第一候補：マルイエナジーさん前〜八代田トンネル方面）</small></span></li>
+          </ul>
+        </section>
+        <section class="cal-m" aria-label="2027年1月の活動予定">
+          <h4>2027年1月<span>全11回</span></h4>
+          <ul class="cal-list">
+            <li><span class="cal-d">2日（土）・3日（日）・4日（月）</span><span class="cal-p">伊東市役所周辺<small>美化・防草</small></span></li>
+            <li><span class="cal-d">9日（土）・10日（日）・11日（月・祝）</span><span class="cal-p">マルイエナジーさん前〜八代田トンネル<small>美化・防草</small></span></li>
+            <li class="off"><span class="cal-d">16日（土）</span><span class="cal-p">お休み</span></li>
+            <li><span class="cal-d">17日（日）・23日（土）・24日（日）</span><span class="cal-p">大池小学校の通学路<small>美化・防草</small></span></li>
+            <li><span class="cal-d">30日（土）・31日（日）</span><span class="cal-p">大室山〜さくらの里<small>美化・防草</small></span></li>
+          </ul>
+        </section>
+      </div>
+      <ul class="cal-notes">
+        <li>集合は朝6:30。活動はおおむね1時間です。</li>
+        <li>雨の日も、原則として予定の場所で活動します。</li>
+        <li>資材の在庫状況により、予定が変わることがあります。</li>
+      </ul>
+    </div>
   </div>
   <div class="join-banner on-dark">
     <p class="jb-txt" aria-hidden="true"><span class="s1">Join us</span><span class="s2">CLEAN VIBES</span><span class="s3">Team Clean Vibes</span></p>
@@ -744,11 +787,11 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
         <li><span class="when">2022年4月</span><span>伊東のオレンジビーチで活動開始</span></li>
         <li><span class="when">2024年</span><span>しずおかアダプトロード・プログラムに参加</span></li>
         <li><span class="when">2024年12月</span><span>なぎさ公園の除草と駐車場の白線引き直し（103台分）</span></li>
-        <li class="award"><span class="when">2025年</span><span><span class="tl-badge">表彰</span>関東商工会議所連合会 会長表彰（ベスト・アクション）</span></li>
+        <li class="award"><span class="when">2025年</span><span>関東商工会議所連合会 会長表彰（ベスト・アクション）</span></li>
         <li><span class="when">2025年度</span><span>セブン-イレブン記念財団「環境市民活動助成」</span></li>
         <li><span class="when">2025年7月</span><span>一碧湖の駐車場の白線引き直し（40台余り）</span></li>
-        <li class="award"><span class="when">2025年9月</span><span><span class="tl-badge">表彰</span>静岡県道路利用者会議 会長表彰</span></li>
-        <li class="award"><span class="when">2025年11月</span><span><span class="tl-badge">感謝状</span>伊東市立大池小学校・同PTAから感謝状</span></li>
+        <li class="award"><span class="when">2025年9月</span><span>静岡県道路利用者会議 会長表彰</span></li>
+        <li class="award"><span class="when">2025年11月</span><span>伊東市立大池小学校・同PTAから感謝状</span></li>
         <li><span class="when">2026年7月</span><span>姉妹都市・諏訪市で外来植物の除去</span></li>
         <li><span class="when">2026年10月時点</span><span>累計活動回数500回以上</span></li>
         <li><span class="when">2026年11月</span><span>モルタルを使った防草の実証実験を開始</span></li>
@@ -775,6 +818,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
           <li><a class="ext" href="https://arcre.jp/" target="_blank" rel="noopener">株式会社アクリ 様</a><small>活動資材のご提供</small></li>
           <li><a class="ext" href="https://nomuragroup.com/" target="_blank" rel="noopener">株式会社野村商店・野村マテリアルプロダクツ株式会社 様</a><small>活動資材のご提供</small></li>
           <li><a class="ext" href="https://maruienazyi.co.jp/" target="_blank" rel="noopener">株式会社マルヰエナジー 様</a><small>ガスのご提供</small></li>
+          <li><a class="ext" href="https://www.brainspac.co.jp/" target="_blank" rel="noopener">ブレーンズパック株式会社 様</a><small>活動資材のご提供</small></li>
         </ul>
       </div>
       <div class="btn-row">
@@ -798,8 +842,8 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
         <dt>テーマ</dt><dd>綺麗なまちを後世へ</dd>
         <dt>活動開始</dt><dd>2022年4月（伊東のオレンジビーチから）</dd>
         <dt>拠点</dt><dd>静岡県伊東市</dd>
-        <dt>活動日時・場所</dt><dd>主に土日祝の朝6:30〜7:30ごろ／伊東市内各所（Instagramの活動カレンダーでお知らせ）</dd>
-        <dt>連携課</dt><dd>伊東市 観光課・環境課・建設課</dd>
+        <dt>活動日時・場所</dt><dd>主に土日祝の朝6:30〜7:30ごろ／伊東市内各所（<a href="#calendar">活動カレンダー</a>でお知らせ）</dd>
+        <dt>連携課</dt><dd>伊東市 観光課・環境課・建設課／静岡県 熱海土木事務所</dd>
         <dt>活動回数</dt><dd>累計500回以上（2026年10月時点）、年間100回以上のペース</dd>
         <dt>連絡先</dt><dd>InstagramのDM：@clean_vibes_ito<br>メール（代表 大竹）：<a href="mailto:bmwrllsor.ko@gmail.com">bmwrllsor.ko@gmail.com</a></dd>
       </dl>
@@ -845,11 +889,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
     </nav>
   </div>
   <div class="wrap footer-bottom">
-    <details>
-      <summary>アクセス解析について</summary>
-      <p>Googleアナリティクス（Cookie）で、閲覧状況とSNSへのリンクのクリック数を集計しています。氏名やメールアドレスは送らず、広告向けの機能は無効にしています。</p>
-      <p><a class="ext" href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleによるデータの利用</a> ／ <a class="ext" href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener">計測を止める方法（ブラウザ拡張）</a></p>
-    </details>
+    <p class="ga-note">アクセス解析にGoogleアナリティクス（Cookie）を使用しています（<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">詳細</a>）。</p>
     <p class="copyright">最終更新：2026年12月　© 2022 Clean Vibes</p>
   </div>
 </footer>
@@ -968,7 +1008,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   } else { if (op) op.remove(); requestAnimationFrame(ready); }
 
   /* スクロールで現れる */
-  var textSel = '.sec-lead, .news-list li, .prose p, .vbig, .act h3, .act p, .gallery figure, .ba-grid li, .steps5 li, .effect2 .card, .join-steps li, .proof .card, .timeline li, .profile dl, .contact-ways .card, .sponsors, .welcome, .sub-h, .pj-card, .pj-list li, .about-body .more, .news-head .more, .m-body .en, .join-banner .jb-txt';
+  var textSel = '.sec-lead, .news-list li, .prose p, .vbig, .act h3, .act p, .gallery figure, .ba-grid li, .steps5 li, .effect2 .card, .join-steps li, .cal-m, .cal-notes, .proof .card, .timeline li, .profile dl, .contact-ways .card, .sponsors, .welcome, .sub-h, .pj-card, .pj-list li, .about-body .more, .news-head .more, .m-body .en, .join-banner .jb-txt';
   var imgSel = '.about-photo, .act .ph, .support-grid figure, .step-photos figure, .pj-photo, .m-photo, .join-photo';
   var groups = new Map();
   document.querySelectorAll(textSel).forEach(function(el){
