@@ -368,6 +368,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .proof p{font-size:14.5px}
 .award2{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
 .award2 img{width:120px}
+.proof .chip+.award2{margin-top:16px;padding-top:0;border-top:0}
 .award2.tall img{width:88px;justify-self:center}
 .media-list li{position:relative;padding-left:16px;margin-top:4px;font-size:14.5px}
 .media-list li::before{content:"";position:absolute;left:0;top:.85em;width:6px;height:6px;border-radius:50%;background:var(--blue)}
@@ -458,9 +459,9 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 
 /* 写真を大きく見る */
 .zoomable{cursor:zoom-in}
-.lightbox{position:fixed;inset:0;z-index:400;background:rgba(11,46,99,.95);display:grid;grid-template-rows:1fr auto;place-items:center;padding:60px 16px 20px;opacity:0;transition:opacity .3s}
+.lightbox{position:fixed;inset:0;z-index:400;background:rgba(11,46,99,.95);display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:center;padding:60px 16px 20px;opacity:0;transition:opacity .3s}
 .lightbox.open{opacity:1}
-.lightbox img{max-width:min(1400px,100%);max-height:100%;width:auto;height:auto;object-fit:contain}
+.lightbox img{max-width:min(1400px,100%);max-height:calc(100vh - 140px);max-height:calc(100dvh - 140px);width:auto;height:auto;object-fit:contain}
 .lightbox p{color:#fff;font-weight:700;font-size:14.5px;margin-top:12px;text-align:center}
 .lightbox button{position:absolute;top:12px;right:12px;min-width:48px;min-height:48px;padding:0 20px;border:1px solid #fff;border-radius:999px;background:transparent;color:#fff;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
 
@@ -736,14 +737,16 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
     <div class="proof">
       <div class="card">
         <span class="chip">表彰・感謝状</span>
-        <h3>静岡県道路利用者会議 会長表彰</h3>
-        <p>令和7年度 道路愛護優良団体表彰（2025年9月11日）</p>
         <div class="award2">
-          <img src="img/sm/award-best-action.jpg" alt="関東商工会議所連合会からの表彰状" width="236" height="176" loading="lazy" decoding="async">
+          <img src="img/p/award-shizuoka.jpg" data-full="img/p/award-shizuoka-l.jpg" alt="静岡県道路利用者会議からの感謝状" width="360" height="271" loading="lazy" decoding="async">
+          <div><h3>静岡県道路利用者会議 会長表彰</h3><p>令和7年度 道路愛護優良団体表彰（2025年9月11日）</p></div>
+        </div>
+        <div class="award2">
+          <img src="img/p/award-kanto.jpg" data-full="img/p/award-kanto-l.jpg" alt="関東商工会議所連合会からの表彰状" width="360" height="267" loading="lazy" decoding="async">
           <div><h3>関東商工会議所連合会 会長表彰（ベスト・アクション）</h3><p>なぎさ公園駐車場の白線引き直し・除草など（2025年）</p></div>
         </div>
         <div class="award2 tall">
-          <img src="img/p/award-oike.jpg" alt="伊東市立大池小学校と同校PTAからの感謝状" width="284" height="420" loading="lazy" decoding="async">
+          <img src="img/p/award-oike.jpg" data-full="img/p/award-oike-l.jpg" alt="伊東市立大池小学校と同校PTAからの感謝状" width="270" height="359" loading="lazy" decoding="async">
           <div><h3>伊東市立大池小学校・同PTA 感謝状</h3><p>小学校での清掃ボランティアに対して（2025年11月17日）</p></div>
         </div>
       </div>
@@ -957,14 +960,14 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   if (pjBtns.length) pjShow(pjBtns[0]);
 
   /* 写真を大きく見る（クリック／Enterで開き、Escか「閉じる」で戻る） */
-  var lbImgs = document.querySelectorAll('.gallery img, .ba-grid img, .act img, .step-photos img, .m-photo img');
+  var lbImgs = document.querySelectorAll('.gallery img, .ba-grid img, .act img, .step-photos img, .m-photo img, .award2 img');
   var lastFocus = null;
   function openLb(img){
     lastFocus = img;
     var box = document.createElement('div'); box.className = 'lightbox'; box.setAttribute('role','dialog'); box.setAttribute('aria-modal','true'); box.setAttribute('aria-label','写真を大きく表示');
     var cap = img.closest('figure') && img.closest('figure').querySelector('figcaption');
     box.innerHTML = '<button type="button">閉じる</button><img alt=""><p></p>';
-    box.querySelector('img').src = img.currentSrc || img.src; box.querySelector('img').alt = img.alt;
+    box.querySelector('img').src = img.getAttribute('data-full') || img.currentSrc || img.src; box.querySelector('img').alt = img.alt;
     box.querySelector('p').textContent = cap ? cap.textContent : img.alt;
     function close(){ box.classList.remove('open'); setTimeout(function(){ box.remove(); }, 300); document.removeEventListener('keydown', onKey); root.style.overflow=''; if (lenis) lenis.start(); if (lastFocus) lastFocus.focus({preventScroll:true}); }
     function onKey(e){ if (e.key === 'Escape') close(); if (e.key === 'Tab') { e.preventDefault(); box.querySelector('button').focus(); } }
