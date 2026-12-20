@@ -237,11 +237,11 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 @media (max-width:900px){.news{padding:84px 0}.news-in{grid-template-columns:1fr;gap:24px}.news-head{padding-left:0;display:flex;align-items:center;justify-content:space-between}.news-head .more{margin-top:0}.news-list a{padding:12px 4px}}
 
 /* ===== わたしたちの言葉（紺・斜めの大きな一言） ===== */
-.voices{position:relative;background:var(--navy);padding:120px 0 110px;overflow:hidden}
-.vbig{margin:70px 0 10px;text-align:center}
+.voices{position:relative;background:var(--navy);padding:130px 0 120px;overflow:hidden}
+.vbig{margin:0;text-align:center}
 .vbig p{display:inline-block;color:#fff;font-weight:900;font-size:clamp(32px,6vw,86px);line-height:1.25;letter-spacing:.02em;transform:rotate(-5deg) skewX(-7deg)}
 .vbig cite{display:block;margin-top:34px;color:var(--mint);font-style:normal;font-size:13.5px;font-weight:700;letter-spacing:.08em}
-@media (max-width:800px){.voices{padding:84px 0}.vbig{margin:48px 0 0}}
+@media (max-width:800px){.voices{padding:90px 0 84px}}
 
 /* ===== 活動内容 ===== */
 .section{padding:120px 0}
@@ -595,9 +595,8 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 </section>
 
 <!-- わたしたちの言葉 -->
-<section class="voices on-dark" id="voices">
+<section class="voices on-dark" id="voices" aria-label="わたしたちの言葉">
   <div class="wrap">
-    <div class="ttl"><span class="en" aria-hidden="true">VOICES</span><h2>わたしたちの言葉</h2></div>
     <blockquote class="vbig"><p>子どもたちの道は、<br>大人が守る。</p><cite>Instagram（2026.10.17）</cite></blockquote>
   </div>
 </section>
