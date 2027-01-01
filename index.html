@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script>(function(d){d.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&sessionStorage.getItem('cv-opening')!=='1'){d.classList.add('op');sessionStorage.setItem('cv-opening','1');}}catch(e){}})(document.documentElement);</script>
+<script>(function(d){d.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&sessionStorage.getItem('cv-opening')!=='1'){d.classList.add('op');}}catch(e){}})(document.documentElement);</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KL855VTTP3"></script>
 <script id="cv-analytics">
 window.dataLayer = window.dataLayer || [];
@@ -197,6 +197,15 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   .about-body{padding:48px 20px 64px}
   .about-lead{margin-top:22px;font-size:clamp(24px,7vw,32px)}
 }
+
+/* ===== シーン（黒い画面に写真と字幕） ===== */
+.scene{position:relative;background:#040d1c;color:#fff}
+.scene-stage{position:relative;display:grid;justify-items:center;align-content:center;gap:30px;min-height:100vh;min-height:100svh;padding:88px 20px 64px;overflow:hidden}
+.scene-fig{margin:0;transform-origin:50% 50%}
+.scene-fig img{display:block;width:auto;height:auto;max-width:min(88vw,1240px);max-height:64vh;max-height:64svh}
+.scene-sub{display:grid;gap:.35em;text-align:center;font-weight:700;font-size:clamp(17px,1.9vw,27px);line-height:1.6;letter-spacing:.14em}
+.scene-no{position:absolute;left:max(20px,calc((100vw - var(--wrap)) / 2));top:34px;font-family:var(--cond);font-weight:700;font-size:14px;letter-spacing:.32em;color:var(--mint)}
+@media (max-width:600px){.scene-stage{gap:24px;padding:80px 20px 56px}.scene-sub{font-size:17px;letter-spacing:.08em}}
 
 /* ===== いま取り組んでいるプロジェクト（青） ===== */
 .projects{position:relative;background:var(--navy);padding:120px 0 140px;overflow:hidden}
@@ -513,8 +522,8 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   .js .rv-img img{clip-path:inset(0 100% 0 0);transition:clip-path 1.3s cubic-bezier(.77,0,.18,1);transition-delay:var(--d,0s)}
   .js .rv-img.in img{clip-path:inset(0 0 0 0)}
   .js .rv-img img+img{transition-delay:.15s}
-  .js .split .ch{display:inline-block;opacity:0;transform:translateY(.5em);transition:opacity .7s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i)*30ms)}
-  .js .split.in .ch{opacity:1;transform:none}
+  .js .split .ch{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(10px);transition:opacity .9s var(--ease),transform 1.1s var(--ease),filter 1.1s var(--ease);transition-delay:calc(var(--i)*38ms)}
+  .js .split.in .ch{opacity:1;transform:none;filter:blur(0)}
   /* トップ */
   .js .hero-lead{opacity:0;transform:translateX(-24px);transition:opacity .9s var(--ease),transform 1.1s var(--ease)}
   .js.ready .hero-lead{opacity:1;transform:none}
@@ -529,17 +538,40 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   .js.ready .hero h1{clip-path:inset(-20% -10% -20% -10%)}
   .js.ready .hero h1::after{transform:none}
   .js.ready .hero-strips figure{clip-path:inset(0 0 0 0)}
-  /* 開幕：青い幕にロゴ → ひと言 → 幕が上へ抜ける */
-  .js.op .opening{position:fixed;inset:0;z-index:500;display:grid;place-items:center;background:var(--blue);transition:transform 1s cubic-bezier(.77,0,.18,1);animation:op-hide .01s 5s forwards}
-  .js.op .opening .op-in{display:flex;align-items:center;gap:26px}
-  .js.op .opening .op-logo{display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:#fff;opacity:0;transform:scale(.7);animation:op-logo .9s .3s var(--ease) forwards}
-  .js.op .opening .op-logo img{width:76px;height:76px}
-  .js.op .opening p{order:-1;overflow:hidden;max-width:0;color:#fff;font-weight:900;font-size:clamp(18px,2.4vw,30px);letter-spacing:.1em;white-space:nowrap;animation:op-w 1s 1.05s cubic-bezier(.77,0,.18,1) forwards}
-  .js.op .opening.out{transform:translateY(-100%)}
-  @media (max-width:600px){.js.op .opening .op-in{flex-direction:column;gap:22px}}
-  @keyframes op-logo{to{opacity:1;transform:none}}
-  @keyframes op-w{to{max-width:16em}}
+  /* 開幕：映画のタイトルのように文字が浮かび、黒い幕が上下に開く */
+  .js.op .opening{position:fixed;inset:0;z-index:500;display:grid;place-items:center;color:#fff;cursor:pointer;animation:op-hide .01s 7.5s forwards}
+  .js.op .op-bar{position:absolute;left:0;right:0;height:50.5%;background:#030b18;transition:transform 1.25s cubic-bezier(.77,0,.18,1)}
+  .js.op .op-t{top:0}.js.op .op-b{bottom:0}
+  .js.op .opening.out .op-t{transform:translateY(-100%)}
+  .js.op .opening.out .op-b{transform:translateY(100%)}
+  .js.op .op-in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr);width:100vw;justify-items:center;align-items:center;text-align:center;transition:opacity .45s}
+  .js.op .op-pre,.js.op .op-title{grid-area:1/1}
+  .js.op .op-pre{display:grid;gap:.9em;font-family:var(--cond);font-weight:700;font-size:clamp(13px,1.25vw,19px);letter-spacing:.42em;color:rgba(255,255,255,.78);animation:op-preout .7s 1.75s forwards}
+  .js.op .op-pre span{opacity:0;animation:op-fade 1.1s .35s forwards}
+  .js.op .op-pre span+span{animation-delay:.85s}
+  .js.op .op-title{white-space:nowrap;font-family:var(--cond);font-weight:700;font-size:clamp(58px,13vw,230px);line-height:.9;letter-spacing:.9em;padding-left:.9em;opacity:0;filter:blur(16px);animation:op-title 1.8s 2s cubic-bezier(.19,1,.22,1) forwards}
+  .js.op .op-jp{grid-area:2/1;margin-top:22px;font-weight:700;font-size:clamp(15px,1.6vw,23px);letter-spacing:.34em;padding-left:.34em;opacity:0;animation:op-fade 1.2s 3s forwards}
+  .js.op .op-skip{position:absolute;right:24px;bottom:22px;z-index:1;font-family:var(--cond);font-weight:700;font-size:12px;letter-spacing:.3em;color:rgba(255,255,255,.45);transition:opacity .4s}
+  .js.op .opening.out .op-in,.js.op .opening.out .op-skip{opacity:0}
+  @keyframes op-fade{to{opacity:1}}
+  @keyframes op-preout{to{opacity:0;transform:translateY(-12px)}}
+  @keyframes op-title{to{opacity:1;filter:blur(0);letter-spacing:.03em;padding-left:.03em}}
   @keyframes op-hide{to{visibility:hidden;opacity:0}}
+  /* フィルムの粒子（うっすら） */
+  .js .grain{position:fixed;inset:-50%;z-index:480;pointer-events:none;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain .9s steps(6) infinite}
+  @keyframes grain{0%{transform:translate(0,0)}17%{transform:translate(-4%,3%)}33%{transform:translate(3%,-5%)}50%{transform:translate(-2%,4%)}67%{transform:translate(5%,1%)}83%{transform:translate(-3%,-3%)}100%{transform:translate(0,0)}}
+  /* トップの写真：ゆっくり寄っていく */
+  .js .hero-strips img{animation:kb 14s cubic-bezier(.2,.6,.3,1) both paused}
+  .js.ready .hero-strips img{animation-play-state:running}
+  @keyframes kb{from{transform:scale(1.28)}to{transform:scale(1.06)}}
+  /* シーン：黒い画面に写真が浮かび、字幕が1行ずつ出る */
+  .js .scene{height:230vh}
+  .js .scene-stage{position:sticky;top:0;height:100vh;height:100svh;min-height:0}
+  .js .scene-fig{opacity:calc(var(--sp,0) * 3.2);transform:scale(calc(1.16 - .16 * var(--sp,0)));filter:brightness(min(1, .35 + var(--sp,0) * 2));will-change:transform,opacity}
+  .js .scene-sub span{opacity:0;transform:translateY(14px);filter:blur(6px);transition:opacity .9s var(--ease),transform 1s var(--ease),filter 1s var(--ease)}
+  .js .scene-sub span.on{opacity:1;transform:none;filter:blur(0)}
+  .js .scene-no{opacity:calc(var(--sp,0) * 4)}
+
 
   /* 読み進み具合のバー（画面のいちばん上） */
   .js .progress{display:block;position:fixed;left:0;top:0;z-index:150;width:100%;height:3px;background:linear-gradient(90deg,var(--blue),var(--mint));transform:scaleX(0);transform-origin:0 50%;pointer-events:none}
@@ -578,7 +610,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 </style>
 </head>
 <body>
-<div class="opening" aria-hidden="true"><div class="op-in"><span class="op-logo"><img src="img/logo-mark-180.png" alt="" width="76" height="76"></span><p>綺麗なまちを後世へ。</p></div></div>
+<div class="opening" aria-hidden="true"><div class="op-bar op-t"></div><div class="op-bar op-b"></div><div class="op-in"><p class="op-pre"><span>ITO CITY, SHIZUOKA</span><span>SINCE 2022</span></p><p class="op-title">CLEAN VIBES</p><p class="op-jp">綺麗なまちを後世へ。</p></div><span class="op-skip">SKIP</span></div>
 <a class="skip" href="#main">本文へ移動</a>
 
 <header class="site-header">
@@ -636,6 +668,14 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 </section>
 
 <!-- いま取り組んでいるプロジェクト -->
+<section class="scene" aria-label="活動の一場面">
+  <div class="scene-stage">
+    <span class="scene-no" aria-hidden="true">SCENE 01</span>
+    <figure class="scene-fig"><img src="img/p/card-lines-work.jpg" alt="早朝のなぎさ公園の駐車場で、白線を引き直す参加者" width="800" height="788" loading="lazy" decoding="async"></figure>
+    <p class="scene-sub"><span>早朝の、なぎさ公園駐車場。</span><span>白線を、引き直す。</span></p>
+  </div>
+</section>
+
 <section class="projects on-dark" id="projects" aria-labelledby="projects-title">
   <div class="pj-in">
     <div class="pj-left">
@@ -776,6 +816,14 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
           <p class="rmap-foot"><span>Googleマップの航空写真（地名の位置で表示）。場所を選ぶと切り替わります。</span><a class="ext rmap-open" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BC%8A%E6%9D%B1%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%93%E3%83%BC%E3%83%81" target="_blank" rel="noopener">Googleマップで開く</a></p>
         </div>
       </div>
+  </div>
+</section>
+
+<section class="scene" aria-label="活動の一場面">
+  <div class="scene-stage">
+    <span class="scene-no" aria-hidden="true">SCENE 02</span>
+    <figure class="scene-fig"><img src="img/p/group-rain.jpg" alt="雨の日の活動後、濡れた道路の先で集まった参加者" width="1100" height="825" loading="lazy" decoding="async"></figure>
+    <p class="scene-sub"><span>雨の日も、原則として休みません。</span><span>土日祝の朝、伊東のどこかで。</span></p>
   </div>
 </section>
 
@@ -1125,8 +1173,17 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   /* 開幕（同じタブでは最初の1回だけ。表示するかどうかは<head>で決めている） */
   var op = document.querySelector('.opening');
   if (root.classList.contains('op') && op) {
-    setTimeout(function(){ op.classList.add('out'); ready(); }, 2300);
-    setTimeout(function(){ op.remove(); root.classList.remove('op'); }, 3400);
+    var opDone = false;
+    function opEnd(){
+      if (opDone) return; opDone = true;
+      op.classList.add('out'); setTimeout(ready, 150);
+      setTimeout(function(){ op.remove(); root.classList.remove('op'); }, 1400);
+    }
+    setTimeout(opEnd, 4100);
+    op.addEventListener('click', opEnd);
+    window.addEventListener('keydown', opEnd, {once: true});
+    window.addEventListener('wheel', opEnd, {once: true, passive: true});
+    window.addEventListener('touchmove', opEnd, {once: true, passive: true});
   } else { if (op) op.remove(); requestAnimationFrame(ready); }
 
   /* スクロールで現れる */
@@ -1156,6 +1213,8 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   });
 
   /* スクロールに合わせて動く（1つのループでまとめて計算する） */
+  var grain = document.createElement('div'); grain.className = 'grain'; grain.setAttribute('aria-hidden','true'); document.body.appendChild(grain);
+  var scenes = [].slice.call(document.querySelectorAll('.scene')).map(function(sc){ return { el: sc, subs: [].slice.call(sc.querySelectorAll('.scene-sub span')) }; });
   var prog = document.createElement('div'); prog.className = 'progress'; prog.setAttribute('aria-hidden','true'); document.body.appendChild(prog);
   var heroCopy = document.querySelector('.hero-copy');
   var strips = [].slice.call(document.querySelectorAll('.hero-strips figure'));
@@ -1206,6 +1265,12 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
         });
       }
     }
+    scenes.forEach(function(sc){
+      var r = sc.el.getBoundingClientRect(); if (!inView(r, vh)) return;
+      var sp = clamp((vh - r.top) / (r.height), 0, 1);
+      sc.el.style.setProperty('--sp', sp.toFixed(3));
+      sc.subs.forEach(function(s, i){ s.classList.toggle('on', sp > .42 + i * .1); });
+    });
     if (jbEl && jbTxt) {
       var jr = jbEl.getBoundingClientRect();
       if (inView(jr, vh)) jbTxt.style.setProperty('--jb', clamp(1 - (jr.top + jr.height / 2 - vh / 2) / (vh * .55), 0, 1).toFixed(3));
