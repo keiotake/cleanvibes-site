@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script>(function(d){d.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash&&sessionStorage.getItem('cv-opening')!=='1'){d.classList.add('op');}}catch(e){}})(document.documentElement);</script>
+<script>(function(d){d.classList.add('js');try{if(!location.hash&&sessionStorage.getItem('cv-qa')!=='1'){d.classList.add('op');}}catch(e){}})(document.documentElement);</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-KL855VTTP3"></script>
 <script id="cv-analytics">
 window.dataLayer = window.dataLayer || [];
@@ -196,6 +196,24 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   .about-in{grid-template-columns:1fr}
   .about-body{padding:48px 20px 64px}
   .about-lead{margin-top:22px;font-size:clamp(24px,7vw,32px)}
+}
+
+/* ===== 動きを減らす設定の端末：移動やぼかしはせず、ふわっと出すだけ ===== */
+@media (prefers-reduced-motion:reduce){
+  .js.op{overflow:hidden}
+  .js.op .opening{position:fixed;inset:0;z-index:500;display:grid;place-items:center;background:#030b18;color:#fff;cursor:pointer;transition:opacity .8s;animation:op-hide2 .01s 4s forwards}
+  .js.op .opening.out{opacity:0}
+  .js.op .op-bar,.js.op .op-pre,.js.op .op-skip{display:none}
+  .js.op .op-in{display:grid;justify-items:center;text-align:center;opacity:0;animation:op-fade2 .9s .1s forwards}
+  .js.op .op-title{font-family:var(--cond);font-weight:700;font-size:clamp(56px,13vw,230px);line-height:.9;letter-spacing:.03em}
+  .js.op .op-jp{margin-top:22px;font-weight:700;font-size:clamp(15px,1.6vw,23px);letter-spacing:.34em;padding-left:.34em}
+  .js .scene{height:180vh}
+  .js .scene-stage{position:sticky;top:0;height:100vh;height:100svh;min-height:0}
+  .js .scene-fig,.js .scene-no{opacity:clamp(0, min(var(--q,0) * 6, (1 - var(--q,0)) * 6), 1)}
+  .js .scene-sub span{opacity:0;transition:opacity .8s}
+  .js .scene-sub span.on{opacity:1}
+  @keyframes op-fade2{to{opacity:1}}
+  @keyframes op-hide2{to{visibility:hidden;opacity:0}}
 }
 
 /* ===== シーン（黒い画面に写真と字幕） ===== */
@@ -1185,8 +1203,6 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
     });
     heroEn.classList.add('sp');
   }
-  if (reduce || !('IntersectionObserver' in window)) { ready(); return; }
-
   /* 開幕（同じタブでは最初の1回だけ。表示するかどうかは<head>で決めている） */
   var op = document.querySelector('.opening');
   if (root.classList.contains('op') && op) {
@@ -1198,12 +1214,33 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
       op.classList.add('out');
       setTimeout(function(){ op.remove(); root.classList.remove('op'); if (lenis) lenis.start(); }, 900);
     }
-    setTimeout(opEnd, 1900);
+    setTimeout(opEnd, reduce ? 1700 : 1900);
     op.addEventListener('click', opEnd);
     window.addEventListener('keydown', opEnd, {once: true});
     window.addEventListener('wheel', opEnd, {once: true, passive: true});
     window.addEventListener('touchmove', opEnd, {once: true, passive: true});
   } else { if (op) op.remove(); requestAnimationFrame(ready); }
+
+  /* シーン：画面に固定されている間の進み具合（動きを減らす設定でも、ふわっと出す） */
+  var scenes = [].slice.call(document.querySelectorAll('.scene')).map(function(sc){ return { el: sc, subs: [].slice.call(sc.querySelectorAll('.scene-sub span')) }; });
+  var inScene = false;
+  function sceneTick(vh){
+    var pinned = false;
+    scenes.forEach(function(sc){
+      var r = sc.el.getBoundingClientRect(); if (r.bottom < -100 || r.top > vh + 100) return;
+      var q = Math.min(1, Math.max(0, -r.top / (r.height - vh)));
+      sc.el.style.setProperty('--q', q.toFixed(3));
+      sc.subs.forEach(function(s, i){ s.classList.toggle('on', q > .22 + i * .2 && q < .9); });
+      if (r.top <= 0 && r.bottom >= vh) pinned = true;
+    });
+    if (pinned !== inScene) { inScene = pinned; root.classList.toggle('in-scene', pinned); }
+  }
+  if (reduce || !('IntersectionObserver' in window)) {
+    var tickQ = false;
+    window.addEventListener('scroll', function(){ if (tickQ) return; tickQ = true; requestAnimationFrame(function(){ tickQ = false; sceneTick(window.innerHeight); }); }, {passive: true});
+    sceneTick(window.innerHeight);
+    return;
+  }
 
   /* スクロールで現れる */
   var textSel = '.ttl .en, .m-body .en, .sec-lead, .about-lead, .news-list li, .prose p, .vbig, .act h3, .act p, .gallery figure, .ba-grid li, .steps5 li, .effect2 .card, .rmap, .join-steps li, .cal-m, .cal-notes, .proof .card, .timeline li, .profile dl, .contact-ways .card, .sponsors, .welcome, .sub-h, .pj-card, .pj-list li, .about-body .more, .news-head .more, .m-body .en';
@@ -1232,7 +1269,6 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   });
 
   /* スクロールに合わせて動く（1つのループでまとめて計算する） */
-  var scenes = [].slice.call(document.querySelectorAll('.scene')).map(function(sc){ return { el: sc, subs: [].slice.call(sc.querySelectorAll('.scene-sub span')) }; });
   var prog = document.createElement('div'); prog.className = 'progress'; prog.setAttribute('aria-hidden','true'); document.body.appendChild(prog);
   var heroCopy = document.querySelector('.hero-copy');
   var strips = [].slice.call(document.querySelectorAll('.hero-strips figure'));
@@ -1244,7 +1280,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   var tl = document.querySelector('.timeline'), tlItems = tl ? [].slice.call(tl.children) : [];
   var acts = [].slice.call(document.querySelectorAll('.acts .act'));
   var wide = window.matchMedia('(min-width: 901px)');
-  var lastY = window.scrollY, vel = 0, hdHidden = false, inScene = false;
+  var lastY = window.scrollY, vel = 0, hdHidden = false;
   function clamp(v, a, b){ return v < a ? a : v > b ? b : v; }
   function measure(){
     rows.forEach(function(r, i){ var sp = r.children; rowW[i] = sp.length ? sp[0].offsetWidth * (sp.length / 2) : 0; });
@@ -1283,15 +1319,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
         });
       }
     }
-    var pinned = false;
-    scenes.forEach(function(sc){
-      var r = sc.el.getBoundingClientRect(); if (!inView(r, vh)) return;
-      var q = clamp(-r.top / (r.height - vh), 0, 1);
-      sc.el.style.setProperty('--q', q.toFixed(3));
-      sc.subs.forEach(function(s, i){ s.classList.toggle('on', q > .22 + i * .2 && q < .9); });
-      if (r.top <= 0 && r.bottom >= vh) pinned = true;
-    });
-    if (pinned !== inScene) { inScene = pinned; root.classList.toggle('in-scene', pinned); }
+    sceneTick(vh);
     if (jbEl && jbTxt) {
       var jr = jbEl.getBoundingClientRect();
       if (inView(jr, vh)) jbTxt.style.setProperty('--jb', clamp(1 - (jr.top + jr.height / 2 - vh / 2) / (vh * .55), 0, 1).toFixed(3));
