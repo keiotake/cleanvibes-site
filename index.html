@@ -239,6 +239,13 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .vbig{margin:0;text-align:center}
 .vbig p{display:inline-block;color:#fff;font-weight:900;font-size:clamp(32px,6vw,86px);line-height:1.25;letter-spacing:.02em;transform:rotate(-5deg) skewX(-7deg)}
 @media (max-width:800px){.voices{padding:90px 0 84px}}
+.voices .wrap{position:relative;z-index:1}
+.vmq{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;pointer-events:none}
+.vmq-row{display:flex;width:max-content;white-space:nowrap;font-family:var(--cond);font-style:italic;font-weight:700;font-size:clamp(64px,12vw,190px);line-height:1;letter-spacing:.02em;color:transparent;-webkit-text-stroke:1px rgba(167,220,198,.3)}
+.vmq-row span{padding-right:.45em}
+.vmq-row:first-child{margin-top:-.14em}
+.vmq-row:last-child{margin-bottom:-.2em;transform:translateX(-28%)}
+.progress{display:none}
 
 /* ===== 活動内容 ===== */
 .section{padding:120px 0}
@@ -491,6 +498,39 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   @keyframes op-logo{to{opacity:1;transform:none}}
   @keyframes op-w{to{max-width:16em}}
   @keyframes op-hide{to{visibility:hidden;opacity:0}}
+
+  /* 読み進み具合のバー（画面のいちばん上） */
+  .js .progress{display:block;position:fixed;left:0;top:0;z-index:150;width:100%;height:3px;background:linear-gradient(90deg,var(--blue),var(--mint));transform:scaleX(0);transform-origin:0 50%;pointer-events:none}
+  /* ヘッダー：下へ進むと隠れ、上へ戻すと出てくる */
+  .js .site-header{transition:transform .5s var(--ease)}
+  .js.hd-hide:not(.nav-open) .site-header{transform:translateY(-100%)}
+  /* 写真：現れるときに少し引いて、スクロールに合わせて枠の中でゆっくり動く */
+  .js .rv-img img{transition:clip-path 1.3s cubic-bezier(.77,0,.18,1),scale 1.8s var(--ease),transform 1.2s var(--ease);transition-delay:var(--d,0s)}
+  .js .act .ph{overflow:hidden}
+  .js .act .ph.rv-img img{scale:1.18}
+  .js .act .ph.rv-img.in img{scale:1}
+  .js .px{overflow:hidden}
+  .js .rv-img.px img{scale:1.32}
+  .js .rv-img.px.in img{scale:1.12}
+  /* ひと言：近づくほど傾きながら大きくなる */
+  .js .vbig p{transform:rotate(calc(-5deg * var(--vq,1))) skewX(calc(-7deg * var(--vq,1))) scale(calc(.8 + .2 * var(--vq,1)))}
+  /* 参加の帯：文字が左右から寄ってくる */
+  .js .jb-txt span{transition:none}
+  .js .jb-txt .s1{translate:calc((1 - var(--jb,1)) * -60%) 0;opacity:var(--jb,1)}
+  .js .jb-txt .s2{translate:calc((1 - var(--jb,1)) * 9%) 0}
+  .js .jb-txt .s3{translate:calc((1 - var(--jb,1)) * 60%) 0;opacity:var(--jb,1)}
+  /* 年表：線が伸び、通った点が塗られる */
+  .js .timeline li{z-index:1}
+  .js .timeline::after{content:"";position:absolute;left:-2px;top:0;bottom:0;width:3px;background:var(--navy);transform:scaleY(var(--tl,0));transform-origin:50% 0}
+  .js .timeline li:not(.award)::before{transition:background-color .5s,transform .5s var(--ease)}
+  .js .timeline li.on:not(.award)::before{background:var(--blue);transform:scale(1.15)}
+  /* ボタン：触れると色が左から満ちる */
+  .btn{background-image:linear-gradient(var(--sw,var(--blue)),var(--sw,var(--blue)));background-repeat:no-repeat;background-position:0 0;background-size:0 100%;transition:background-size .55s var(--ease),color .45s .08s,border-color .35s}
+  .btn:hover{background-color:transparent;background-image:linear-gradient(var(--sw,var(--blue)),var(--sw,var(--blue)));background-size:100% 100%}
+  .btn-primary,.btn-primary:hover{background-color:var(--navy)}
+  .btn-primary:hover{border-color:var(--blue)}
+  .on-dark .btn{--sw:#fff}
+  .on-dark .btn:hover{background-color:transparent;background-image:linear-gradient(#fff,#fff)}
 }
 </style>
 </head>
@@ -592,6 +632,10 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 
 <!-- わたしたちの言葉 -->
 <section class="voices on-dark" id="voices" aria-label="わたしたちの言葉">
+  <div class="vmq" aria-hidden="true">
+    <div class="vmq-row"><span>CLEAN VIBES</span><span>CLEAN VIBES</span><span>CLEAN VIBES</span><span>CLEAN VIBES</span><span>CLEAN VIBES</span><span>CLEAN VIBES</span></div>
+    <div class="vmq-row"><span>CLEAN VIBES</span><span>CLEAN VIBES</span><span>CLEAN VIBES</span><span>CLEAN VIBES</span><span>CLEAN VIBES</span><span>CLEAN VIBES</span></div>
+  </div>
   <div class="wrap">
     <blockquote class="vbig"><p>子どもたちの道は、<br>大人が守る。</p></blockquote>
   </div>
@@ -1005,7 +1049,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   } else { if (op) op.remove(); requestAnimationFrame(ready); }
 
   /* スクロールで現れる */
-  var textSel = '.sec-lead, .news-list li, .prose p, .vbig, .act h3, .act p, .gallery figure, .ba-grid li, .steps5 li, .effect2 .card, .join-steps li, .cal-m, .cal-notes, .proof .card, .timeline li, .profile dl, .contact-ways .card, .sponsors, .welcome, .sub-h, .pj-card, .pj-list li, .about-body .more, .news-head .more, .m-body .en, .join-banner .jb-txt';
+  var textSel = '.sec-lead, .news-list li, .prose p, .vbig, .act h3, .act p, .gallery figure, .ba-grid li, .steps5 li, .effect2 .card, .join-steps li, .cal-m, .cal-notes, .proof .card, .timeline li, .profile dl, .contact-ways .card, .sponsors, .welcome, .sub-h, .pj-card, .pj-list li, .about-body .more, .news-head .more, .m-body .en';
   var imgSel = '.about-photo, .act .ph, .support-grid figure, .step-photos figure, .pj-photo, .m-photo, .join-photo';
   var groups = new Map();
   document.querySelectorAll(textSel).forEach(function(el){
@@ -1029,6 +1073,86 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
     h.classList.add('split'); h.classList.remove('rv');
     io.observe(h);
   });
+
+  /* スクロールに合わせて動く（1つのループでまとめて計算する） */
+  var prog = document.createElement('div'); prog.className = 'progress'; prog.setAttribute('aria-hidden','true'); document.body.appendChild(prog);
+  var heroCopy = document.querySelector('.hero-copy');
+  var strips = [].slice.call(document.querySelectorAll('.hero-strips figure'));
+  var pxBoxes = [].slice.call(document.querySelectorAll('.about-photo, .m-photo, .join-photo, .pj-photo'));
+  pxBoxes.forEach(function(b){ b.classList.add('px'); });
+  var voicesEl = document.querySelector('.voices'), vbig = document.querySelector('.vbig');
+  var rows = [].slice.call(document.querySelectorAll('.vmq-row')), rowX = [0, 0], rowW = [0, 0];
+  var jbEl = document.querySelector('.join-banner'), jbTxt = document.querySelector('.jb-txt');
+  var tl = document.querySelector('.timeline'), tlItems = tl ? [].slice.call(tl.children) : [];
+  var acts = [].slice.call(document.querySelectorAll('.acts .act'));
+  var wide = window.matchMedia('(min-width: 901px)');
+  var lastY = window.scrollY, vel = 0, hdHidden = false;
+  function clamp(v, a, b){ return v < a ? a : v > b ? b : v; }
+  function measure(){
+    rows.forEach(function(r, i){ var sp = r.children; rowW[i] = sp.length ? sp[0].offsetWidth * (sp.length / 2) : 0; });
+    rowX[1] = -rowW[1] * .5;
+  }
+  function inView(r, vh){ return r.bottom > -100 && r.top < vh + 100; }
+  function frame(){
+    var y = window.scrollY, vh = window.innerHeight, max = root.scrollHeight - vh;
+    var dy = y - lastY; lastY = y; vel += (dy - vel) * .15;
+    prog.style.transform = 'scaleX(' + (max > 0 ? clamp(y / max, 0, 1) : 0) + ')';
+    if (!root.classList.contains('nav-open')) {
+      if (!hdHidden && y > 480 && dy > 3) { root.classList.add('hd-hide'); hdHidden = true; }
+      else if (hdHidden && (dy < -3 || y < 200)) { root.classList.remove('hd-hide'); hdHidden = false; }
+    }
+    var k = wide.matches ? 1 : .5;
+    if (y < vh * 1.3) {
+      if (heroCopy) { heroCopy.style.translate = '0 ' + (y * .16 * k).toFixed(1) + 'px'; heroCopy.style.opacity = (1 - clamp(y / (vh * .9), 0, 1) * .75).toFixed(3); }
+      strips.forEach(function(f, i){ f.style.translate = '0 ' + (-y * [.07, .19, .03][i] * k).toFixed(1) + 'px'; });
+    }
+    pxBoxes.forEach(function(b){
+      var r = b.getBoundingClientRect(); if (!inView(r, vh)) return;
+      var p = clamp((r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2), -1, 1);
+      var im = b.querySelectorAll('img'); for (var i = 0; i < im.length; i++) im[i].style.translate = '0 ' + (-p * 5).toFixed(2) + '%';
+    });
+    if (voicesEl) {
+      var vr = voicesEl.getBoundingClientRect();
+      if (inView(vr, vh)) {
+        if (vbig) vbig.style.setProperty('--vq', clamp(1 - (vr.top + vr.height / 2 - vh / 2) / (vh * .5), 0, 1).toFixed(3));
+        var sp = .6 + Math.abs(vel) * .35;
+        rows.forEach(function(r, i){
+          if (!rowW[i]) return;
+          rowX[i] += i ? sp : -sp;
+          if (rowX[i] <= -rowW[i]) rowX[i] += rowW[i];
+          if (rowX[i] > 0) rowX[i] -= rowW[i];
+          r.style.transform = 'translate3d(' + rowX[i].toFixed(1) + 'px,0,0)';
+        });
+      }
+    }
+    if (jbEl && jbTxt) {
+      var jr = jbEl.getBoundingClientRect();
+      if (inView(jr, vh)) jbTxt.style.setProperty('--jb', clamp(1 - (jr.top + jr.height / 2 - vh / 2) / (vh * .55), 0, 1).toFixed(3));
+    }
+    if (tl) {
+      var tr = tl.getBoundingClientRect();
+      if (inView(tr, vh)) {
+        var tp = clamp((vh * .72 - tr.top) / tr.height, 0, 1);
+        tl.style.setProperty('--tl', tp.toFixed(3));
+        var reach = tp * tr.height;
+        tlItems.forEach(function(li){ li.classList.toggle('on', li.offsetTop + 12 <= reach); });
+      }
+    }
+    if (acts.length) {
+      if (wide.matches) {
+        var ar = acts[0].parentElement.getBoundingClientRect();
+        if (inView(ar, vh)) {
+          var ap = clamp((ar.top + ar.height / 2 - vh / 2) / vh, -1, 1);
+          acts.forEach(function(a, i){ a.style.translate = '0 ' + (ap * [0, 70, 30][i % 3]).toFixed(1) + 'px'; });
+        }
+      } else if (acts[0].style.translate) { acts.forEach(function(a){ a.style.translate = ''; }); }
+    }
+    requestAnimationFrame(frame);
+  }
+  measure();
+  window.addEventListener('resize', measure);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+  requestAnimationFrame(frame);
 
   /* なめらかな慣性スクロール（Lenis） */
   function startLenis(){
