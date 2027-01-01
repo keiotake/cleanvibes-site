@@ -70,6 +70,8 @@ document.addEventListener('click', function(event){
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+p,li,dd,dt,figcaption,small,h2,h3,h4{word-break:auto-phrase;text-wrap:pretty}
+.prose p,.act p,.steps5 p,.join-steps p,.contact-ways p,.cal-notes li,.sec-lead{word-break:normal}
 body{background:#fff;color:var(--ink);font-family:var(--font);font-weight:400;font-size:15px;line-height:2;letter-spacing:.04em;overflow-wrap:anywhere}
 @media (min-width:768px){body{font-size:16px}}
 img{display:block;max-width:100%;height:auto}
@@ -103,10 +105,14 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .on-dark .btn:hover{background:#fff;color:var(--blue)}
 .btn-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
 @media (max-width:520px){.btn-row .btn{flex:1 1 100%}}
-.more{position:relative;display:inline-flex;align-items:center;min-height:90px;padding-right:46px;color:var(--blue);font-weight:500;font-size:13px;letter-spacing:.06em;text-decoration:none}
-.more::after{content:"";position:absolute;right:0;top:50%;width:90px;height:90px;margin-top:-45px;border:1px solid currentColor;border-radius:50%;transition:transform .6s var(--ease)}
+.more{position:relative;display:inline-flex;align-items:center;min-height:64px;padding-right:84px;color:var(--blue);font-weight:700;font-size:14.5px;letter-spacing:.06em;text-decoration:none}
+.more::before{content:"";position:absolute;right:28px;top:50%;width:8px;height:8px;margin-top:-4px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg);transition:transform .4s var(--ease)}
+.more.ext::before{content:"↗";border:0;width:auto;height:auto;right:24px;margin-top:-.66em;font-size:17px;font-weight:400;line-height:1.3;transform:none}
+.more:hover::before{transform:translateX(4px) rotate(45deg)}
+.more.ext:hover::before{transform:translate(2px,-2px)}
+.more::after{content:"";position:absolute;right:0;top:50%;width:64px;height:64px;margin-top:-32px;border:1px solid currentColor;border-radius:50%;transition:transform .6s var(--ease)}
 .more:hover::after{transform:scale(1.18)}
-.more.ext::after{content:"";font-size:0;margin:-45px 0 0}
+.more.ext::after{content:"";font-size:0;margin:-32px 0 0}
 .on-dark .more{color:#fff}
 
 /* ===== ヘッダー（白・全幅・角なし） ===== */
@@ -129,7 +135,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .menu-btn{display:none;position:relative;z-index:102;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-width:52px;min-height:48px;border:0;background:none;color:var(--blue);font:700 13px/1 var(--cond);letter-spacing:.14em;cursor:pointer}
 .menu-btn .bars{display:block;width:30px;height:7px;border-top:1px solid currentColor;border-bottom:1px solid currentColor;transition:transform .4s var(--ease)}
 .menu-btn[aria-expanded="true"] .bars{transform:scaleX(.6)}
-@media (max-width:1180px){
+@media (max-width:1260px){
   .header-inner{padding:0 16px 0 20px}
   .js .menu-btn{display:flex}
   .header-inner{flex-wrap:wrap;height:auto;min-height:var(--hd)}
@@ -149,22 +155,22 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 @media (max-width:380px){.brand-name{font-size:24px}.brand-sub{font-size:10px;letter-spacing:.02em}.brand img{width:32px;height:32px}}
 
 /* ===== トップ：巨大な英字と、縦長の写真3枚 ===== */
-.hero{position:relative;background:var(--pale);overflow:hidden;height:clamp(520px,50vw,calc(100svh - var(--hd) - 37px))}
+.hero{position:relative;background:var(--pale);overflow:hidden;height:clamp(560px,calc(100svh - var(--hd)),64vw)}
 .hero-copy{position:absolute;z-index:2;left:5.6vw;top:50%;transform:translateY(-50%)}
-.hero-en{display:flex;flex-direction:column;color:var(--blue);font-family:var(--cond);font-weight:700;font-size:min(14.6vw,250px);line-height:.86;letter-spacing:.005em}
+.hero-en{display:flex;flex-direction:column;color:var(--blue);font-family:var(--cond);font-weight:700;font-size:min(17.4vw,320px);line-height:.82;letter-spacing:.005em}
 .hero-en span{display:block}
 .hero-lead{display:flex;align-items:center;gap:.8em;margin-bottom:1.3vw;color:var(--navy);font-weight:700;font-size:clamp(13px,1.3vw,22px);line-height:1.6;letter-spacing:.08em;word-break:auto-phrase}
 .hero-lead::before{content:"";flex:none;width:2.4em;height:2px;background:var(--blue)}
-.hero h1{position:relative;z-index:0;display:inline-block;margin-top:1.1vw;color:var(--navy);font-weight:900;font-size:clamp(22px,2.95vw,50px);line-height:1.4;letter-spacing:.04em}
+.hero h1{position:relative;z-index:0;display:inline-block;margin-top:1.1vw;color:var(--navy);font-weight:900;font-size:clamp(24px,3.2vw,58px);line-height:1.4;letter-spacing:.04em}
 .hero h1::after{content:"";position:absolute;z-index:-1;left:-.12em;right:-.12em;bottom:.1em;height:.38em;background:var(--mint)}
-.hero-strips{position:absolute;left:47vw;top:3.2vw;display:flex;gap:2.4vw;height:calc(100% - 6.4vw)}
-.hero-strips figure{width:16.4vw;height:100%;margin:0;overflow:hidden;background:#C9D9D2}
+.hero-strips{position:absolute;left:53vw;top:0;display:flex;gap:1.4vw;height:100%}
+.hero-strips figure{width:15.4vw;height:100%;margin:0;overflow:hidden;background:#C9D9D2}
 .hero-strips img{width:100%;height:100%;object-fit:cover;transform:scale(1.12)}
 @media (prefers-reduced-motion:no-preference){.hero-strips img{animation:pan 14s ease-in-out infinite alternate}.hero-strips figure:nth-child(2) img{animation-delay:-5s}.hero-strips figure:nth-child(3) img{animation-delay:-9s}}
 @keyframes pan{from{transform:scale(1.12) translateY(3.5%)}to{transform:scale(1.12) translateY(-3.5%)}}
 @media (max-width:900px){
   .hero{height:auto;padding:20px 0 52px}
-  .hero-strips{position:static;gap:10px;height:62vw;padding:0 20px}
+  .hero-strips{position:static;gap:8px;height:80vw;padding:0 20px}
   .hero-strips figure{flex:1;width:auto}
   .hero-copy{position:static;transform:none;padding:22px 20px 0;margin-bottom:26px}
   .hero-en{font-size:min(33vw,170px);line-height:.86}
@@ -176,7 +182,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 
 
 /* ===== Clean Vibesとは（青・写真と文字の左右割り） ===== */
-.about{position:relative;background:var(--blue);padding-top:128px;overflow:hidden}
+.about{position:relative;background:var(--blue);padding-top:72px;overflow:hidden}
 .about-in{display:grid;grid-template-columns:50% 50%;align-items:center}
 .about-photo{margin:0;position:relative;z-index:1}
 .about-photo img{width:100%}
@@ -193,9 +199,9 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 }
 
 /* ===== いま取り組んでいるプロジェクト（青） ===== */
-.projects{position:relative;background:var(--blue);padding:120px 0 140px;overflow:hidden}
+.projects{position:relative;background:var(--navy);padding:120px 0 140px;overflow:hidden}
 .pj-in{position:relative;z-index:1;display:grid;grid-template-columns:50% 50%;align-items:start}
-.pj-left{padding:0 3vw 0 10.5vw}
+.pj-left{padding:0 3vw 0 max(20px,calc((100vw - var(--wrap)) / 2))}
 .pj-note{margin-top:14px;font-size:13px;font-weight:700;letter-spacing:.08em;color:#fff}
 .pj-list{display:none;margin-top:34px}
 .js .pj-list{display:block}
@@ -215,8 +221,8 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .pj-detail .more{margin-top:8px;display:flex;justify-content:flex-end;min-height:76px}
 .pj-detail .more::after{width:76px;height:76px;margin-top:-38px}
 .pj-detail .more.ext::after{margin-top:-38px}
-.pj-photo{margin:70px 0 0;background:var(--navy)}
-.pj-photo img{width:100%}
+.pj-photo{margin:70px 0 0;aspect-ratio:4/3;background:#082552}
+.pj-photo img{width:100%;height:100%;object-fit:contain}
 .pj-photo img+img{display:none}
 .js .pj-photo img{display:block}
 .js .pj-photo img[hidden]{display:none}
@@ -231,7 +237,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 /* ===== 最近の活動（白・一覧） ===== */
 .news{padding:120px 0}
 .news-in{display:grid;grid-template-columns:300px minmax(0,1fr);gap:40px;align-items:start}
-.news-head{padding-left:20px}
+.news-head{padding-left:0}
 .news-head .more{margin-top:30px}
 .news-list li{border-bottom:1px solid var(--line)}
 .news-list a{display:block;padding:14px 18px 12px;color:var(--ink);text-decoration:none;transition:background-color .3s}
@@ -274,13 +280,13 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 @media (max-width:900px){.section{padding:84px 0}.acts{grid-template-columns:1fr;gap:36px}.gallery{columns:2;column-gap:14px}.sub-h{margin-top:72px}}
 
 /* ===== CleanVibesの仕上がり（作業の前と後） ===== */
-.ba-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
+.ba-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px}
 .ba-grid figcaption{padding-top:12px;color:var(--navy);font-weight:700;font-size:14.5px;line-height:1.7}
 @media (max-width:900px){.ba-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px}}
 
 /* ===== 防草の方法（薄緑・縦書きの見出し） ===== */
 .method{position:relative}
-.m-intro{position:relative;background:var(--pale);overflow:hidden;display:grid;grid-template-columns:50% 50%;align-items:center;padding:24px 0}
+.m-intro{position:relative;background:#fff;overflow:hidden;display:grid;grid-template-columns:50% 50%;align-items:center;padding:24px 0}
 .m-photo{position:relative;z-index:1;margin:0}
 .m-photo img{width:100%}
 .m-body{position:relative;z-index:1;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:end;padding:60px 6vw 60px 8.5vw;max-width:680px}
@@ -296,7 +302,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .steps5 h3{margin:14px 0 6px;color:var(--navy);font-size:21px;font-weight:700;line-height:1.5}
 .steps5 p{font-size:14px;line-height:1.9}
 .badge{display:inline-block;margin-left:8px;padding:0 10px;border:1px solid var(--blue);border-radius:999px;color:var(--blue);font-size:12px;font-weight:700;line-height:1.8;vertical-align:2px}
-.steps5 .badge{margin:10px 0 0}
+.steps5 .test-note{margin-top:4px}
 @media (max-width:1000px){
   .steps5{grid-template-columns:1fr}
   .steps5 li,.steps5 li+li{display:grid;grid-template-columns:44px 1fr;column-gap:18px;padding:20px 0;border-left:0;border-bottom:1px solid var(--line)}
@@ -310,23 +316,23 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .effect2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .effect2 .card{padding:28px 30px;border:1px solid var(--line)}
 .effect2.one{grid-template-columns:1fr;margin-top:24px}
-.rmap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto 1fr;grid-template-areas:"head map" "list map";gap:0 44px;padding:48px 52px;background:var(--navy);color:#fff}
+.results{background:var(--navy);color:#fff;padding:120px 0}
+.rmap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:auto 1fr;grid-template-areas:"head map" "list map";gap:0 56px}
+.rmap-sub{margin:22px 0 18px;color:var(--mint);font-weight:700;font-size:15px;letter-spacing:.06em}
 .rmap-head{grid-area:head}.rmap-list{grid-area:list}.rmap-main{grid-area:map}
-.rmap .chip{color:var(--mint)}
-.rmap-h{margin:2px 0 22px;color:#fff;font-size:clamp(22px,2.1vw,30px);font-weight:900;line-height:1.4;letter-spacing:.04em}
 .rmap-btn{display:grid;grid-template-columns:64px 1fr;align-items:center;gap:12px;width:100%;min-height:76px;padding:12px 0;border:0;border-top:1px solid rgba(255,255,255,.2);background:none;color:#fff;font:inherit;text-align:left;cursor:pointer}
 .rmap-list li:last-child .rmap-btn{border-bottom:1px solid rgba(255,255,255,.2)}
-.rmap-btn .no{font-family:var(--cond);font-weight:700;font-size:40px;line-height:1;letter-spacing:.02em;color:rgba(255,255,255,.32);transition:color .3s}
+.rmap-btn .no{font-family:var(--cond);font-weight:700;font-size:44px;line-height:1;letter-spacing:.02em;color:rgba(255,255,255,.55);transition:color .3s}
 .rmap-btn .pl{font-weight:700;font-size:17px;line-height:1.5;transition:color .3s}
 .rmap-btn small{display:block;color:rgba(255,255,255,.72);font-size:13px;font-weight:500}
 .rmap-btn:hover .no,.rmap-btn[aria-pressed="true"] .no,.rmap-btn[aria-pressed="true"] .pl{color:var(--mint)}
 .rmap-btn:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
 .rmap-main{display:flex;flex-direction:column;gap:12px}
-.rmap-map{position:relative;flex:1;min-height:380px;background:#092651}
+.rmap-map{position:relative;flex:1;min-height:460px;background:#092651}
 .rmap-map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .rmap-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;color:rgba(255,255,255,.75);font-size:12.5px;line-height:1.6}
 .rmap-foot a{color:#fff;font-weight:700}
-@media (max-width:900px){.rmap{grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"head" "map" "list";gap:0;margin-inline:-20px;padding:36px 20px 28px}.rmap-main{margin-bottom:18px}.rmap-h{margin-bottom:16px}.rmap-map{flex:none;min-height:0;aspect-ratio:4/3}.rmap-btn{grid-template-columns:52px 1fr;min-height:66px}.rmap-btn .no{font-size:32px}.rmap-btn .pl{font-size:16px}}
+@media (max-width:900px){.results{padding:84px 0}.rmap{grid-template-columns:1fr;grid-template-rows:none;grid-template-areas:"head" "map" "list";gap:0}.rmap-main{margin-bottom:18px}.rmap-sub{margin:16px 0 14px}.rmap-map{flex:none;min-height:0;aspect-ratio:4/3}.rmap-btn{grid-template-columns:52px 1fr;min-height:66px}.rmap-btn .no{font-size:32px}.rmap-btn .pl{font-size:16px}}
 .effect2 .card.hl{background:var(--pale);border-color:var(--pale)}
 .chip{display:block;margin-bottom:6px;color:var(--blue);font-size:13px;font-weight:700;letter-spacing:.06em}
 .effect2 h4{color:var(--navy);font-size:19px;font-weight:700;line-height:1.55;margin-bottom:8px}
@@ -337,13 +343,16 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 @media (max-width:900px){
   .m-intro{grid-template-columns:1fr;padding:0}
     .m-body{padding:48px 20px 56px}
-  .m-detail{padding:72px 0 84px}
+    .m-body{display:flex;flex-direction:column;align-items:flex-start}
+    .m-body .en{order:-1;font-size:18px}
+    .m-body .tate{writing-mode:horizontal-tb;margin-top:4px;color:var(--navy);font-size:27px;line-height:1.45}
+  .m-detail{padding:44px 0 84px}
   .effect2{grid-template-columns:1fr}
 }
 
 /* ===== 参加方法（青の面＋写真、斜めの大文字の帯） ===== */
 .join-top{display:grid;grid-template-columns:40% 60%;background:var(--blue)}
-.join-head{display:flex;flex-direction:column;justify-content:center;padding:60px 5vw 60px 10.5vw}
+.join-head{display:flex;flex-direction:column;justify-content:center;padding:60px 5vw 60px max(20px,calc((100vw - var(--wrap)) / 2))}
 .welcome{margin-top:22px;font-weight:700;font-size:clamp(15px,1.3vw,18px);line-height:1.9}
 .join-photo{margin:0}
 .join-photo img{width:100%}
@@ -365,8 +374,8 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .cal-months{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:48px;margin-top:36px}
 .cal-m h4{display:flex;align-items:baseline;gap:14px;padding-bottom:12px;border-bottom:1px solid var(--navy);color:var(--navy);font-size:20px;font-weight:700}
 .cal-m h4 span{color:var(--blue);font-size:13px;font-weight:700}
-.cal-list li{display:grid;grid-template-columns:12.5em 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.7}
-.cal-d{color:var(--blue);font-weight:700}
+.cal-list li{display:grid;grid-template-columns:19em 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.7}
+.cal-d{color:var(--blue);font-family:var(--cond);font-size:1.12em;font-weight:700;letter-spacing:.04em}
 .cal-p{color:var(--navy);font-weight:700}
 .cal-p small{display:block;margin-top:2px;color:var(--muted);font-size:13px;font-weight:500}
 .cal-list li.off .cal-d,.cal-list li.off .cal-p{color:var(--muted);font-weight:500}
@@ -379,7 +388,8 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .jb-txt .s1{align-self:flex-start;font-size:clamp(22px,2.4vw,34px)}
 .jb-txt .s2{font-size:clamp(72px,10vw,150px);letter-spacing:.01em}
 .jb-txt .s3{align-self:flex-end;font-size:clamp(18px,2vw,28px)}
-.join-banner .btn{margin-top:64px;min-width:220px;font-size:17px}
+.join-banner .btn{margin-top:64px;min-width:280px;min-height:64px;font-size:18px;background-color:#fff;color:var(--blue);--sw:var(--navy)}
+.join-banner .btn:hover{color:#fff;border-color:var(--navy)}
 @media (max-width:900px){
   .join-top{grid-template-columns:1fr}
   .join-head{padding:56px 20px 48px}
@@ -410,7 +420,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 .timeline li:last-child{padding-bottom:0}
 .timeline li::before{content:"";position:absolute;left:-37px;top:9px;width:13px;height:13px;border-radius:50%;background:#fff;border:1px solid var(--blue)}
 .timeline li.goal::before{background:var(--blue)}
-.timeline .when{color:var(--blue);font-weight:700}
+.timeline .when{color:var(--blue);font-family:var(--cond);font-size:1.12em;font-weight:700;letter-spacing:.04em}
 .timeline li.award::before{left:-42.5px;top:3.5px;width:26px;height:26px;border:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Ccircle cx='13' cy='13' r='13' fill='%230B2E63'/%3E%3Cpath d='M13 6.6L14.7 11.3L19.7 11.4L15.8 14.5L17.1 19.3L13 16.5L8.9 19.3L10.2 14.5L6.3 11.4L11.3 11.3Z' fill='%23fff'/%3E%3C/svg%3E") center/100% no-repeat}
 @media (max-width:900px){
   .proof{grid-template-columns:1fr;gap:44px}
@@ -562,6 +572,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   .btn-primary,.btn-primary:hover{background-color:var(--navy)}
   .btn-primary:hover{border-color:var(--blue)}
   .on-dark .btn{--sw:#fff}
+  .on-dark.join-banner .btn{--sw:var(--navy)}
   .on-dark .btn:hover{background-color:transparent;background-image:linear-gradient(#fff,#fff)}
 }
 </style>
@@ -580,6 +591,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
         <li><a href="#projects">プロジェクト</a></li>
         <li><a href="#activities">活動内容</a></li>
         <li><a href="#method">防草の方法</a></li>
+        <li><a href="#results">防草の成果</a></li>
         <li><a href="#join">参加方法</a></li>
         <li><a href="#record">実績</a></li>
         <li><a href="#contact">お問い合わせ</a></li>
@@ -613,7 +625,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
       <div class="ttl"><span class="en" aria-hidden="true">ABOUT US</span><h2>Clean Vibesとは</h2></div>
       <p class="about-lead">このクラブが、<br>いらなくなる日まで。</p>
       <div class="prose">
-        <p>土日祝の朝6時半から、1時間ほど。雨の日も、原則として休みません。</p>
+        <p>土日祝の朝6:30から、1時間ほど。雨の日も、原則として休みません。</p>
         <p>道路や通学路の草を取り、側溝を掃除し、薄れた白線を引き直す。始まりは2022年4月、伊東のオレンジビーチでした。</p>
         <p>草は刈っても、また生えてきます。だから、生えにくい状態をつくることに取り組んでいます。少ない手入れで、きれいが続くように。</p>
         <p>目指すのは、自分たちのまちを自分たちで大切にすることが、伊東の文化になること。2030年までにこのやり方を届けきり、解散することが目標です。</p>
@@ -652,7 +664,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
 <section class="news" aria-labelledby="news-title">
   <div class="wrap news-in">
     <div class="news-head">
-      <div class="ttl"><span class="en" aria-hidden="true">information</span><h2 id="news-title">最近の活動</h2></div>
+      <div class="ttl"><span class="en" aria-hidden="true">INFORMATION</span><h2 id="news-title">最近の活動</h2></div>
       <a class="more ext" href="https://www.instagram.com/clean_vibes_ito/" target="_blank" rel="noopener">Instagram</a>
     </div>
     <ul class="news-list">
@@ -733,7 +745,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
       <li><span class="num" aria-hidden="true">02</span><h3>掃く</h3><p>細かな土まで、コシの強いほうきで掃き出す。</p></li>
       <li><span class="num" aria-hidden="true">03</span><h3>焼く</h3><p>残った根や種を、ガスバーナーの熱で処理。経験者が担当し、消火の準備をして行います。</p></li>
       <li><span class="num" aria-hidden="true">04</span><h3>埋める</h3><p>目地や隙間を、水で固まる砂や土で埋める。市販品と行政支給の資材を使い分けます。</p></li>
-      <li><span class="num" aria-hidden="true">05</span><h3>固める</h3><p>水をまいて固める。アルカリ性の水の効果も確かめています。</p><span class="badge">検証中</span></li>
+      <li><span class="num" aria-hidden="true">05</span><h3>固める</h3><p>水をまいて固める。</p><p class="test-note">アルカリ性の水の効果も確かめています。<span class="badge">検証中</span></p></li>
     </ol>
     <div class="step-photos">
       <figure><img src="img/p/step-hojiru.jpg" alt="歩道の目地にしゃがみ、目地の草と土を取り除く参加者" width="525" height="700" loading="lazy" decoding="async"><figcaption>ほじる</figcaption></figure>
@@ -741,32 +753,37 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
       <figure><img src="img/p/step-umeru.jpg" alt="道路の縁の目地の横に置いた、砂の入った容器" width="527" height="700" loading="lazy" decoding="async"><figcaption>埋める</figcaption></figure>
     </div>
 
-    <h3 class="sub-h">防草の成果と新しい試み</h3>
-    <div class="rmap">
-      <div class="rmap-head"><span class="chip">これまでの成果</span><p class="rmap-h">防草を施工した場所</p></div>
-        <ol class="rmap-list">
-          <li><button type="button" class="rmap-btn" aria-pressed="true" data-q="伊東オレンジビーチ" data-z="16"><span class="no">01</span><span class="pl">オレンジビーチ<small>約800m</small></span></button></li>
-          <li><button type="button" class="rmap-btn" aria-pressed="false" data-q="静岡県伊東市鎌田" data-z="15"><span class="no">02</span><span class="pl">荻区・鎌田区<small>県道の歩道など</small></span></button></li>
-          <li><button type="button" class="rmap-btn" aria-pressed="false" data-q="伊豆高原 さくらの里" data-z="16"><span class="no">03</span><span class="pl">さくらの里〜大室山リフト乗り場<small>歩道</small></span></button></li>
-          <li><button type="button" class="rmap-btn" aria-pressed="false" data-q="伊東市立大池小学校" data-z="16"><span class="no">04</span><span class="pl">大池小学校<small>通学路</small></span></button></li>
-        </ol>
-      <div class="rmap-main">
-        <div class="rmap-map"><iframe src="https://maps.google.com/maps?q=%E4%BC%8A%E6%9D%B1%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%93%E3%83%BC%E3%83%81&amp;t=k&amp;z=16&amp;hl=ja&amp;output=embed" title="オレンジビーチ周辺の航空写真（Googleマップ）" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
-        <p class="rmap-foot"><span>Googleマップの航空写真。場所を選ぶと切り替わります（位置は目安）。</span><a class="ext rmap-open" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BC%8A%E6%9D%B1%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%93%E3%83%BC%E3%83%81" target="_blank" rel="noopener">Googleマップで開く</a></p>
-      </div>
-    </div>
+    <h3 class="sub-h">新しい試み</h3>
     <div class="effect2 one">
-      <div class="card"><span class="chip">新しい試み</span><ul class="done-list"><li><span>モルタルを使った防草<span class="badge">検証中</span></span></li><li>市有地・民有地の予防伐採など</li></ul></div>
+      <div class="card"><ul class="done-list"><li><span>モルタルを使った防草<span class="badge">検証中</span></span></li><li>市有地・民有地の予防伐採など</li></ul></div>
     </div>
   </div>
 </section>
 
 <!-- 参加方法 -->
+<section class="results on-dark" id="results" aria-labelledby="results-title">
+  <div class="wrap">
+      <div class="rmap">
+        <div class="rmap-head"><div class="ttl"><span class="en" aria-hidden="true">RESULTS</span><h2 id="results-title">防草の成果</h2></div><p class="rmap-sub">防草を施工した場所</p></div>
+          <ol class="rmap-list">
+            <li><button type="button" class="rmap-btn" aria-pressed="true" data-q="伊東オレンジビーチ" data-z="16"><span class="no">01</span><span class="pl">オレンジビーチ<small>約800m</small></span></button></li>
+            <li><button type="button" class="rmap-btn" aria-pressed="false" data-q="静岡県伊東市鎌田" data-z="15"><span class="no">02</span><span class="pl">荻区・鎌田区<small>県道の歩道など</small></span></button></li>
+            <li><button type="button" class="rmap-btn" aria-pressed="false" data-q="伊豆高原 さくらの里" data-z="16"><span class="no">03</span><span class="pl">さくらの里〜大室山リフト乗り場<small>歩道</small></span></button></li>
+            <li><button type="button" class="rmap-btn" aria-pressed="false" data-q="伊東市立大池小学校" data-z="16"><span class="no">04</span><span class="pl">大池小学校<small>通学路</small></span></button></li>
+          </ol>
+        <div class="rmap-main">
+          <div class="rmap-map"><iframe src="https://maps.google.com/maps?q=%E4%BC%8A%E6%9D%B1%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%93%E3%83%BC%E3%83%81&amp;t=k&amp;z=16&amp;hl=ja&amp;output=embed" title="オレンジビーチ周辺の航空写真（Googleマップ）" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+          <p class="rmap-foot"><span>Googleマップの航空写真（地名の位置で表示）。場所を選ぶと切り替わります。</span><a class="ext rmap-open" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BC%8A%E6%9D%B1%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%93%E3%83%BC%E3%83%81" target="_blank" rel="noopener">Googleマップで開く</a></p>
+        </div>
+      </div>
+  </div>
+</section>
+
 <section class="join" id="join">
   <div class="join-top on-dark">
     <div class="join-head">
       <div class="ttl"><span class="en" aria-hidden="true">JOIN</span><h2>参加方法</h2></div>
-      <p class="welcome">主に土日祝の<span class="nw">朝6:30〜7:30ごろ</span>、伊東市内で。<br>初めての方、親子、観光の方も歓迎です。<br>すべての回に参加しなくてOK。無理せず、自分のペースでご参加いただけます。</p>
+      <p class="welcome">主に土日祝の朝6:30〜7:30ごろ、<br>伊東市内で。<br>初めての方、親子、観光の方も歓迎です。<br>すべての回に参加しなくてOK。無理せず、自分のペースでご参加いただけます。</p>
     </div>
     <figure class="join-photo"><img src="img/sm/group.jpg" alt="「仲間募集中」ののぼりの前で、こぶしを上げる参加者たち" width="900" height="690" loading="lazy" decoding="async"></figure>
   </div>
@@ -784,11 +801,11 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
         <section class="cal-m" aria-label="2027年1月の活動予定">
           <h4>2027年1月<span>全11回</span></h4>
           <ul class="cal-list">
-            <li><span class="cal-d">2日（土）・3日（日）・4日（月）</span><span class="cal-p">伊東市役所周辺<small>美化・防草</small></span></li>
-            <li><span class="cal-d">9日（土）・10日（日）・11日（月・祝）</span><span class="cal-p">マルヰエナジーさん前〜八代田トンネル<small>美化・防草</small></span></li>
-            <li class="off"><span class="cal-d">16日（土）</span><span class="cal-p">お休み</span></li>
-            <li><span class="cal-d">17日（日）・23日（土）・24日（日）</span><span class="cal-p">大池小学校の通学路<small>美化・防草</small></span></li>
-            <li><span class="cal-d">30日（土）・31日（日）</span><span class="cal-p">大室山〜さくらの里<small>美化・防草</small></span></li>
+            <li><span class="cal-d"><span class="nw">2日（土）</span>・<span class="nw">3日（日）</span>・<span class="nw">4日（月）</span></span><span class="cal-p">伊東市役所周辺<small>美化・防草</small></span></li>
+            <li><span class="cal-d"><span class="nw">9日（土）</span>・<span class="nw">10日（日）</span>・<span class="nw">11日（月・祝）</span></span><span class="cal-p">マルヰエナジーさん前〜八代田トンネル<small>美化・防草</small></span></li>
+            <li class="off"><span class="cal-d"><span class="nw">16日（土）</span></span><span class="cal-p">お休み</span></li>
+            <li><span class="cal-d"><span class="nw">17日（日）</span>・<span class="nw">23日（土）</span>・<span class="nw">24日（日）</span></span><span class="cal-p">大池小学校の通学路<small>美化・防草</small></span></li>
+            <li><span class="cal-d"><span class="nw">30日（土）</span>・<span class="nw">31日（日）</span></span><span class="cal-p">大室山〜さくらの里<small>美化・防草</small></span></li>
           </ul>
         </section>
       </div>
@@ -820,11 +837,11 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
         </div>
         <div class="award2">
           <img src="img/p/award-kanto.jpg" data-full="img/p/award-kanto-l.jpg" alt="関東商工会議所連合会からの表彰状" width="360" height="267" loading="lazy" decoding="async">
-          <div><h3>関東商工会議所連合会 会長表彰（ベスト・アクション）</h3><p>なぎさ公園駐車場の白線引き直し・除草など（2025年）</p></div>
+          <div><h3>関東商工会議所連合会 会長表彰<wbr><span class="nw">（ベスト・アクション）</span></h3><p>なぎさ公園駐車場の白線引き直し・除草など（2025年）</p></div>
         </div>
         <div class="award2 tall">
           <img src="img/p/award-oike.jpg" data-full="img/p/award-oike-l.jpg" alt="伊東市立大池小学校と同校PTAからの感謝状" width="270" height="359" loading="lazy" decoding="async">
-          <div><h3>伊東市立大池小学校・同PTA 感謝状</h3><p>小学校での清掃ボランティアに対して（2025年11月17日）</p></div>
+          <div><h3>伊東市立大池小学校・<span class="nw">同PTA</span> 感謝状</h3><p>小学校での清掃ボランティアに対して<span class="nw">（2025年11月17日）</span></p></div>
         </div>
       </div>
       <div class="card">
@@ -865,11 +882,11 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
         <li><span class="when">2022年4月</span><span>伊東のオレンジビーチで活動開始</span></li>
         <li><span class="when">2024年</span><span>しずおかアダプトロード・プログラムに参加</span></li>
         <li><span class="when">2024年12月</span><span>なぎさ公園の除草と駐車場の白線引き直し（103台分）</span></li>
-        <li class="award"><span class="when">2025年</span><span>関東商工会議所連合会 会長表彰（ベスト・アクション）</span></li>
+        <li class="award"><span class="when">2025年</span><span>関東商工会議所連合会 会長表彰<wbr><span class="nw">（ベスト・アクション）</span></span></li>
         <li><span class="when">2025年度</span><span>セブン-イレブン記念財団「環境市民活動助成」で、伊東市川口公園と一碧湖駐車場の花壇を整備</span></li>
         <li><span class="when">2025年7月</span><span>一碧湖の駐車場の白線引き直し（40台余り）</span></li>
         <li class="award"><span class="when">2025年9月</span><span>静岡県道路利用者会議 会長表彰</span></li>
-        <li class="award"><span class="when">2025年11月</span><span>伊東市立大池小学校・同PTAから感謝状</span></li>
+        <li class="award"><span class="when">2025年11月</span><span>伊東市立大池小学校・<span class="nw">同PTA</span>から感謝状</span></li>
         <li><span class="when">2026年7月</span><span>姉妹都市・諏訪市で外来植物の除去</span></li>
         <li><span class="when">2026年10月時点</span><span>累計活動回数500回以上</span></li>
         <li><span class="when">2026年11月</span><span>モルタルを使った防草の実証実験を開始</span></li>
@@ -923,7 +940,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
         <dt>拠点</dt><dd>静岡県伊東市</dd>
         <dt>活動日時・場所</dt><dd>主に土日祝の朝6:30〜7:30ごろ／伊東市内各所（<a href="#calendar">活動カレンダー</a>でお知らせ）</dd>
         <dt>連携課</dt><dd>伊東市 観光課・環境課・建設課／静岡県 熱海土木事務所</dd>
-        <dt>活動回数</dt><dd>累計500回以上（2026年10月時点）、年間100回以上のペース</dd>
+        <dt>活動回数</dt><dd>累計500回以上（2026年10月時点）、<span class="nw">年間100回以上のペース</span></dd>
         <dt>連絡先</dt><dd>InstagramのDM：@clean_vibes_ito<br>メール（代表 大竹）：<a href="mailto:bmwrllsor.ko@gmail.com">bmwrllsor.ko@gmail.com</a></dd>
       </dl>
     </div>
@@ -959,6 +976,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
         <li><a href="#projects">プロジェクト</a></li>
         <li><a href="#activities">活動内容</a></li>
         <li><a href="#method">防草の方法</a></li>
+        <li><a href="#results">防草の成果</a></li>
         <li><a href="#join">参加方法</a></li>
         <li><a href="#record">実績</a></li>
         <li><a href="#support">支援・協賛</a></li>
@@ -989,7 +1007,7 @@ h1,h2,h3,h4,.sec-lead,.welcome,.vbig p{word-break:auto-phrase;font-feature-setti
   /* スマホのメニュー：閉じている間はリンクにフォーカスが入らないよう hidden で隠す */
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('site-nav');
-  var mq = window.matchMedia('(max-width: 1180px)');
+  var mq = window.matchMedia('(max-width: 1260px)');
   var menuTimer = null;
   function setOpen(open){
     btn.setAttribute('aria-expanded', String(open));
